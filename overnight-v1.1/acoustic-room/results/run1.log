@@ -1,0 +1,3 @@
+   Compiling wsg-acoustic-room-study v0.1.0 ($HOME/research/wave-sharing-geometry/overnight-v1.1/acoustic-room)
+    Finished `release` profile [optimized] target(s) in 0.32s
+     Running `target/release/wsg-acoustic-room-study`

@@ -1,0 +1,3 @@
+'TemporalWSG.conv_support' depends on axioms: [propext, Quot.sound]
+'TemporalWSG.cached_exact' depends on axioms: [propext, Quot.sound]
+'TemporalWSG.representative_template' depends on axioms: [propext, Quot.sound]

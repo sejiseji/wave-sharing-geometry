@@ -1,0 +1,11 @@
+   Compiling wsg-acoustic-room-study v0.1.0 ($HOME/research/wave-sharing-geometry/overnight-v1.1/acoustic-room)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.12s
+     Running unittests src/main.rs (target/debug/build/wsg-acoustic-room-study/3d3ffd98a0b89962/out/wsg_acoustic_room_study-3d3ffd98a0b89962)
+
+running 3 tests
+test tests::zero_mean_test_signals ... ok
+test tests::mirrored_room_and_obstacle ... ok
+test tests::analytic_modes_converge ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.04s
+

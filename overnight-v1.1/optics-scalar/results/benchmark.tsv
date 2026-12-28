@@ -1,0 +1,9 @@
+queries	strategy	prepare_us_median	mean_query_us_median	end_to_end_us_median	logical_bytes	retained_capacity_bytes	query_workspace_upper_bytes_for_max_actual_events	cache_build_workspace_bytes	solves	representative_pairs	omitted_samples
+1	Direct=>Direct	54.083	193.792	248.000	0	360	32840	0	0	0	0
+1	Dense=>Dense	436.250	1.542	437.792	12880	13240	12320	26040	2	14	0
+1	Composed=>Composed	250.334	1.459	251.793	5232	5592	12320	26040	1	7	158
+1	Auto=>Direct	58.459	191.167	252.209	0	360	32840	0	0	0	0
+16	Direct=>Direct	43.875	191.555	3105.875	0	360	32840	0	0	0	0
+16	Dense=>Dense	402.875	4.211	490.834	12880	13240	12320	26040	2	14	0
+16	Composed=>Composed	240.167	3.398	296.000	5232	5592	12320	26040	1	7	158
+16	Auto=>Composed	237.416	3.227	287.124	5232	5592	12320	26040	1	7	158

@@ -1,0 +1,7 @@
+exact rational independent checks: 36 cases passed
+observation_checks 2096
+template_checks 20806
+certified_zero_samples 9879
+cache_entries 1960
+coefficient_payload 10927
+36 horizon truncation, waveform key distinction, and multiplicity cases passed

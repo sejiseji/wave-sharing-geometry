@@ -1,0 +1,5 @@
+     Locking 1 package to highest compatible version
+   Compiling wsg-core v1.0.0-rc.1 ($HOME/research/wave-sharing-geometry/release-v1.0-candidate/wsg-core)
+   Compiling wsg-manufactured-convergence v0.1.0 ($HOME/research/wave-sharing-geometry/overnight-v1.1/physical-convergence)
+    Finished `release` profile [optimized] target(s) in 0.74s
+     Running `target/release/wsg-manufactured-convergence`

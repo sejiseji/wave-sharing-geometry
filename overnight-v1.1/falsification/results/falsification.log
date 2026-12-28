@@ -1,0 +1,8 @@
+fixed linear baseline max error = 3.88578059e-15
+changed edge midstream: static-response misuse max error = 9.70826330e-1; stale model rejected
+changed edge midstream: all-closed reference misuse max error = 9.64538608e-5
+nonlinear cubic restoring term: independent response sum misuse error = 2.94887926e-1
+beta>0 distance-2 response at t=1 = -1.95312500e-3; radius-1 trimming would be incorrect
+hop bound 10; first allowed sample 1.00000000e-10; arbitrary threshold 0.01 crossing Some(23)
+floating point cancellation: exact real sum 1, f64 returned 0; finiteness alone is not relative-accuracy guarantee
+PASS five intentionally falsified overgeneralizations

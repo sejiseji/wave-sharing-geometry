@@ -1,0 +1,4 @@
+   Compiling wsg-core v1.0.0-rc.1 ($HOME/research/wave-sharing-geometry/release-v1.0-candidate/wsg-core)
+   Compiling wsg-published-step-comparison v0.1.0 ($HOME/research/wave-sharing-geometry/overnight-v1.1/public-benchmark-review/step-benchmark)
+    Finished `release` profile [optimized] target(s) in 0.61s
+     Running `/tmp/wsg-step-target.XVink8/release/wsg-published-step-comparison`

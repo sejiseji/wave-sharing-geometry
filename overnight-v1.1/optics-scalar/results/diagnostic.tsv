@@ -1,0 +1,190 @@
+wall	scenario	receiver	peak_abs	square_sum	slit_hop_lower_bound_for_A_pulse
+wall-free	pulse-A	centre	2.857715031708e-1	1.206087840205e0	
+wall-free	pulse-A	off-axis top	2.503104921344e-1	1.081141970422e0	
+wall-free	pulse-A	off-axis bottom	3.631194410950e-1	1.424172309053e0	
+wall-free	pulse-A	near top	2.112470247047e-1	1.042254446811e0	
+wall-free	pulse-A	near bottom	2.299525895819e-1	1.252844280818e0	
+wall-free	pulse-A	far centre	2.502936674167e-1	9.703853467383e-1	
+wall-free	pulse-A	just behind slit	2.194954330728e-1	1.169616747031e0	
+wall-free	pulse-B	centre	2.857715031708e-1	1.206087840205e0	
+wall-free	pulse-B	off-axis top	3.631194410950e-1	1.424172309053e0	
+wall-free	pulse-B	off-axis bottom	2.503104921344e-1	1.081141970422e0	
+wall-free	pulse-B	near top	2.299525895819e-1	1.252844280818e0	
+wall-free	pulse-B	near bottom	2.112470247047e-1	1.042254446811e0	
+wall-free	pulse-B	far centre	2.502936674167e-1	9.703853467383e-1	
+wall-free	pulse-B	just behind slit	2.194954330728e-1	1.169616747031e0	
+wall-free	pulse-in	centre	5.715430063416e-1	4.824351360819e0	
+wall-free	pulse-in	off-axis top	4.898257687766e-1	4.563962562066e0	
+wall-free	pulse-in	off-axis bottom	4.898257687766e-1	4.563962562066e0	
+wall-free	pulse-in	near top	4.411996142865e-1	4.150218212721e0	
+wall-free	pulse-in	near bottom	4.411996142865e-1	4.150218212721e0	
+wall-free	pulse-in	far centre	5.005873348334e-1	3.881541386953e0	
+wall-free	pulse-in	just behind slit	4.389908661456e-1	4.678466988122e0	
+wall-free	pulse-anti	centre	0.000000000000e0	0.000000000000e0	
+wall-free	pulse-anti	off-axis top	2.448159425226e-1	4.466659968842e-1	
+wall-free	pulse-anti	off-axis bottom	2.448159425226e-1	4.466659968842e-1	
+wall-free	pulse-anti	near top	1.749498294622e-1	4.399792425374e-1	
+wall-free	pulse-anti	near bottom	1.749498294622e-1	4.399792425374e-1	
+wall-free	pulse-anti	far centre	0.000000000000e0	0.000000000000e0	
+wall-free	pulse-anti	just behind slit	0.000000000000e0	0.000000000000e0	
+wall-free	burst-A	centre	5.895847530267e-1	2.978861435185e0	
+wall-free	burst-A	off-axis top	4.118473742142e-1	8.579182367429e-1	
+wall-free	burst-A	off-axis bottom	4.700572819765e-1	9.468620597569e-1	
+wall-free	burst-A	near top	7.887795140343e-1	9.869355811346e0	
+wall-free	burst-A	near bottom	6.508898669560e-1	4.196653914166e0	
+wall-free	burst-A	far centre	2.239668972962e-1	4.528408555093e-1	
+wall-free	burst-A	just behind slit	4.313629406894e-1	2.679133068872e0	
+wall-free	burst-B	centre	5.895847530267e-1	2.978861435185e0	
+wall-free	burst-B	off-axis top	4.700572819765e-1	9.468620597569e-1	
+wall-free	burst-B	off-axis bottom	4.118473742142e-1	8.579182367429e-1	
+wall-free	burst-B	near top	6.508898669560e-1	4.196653914166e0	
+wall-free	burst-B	near bottom	7.887795140343e-1	9.869355811346e0	
+wall-free	burst-B	far centre	2.239668972962e-1	4.528408555093e-1	
+wall-free	burst-B	just behind slit	4.313629406894e-1	2.679133068872e0	
+wall-free	burst-in	centre	1.179169506053e0	1.191544574074e1	
+wall-free	burst-in	off-axis top	6.338571356014e-1	1.941430476127e0	
+wall-free	burst-in	off-axis bottom	6.338571356014e-1	1.941430476127e0	
+wall-free	burst-in	near top	1.180333692079e0	1.250590151962e1	
+wall-free	burst-in	near bottom	1.180333692079e0	1.250590151962e1	
+wall-free	burst-in	far centre	4.479337945924e-1	1.811363422037e0	
+wall-free	burst-in	just behind slit	8.627258813788e-1	1.071653227549e1	
+wall-free	burst-anti	centre	0.000000000000e0	0.000000000000e0	
+wall-free	burst-anti	off-axis top	7.055683897172e-1	1.668130116872e0	
+wall-free	burst-anti	off-axis bottom	7.055683897172e-1	1.668130116872e0	
+wall-free	burst-anti	near top	1.007888092611e0	1.562611793140e1	
+wall-free	burst-anti	near bottom	1.007888092611e0	1.562611793140e1	
+wall-free	burst-anti	far centre	0.000000000000e0	0.000000000000e0	
+wall-free	burst-anti	just behind slit	0.000000000000e0	0.000000000000e0	
+wall-free	burst-half-delay	centre	2.956130528908e-1	9.639084658754e-1	
+wall-free	burst-half-delay	off-axis top	6.422147629434e-1	1.831105180580e0	
+wall-free	burst-half-delay	off-axis bottom	7.181513914358e-1	1.896701855034e0	
+wall-free	burst-half-delay	near top	1.033363895657e0	1.445114622447e1	
+wall-free	burst-half-delay	near bottom	1.075595093200e0	1.598293596047e1	
+wall-free	burst-half-delay	far centre	2.268345777674e-1	8.341587287642e-1	
+wall-free	burst-half-delay	just behind slit	2.295361078397e-1	9.729263139124e-1	
+slit	pulse-A	centre	1.238685706817e-1	2.681344090787e-1	22
+slit	pulse-A	off-axis top	1.390163259946e-1	2.428712573879e-1	26
+slit	pulse-A	off-axis bottom	1.752701492497e-1	2.687565596347e-1	28
+slit	pulse-A	near top	1.216072851524e-1	3.428017372815e-1	19
+slit	pulse-A	near bottom	1.511353613242e-1	3.779682268908e-1	21
+slit	pulse-A	far centre	1.239382614581e-1	2.023849764371e-1	26
+slit	pulse-A	just behind slit	1.892051727612e-1	5.783923715712e-1	16
+slit	pulse-B	centre	1.238685706817e-1	2.681344090787e-1	
+slit	pulse-B	off-axis top	1.752701492497e-1	2.687565596347e-1	
+slit	pulse-B	off-axis bottom	1.390163259946e-1	2.428712573879e-1	
+slit	pulse-B	near top	1.511353613242e-1	3.779682268908e-1	
+slit	pulse-B	near bottom	1.216072851524e-1	3.428017372815e-1	
+slit	pulse-B	far centre	1.239382614581e-1	2.023849764371e-1	
+slit	pulse-B	just behind slit	1.892051727612e-1	5.783923715712e-1	
+slit	pulse-in	centre	2.477371413634e-1	1.072537636315e0	
+slit	pulse-in	off-axis top	3.142864752443e-1	1.016588495915e0	
+slit	pulse-in	off-axis bottom	3.142864752443e-1	1.016588495915e0	
+slit	pulse-in	near top	2.647896725373e-1	1.418656846791e0	
+slit	pulse-in	near bottom	2.647896725373e-1	1.418656846791e0	
+slit	pulse-in	far centre	2.478765229162e-1	8.095399057484e-1	
+slit	pulse-in	just behind slit	3.784103455223e-1	2.313569486285e0	
+slit	pulse-anti	centre	0.000000000000e0	0.000000000000e0	
+slit	pulse-anti	off-axis top	3.625382325517e-2	6.667138130255e-3	
+slit	pulse-anti	off-axis bottom	3.625382325517e-2	6.667138130255e-3	
+slit	pulse-anti	near top	4.967239635704e-2	2.288308155317e-2	
+slit	pulse-anti	near bottom	4.967239635704e-2	2.288308155317e-2	
+slit	pulse-anti	far centre	0.000000000000e0	0.000000000000e0	
+slit	pulse-anti	just behind slit	0.000000000000e0	0.000000000000e0	
+slit	burst-A	centre	1.302231027357e-1	1.191656072285e-1	
+slit	burst-A	off-axis top	1.290646051799e-1	1.150644674739e-1	
+slit	burst-A	off-axis bottom	2.778405225424e-1	2.976673756395e-1	
+slit	burst-A	near top	1.872035369673e-1	3.350830358217e-1	
+slit	burst-A	near bottom	6.175546304044e-1	3.644149956807e0	
+slit	burst-A	far centre	7.260733311277e-2	4.983091392460e-2	
+slit	burst-A	just behind slit	5.147927873173e-1	3.942660216124e0	
+slit	burst-B	centre	1.302231027357e-1	1.191656072285e-1	
+slit	burst-B	off-axis top	2.778405225424e-1	2.976673756395e-1	
+slit	burst-B	off-axis bottom	1.290646051799e-1	1.150644674739e-1	
+slit	burst-B	near top	6.175546304044e-1	3.644149956807e0	
+slit	burst-B	near bottom	1.872035369673e-1	3.350830358217e-1	
+slit	burst-B	far centre	7.260733311277e-2	4.983091392460e-2	
+slit	burst-B	just behind slit	5.147927873173e-1	3.942660216124e0	
+slit	burst-in	centre	2.604462054715e-1	4.766624289141e-1	
+slit	burst-in	off-axis top	4.039559971356e-1	6.054480602926e-1	
+slit	burst-in	off-axis bottom	4.039559971356e-1	6.054480602926e-1	
+slit	burst-in	near top	7.637648586201e-1	5.453292751542e0	
+slit	burst-in	near bottom	7.637648586201e-1	5.453292751542e0	
+slit	burst-in	far centre	1.452146662255e-1	1.993236556984e-1	
+slit	burst-in	just behind slit	1.029585574635e0	1.577064086450e1	
+slit	burst-anti	centre	0.000000000000e0	0.000000000000e0	
+slit	burst-anti	off-axis top	1.646625114402e-1	2.200156259341e-1	
+slit	burst-anti	off-axis bottom	1.646625114402e-1	2.200156259341e-1	
+slit	burst-anti	near top	4.713444021887e-1	2.505173233715e0	
+slit	burst-anti	near bottom	4.713444021887e-1	2.505173233715e0	
+slit	burst-anti	far centre	0.000000000000e0	0.000000000000e0	
+slit	burst-anti	just behind slit	0.000000000000e0	0.000000000000e0	
+slit	burst-half-delay	centre	1.201227427608e-1	1.945949286307e-1	
+slit	burst-half-delay	off-axis top	2.713914016832e-1	3.817229372739e-1	
+slit	burst-half-delay	off-axis bottom	2.922384076614e-1	4.496601554688e-1	
+slit	burst-half-delay	near top	5.124359126710e-1	2.197310699514e0	
+slit	burst-half-delay	near bottom	5.371125437325e-1	2.855852231751e0	
+slit	burst-half-delay	far centre	1.126816143369e-1	1.634490466823e-1	
+slit	burst-half-delay	just behind slit	2.130247073238e-1	4.584254987987e-1	
+closed	pulse-A	centre	0.000000000000e0	0.000000000000e0	
+closed	pulse-A	off-axis top	0.000000000000e0	0.000000000000e0	
+closed	pulse-A	off-axis bottom	0.000000000000e0	0.000000000000e0	
+closed	pulse-A	near top	0.000000000000e0	0.000000000000e0	
+closed	pulse-A	near bottom	0.000000000000e0	0.000000000000e0	
+closed	pulse-A	far centre	0.000000000000e0	0.000000000000e0	
+closed	pulse-A	just behind slit	0.000000000000e0	0.000000000000e0	
+closed	pulse-B	centre	0.000000000000e0	0.000000000000e0	
+closed	pulse-B	off-axis top	0.000000000000e0	0.000000000000e0	
+closed	pulse-B	off-axis bottom	0.000000000000e0	0.000000000000e0	
+closed	pulse-B	near top	0.000000000000e0	0.000000000000e0	
+closed	pulse-B	near bottom	0.000000000000e0	0.000000000000e0	
+closed	pulse-B	far centre	0.000000000000e0	0.000000000000e0	
+closed	pulse-B	just behind slit	0.000000000000e0	0.000000000000e0	
+closed	pulse-in	centre	0.000000000000e0	0.000000000000e0	
+closed	pulse-in	off-axis top	0.000000000000e0	0.000000000000e0	
+closed	pulse-in	off-axis bottom	0.000000000000e0	0.000000000000e0	
+closed	pulse-in	near top	0.000000000000e0	0.000000000000e0	
+closed	pulse-in	near bottom	0.000000000000e0	0.000000000000e0	
+closed	pulse-in	far centre	0.000000000000e0	0.000000000000e0	
+closed	pulse-in	just behind slit	0.000000000000e0	0.000000000000e0	
+closed	pulse-anti	centre	0.000000000000e0	0.000000000000e0	
+closed	pulse-anti	off-axis top	0.000000000000e0	0.000000000000e0	
+closed	pulse-anti	off-axis bottom	0.000000000000e0	0.000000000000e0	
+closed	pulse-anti	near top	0.000000000000e0	0.000000000000e0	
+closed	pulse-anti	near bottom	0.000000000000e0	0.000000000000e0	
+closed	pulse-anti	far centre	0.000000000000e0	0.000000000000e0	
+closed	pulse-anti	just behind slit	0.000000000000e0	0.000000000000e0	
+closed	burst-A	centre	0.000000000000e0	0.000000000000e0	
+closed	burst-A	off-axis top	0.000000000000e0	0.000000000000e0	
+closed	burst-A	off-axis bottom	0.000000000000e0	0.000000000000e0	
+closed	burst-A	near top	0.000000000000e0	0.000000000000e0	
+closed	burst-A	near bottom	0.000000000000e0	0.000000000000e0	
+closed	burst-A	far centre	0.000000000000e0	0.000000000000e0	
+closed	burst-A	just behind slit	0.000000000000e0	0.000000000000e0	
+closed	burst-B	centre	0.000000000000e0	0.000000000000e0	
+closed	burst-B	off-axis top	0.000000000000e0	0.000000000000e0	
+closed	burst-B	off-axis bottom	0.000000000000e0	0.000000000000e0	
+closed	burst-B	near top	0.000000000000e0	0.000000000000e0	
+closed	burst-B	near bottom	0.000000000000e0	0.000000000000e0	
+closed	burst-B	far centre	0.000000000000e0	0.000000000000e0	
+closed	burst-B	just behind slit	0.000000000000e0	0.000000000000e0	
+closed	burst-in	centre	0.000000000000e0	0.000000000000e0	
+closed	burst-in	off-axis top	0.000000000000e0	0.000000000000e0	
+closed	burst-in	off-axis bottom	0.000000000000e0	0.000000000000e0	
+closed	burst-in	near top	0.000000000000e0	0.000000000000e0	
+closed	burst-in	near bottom	0.000000000000e0	0.000000000000e0	
+closed	burst-in	far centre	0.000000000000e0	0.000000000000e0	
+closed	burst-in	just behind slit	0.000000000000e0	0.000000000000e0	
+closed	burst-anti	centre	0.000000000000e0	0.000000000000e0	
+closed	burst-anti	off-axis top	0.000000000000e0	0.000000000000e0	
+closed	burst-anti	off-axis bottom	0.000000000000e0	0.000000000000e0	
+closed	burst-anti	near top	0.000000000000e0	0.000000000000e0	
+closed	burst-anti	near bottom	0.000000000000e0	0.000000000000e0	
+closed	burst-anti	far centre	0.000000000000e0	0.000000000000e0	
+closed	burst-anti	just behind slit	0.000000000000e0	0.000000000000e0	
+closed	burst-half-delay	centre	0.000000000000e0	0.000000000000e0	
+closed	burst-half-delay	off-axis top	0.000000000000e0	0.000000000000e0	
+closed	burst-half-delay	off-axis bottom	0.000000000000e0	0.000000000000e0	
+closed	burst-half-delay	near top	0.000000000000e0	0.000000000000e0	
+closed	burst-half-delay	near bottom	0.000000000000e0	0.000000000000e0	
+closed	burst-half-delay	far centre	0.000000000000e0	0.000000000000e0	
+closed	burst-half-delay	just behind slit	0.000000000000e0	0.000000000000e0	

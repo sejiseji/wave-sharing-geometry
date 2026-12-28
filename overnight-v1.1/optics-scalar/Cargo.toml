@@ -1,0 +1,12 @@
+[package]
+name = "wsg-optics-scalar"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.86"
+publish = false
+
+[dependencies]
+wsg-core = { path = "../../release-v1.0-candidate/wsg-core" }
+
+[profile.release]
+opt-level = 3

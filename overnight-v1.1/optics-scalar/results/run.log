@@ -1,0 +1,4 @@
+   Compiling wsg-optics-scalar v0.1.0 ($HOME/research/wave-sharing-geometry/overnight-v1.1/optics-scalar)
+    Finished `release` profile [optimized] target(s) in 0.22s
+     Running `target/release/wsg-optics-scalar`
+PASS independently checked diagnostics and short local benchmark

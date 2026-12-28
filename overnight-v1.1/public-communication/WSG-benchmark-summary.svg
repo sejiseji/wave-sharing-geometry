@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<rect x="0" y="0" width="1280" height="720" rx="0" fill="#111b27"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="56" y="66" font-size="44" font-weight="700" fill="#f7f9fb">Wave-Sharing Geometry</text>
+<text x="56" y="104" font-size="26" font-weight="400" fill="#b7c7d8">CQWS • artificial linear shallow-water benchmark</text>
+<text x="56" y="155" font-size="30" font-weight="700" fill="#f7f9fb">Sparse observations</text>
+<text x="56" y="185" font-size="22" font-weight="400" fill="#b7c7d8">16 sources × 4 receivers · 32 queries · 180 time steps</text>
+<text x="60" y="216" font-size="21" font-weight="400" fill="#d9e2ec">Direct</text>
+<rect x="60" y="225" width="879.4966599999999" height="40" rx="3" fill="#677e96"/>
+<text x="951.4966599999999" y="253" font-size="24" font-weight="600" fill="#f5f8fb">21.99 ms</text>
+<text x="60" y="312" font-size="21" font-weight="400" fill="#d9e2ec">Composed</text>
+<rect x="60" y="321" width="62.47258000000001" height="40" rx="3" fill="#38c6b4"/>
+<text x="134.47258" y="349" font-size="24" font-weight="600" fill="#f5f8fb">1.56 ms</text>
+<text x="1050" y="310" font-size="48" font-weight="700" fill="#38c6b4">14.1×</text>
+<text x="1052" y="340" font-size="21" font-weight="400" fill="#b7c7d8">faster here</text>
+<path d="M56 392 H1224" stroke="#34465a" stroke-width="1.5"/>
+<text x="56" y="434" font-size="30" font-weight="700" fill="#f7f9fb">Full-field counterexample</text>
+<text x="56" y="466" font-size="22" font-weight="400" fill="#b7c7d8">2 sources × 1,124 receivers · 8 queries</text>
+<text x="60" y="494" font-size="21" font-weight="400" fill="#d9e2ec">Direct</text>
+<rect x="60" y="503" width="121.85665999999999" height="40" rx="3" fill="#677e96"/>
+<text x="193.85665999999998" y="531" font-size="24" font-weight="600" fill="#f5f8fb">3.05 ms</text>
+<text x="60" y="581" font-size="21" font-weight="400" fill="#d9e2ec">Composed</text>
+<rect x="60" y="590" width="200.91832" height="40" rx="3" fill="#d9a25d"/>
+<text x="272.91832" y="618" font-size="24" font-weight="600" fill="#f5f8fb">5.02 ms</text>
+<text x="485" y="541" font-size="29" font-weight="700" fill="#d9a25d">Direct wins</text>
+<text x="485" y="575" font-size="22" font-weight="400" fill="#d9e2ec">Auto correctly selects direct calculation in this case.</text>
+<text x="56" y="680" font-size="20" font-weight="400" fill="#b7c7d8">Median of six runs · Apple M4 Pro · prepare + queries · same discrete model</text>
+<text x="56" y="706" font-size="19" font-weight="400" fill="#b7c7d8">Research prototype · not a hazard prediction or operational warning system</text>
+</g></svg>

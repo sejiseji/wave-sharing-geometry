@@ -1,0 +1,5 @@
+366b58c978789fbd77ece816c924aa2b38c085ecba7f8f21c7402e6fccdc6f8e  ../../release-v1.0-candidate/wsg-core/src/lib.rs
+84969d3c2fa272c357de5847b0541e9ade43895975b4786c83a18877e10c83a3  src/main.rs
+dd99392e7b1bbc43d7a9c268603cc79e6f60c26a166d59bb24df3ff67358e62b  results/run1.tsv
+6621c93887a534c916a6b56339ec81e67dbd59da68252dadbaaaf29c26ae81b0  results/run2.tsv
+09c1f71b3e0dbd874f633e8c99e25aa3534b65fcfffc93b28adf517908554543  results/tests.log

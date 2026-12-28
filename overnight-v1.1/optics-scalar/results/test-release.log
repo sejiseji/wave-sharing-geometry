@@ -1,0 +1,30 @@
+     Locking 1 package to highest compatible version
+   Compiling wsg-core v1.0.0-rc.1 ($HOME/research/wave-sharing-geometry/release-v1.0-candidate/wsg-core)
+   Compiling wsg-optics-scalar v0.1.0 ($HOME/research/wave-sharing-geometry/overnight-v1.1/optics-scalar)
+    Finished `release` profile [optimized] target(s) in 0.77s
+     Running unittests src/lib.rs (target/release/build/wsg-optics-scalar/5b2948980641c280/out/wsg_optics_scalar-5b2948980641c280)
+
+running 4 tests
+centre: |a|²=2.6813440907872665e-1, |b|²=2.6813440907872665e-1, |a+b|²=1.0725376363149066e0, |a-b|²=0e0
+test tests::half_period_delay_is_not_full_packet_negation ... ok
+centre: |a|²=1.1916560722851638e-1, |b|²=1.1916560722851638e-1, |a+b|²=4.7666242891406546e-1, |a-b|²=0e0
+test tests::phase_and_independence ... ok
+opening: off-axis nonzero peaks top 1.390163e-1, bottom 1.752701e-1; completely closed exactly zero
+test tests::aperture_support_and_closed_wall ... ok
+independent stencil comparisons: 162, max abs error 4.551914400963142e-15
+test tests::reference_and_all_methods ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.04s
+
+     Running unittests src/main.rs (target/release/build/wsg-optics-scalar/f57e66e0426192db/out/wsg_optics_scalar-f57e66e0426192db)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests wsg_optics_scalar
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
