@@ -1,0 +1,3 @@
+'ECWS.reconstruction_bound' depends on axioms: [propext, Quot.sound]
+'ECWS.fallback_if_not_certified' depends on axioms: [propext, Quot.sound]
+'ECWS.direct_to_rep_composition' depends on axioms: [propext, Quot.sound]

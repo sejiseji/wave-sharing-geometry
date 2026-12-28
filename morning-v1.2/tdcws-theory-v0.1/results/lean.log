@@ -1,0 +1,3 @@
+'TemporalDifference.actual_difference' depends on axioms: [propext, Quot.sound]
+'TemporalDifference.paired_support' depends on axioms: [propext]
+'TemporalDifference.reuse_outside_difference' depends on axioms: [propext, Quot.sound]

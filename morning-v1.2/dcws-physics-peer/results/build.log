@@ -1,0 +1,75 @@
+warning: unused imports: `fmt::Write` and `fs`
+ --> peer_fixture.rs:4:25
+  |
+4 | use std::{time::Instant,fs,fmt::Write};
+  |                         ^^ ^^^^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: constant `TOLS` is never used
+  --> peer_fixture.rs:12:7
+   |
+12 | const TOLS:[f64;2]=[1e-6,1e-3];
+   |       ^^^^
+   |
+   = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: function `locations` is never used
+   --> peer_fixture.rs:124:4
+    |
+124 | fn locations(mode:&str)->([usize;NS],[usize;NR]){
+    |    ^^^^^^^^^
+
+warning: function `inputs` is never used
+   --> peer_fixture.rs:131:4
+    |
+131 | fn inputs(q:usize)->Vec<Ev>{
+    |    ^^^^^^
+
+warning: method `bytes` is never used
+   --> peer_fixture.rs:167:8
+    |
+142 | impl Base{
+    | --------- method in this implementation
+...
+167 |     fn bytes(&self)->usize{self.offsets.len()*8+self.slot.len()*8+self.obs.len()*8+self.residual.len()*8}
+    |        ^^^^^
+
+warning: method `bytes` is never used
+   --> peer_fixture.rs:174:8
+    |
+170 | impl<'a> Patch<'a>{
+    | ------------------ method in this implementation
+...
+174 |     fn bytes(&self)->usize{(self.source.len()+self.recv.len())*H*8}
+    |        ^^^^^
+
+warning: method `bytes` is never used
+   --> peer_fixture.rs:191:8
+    |
+177 | impl Actual {
+    | ----------- method in this implementation
+...
+191 |     fn bytes(&self)->usize{(self.values.len()+self.bound.len())*8}
+    |        ^^^^^
+
+warning: function `timed` is never used
+   --> peer_fixture.rs:232:4
+    |
+232 | fn timed<T>(f:impl FnOnce()->T)->(T,f64){let now=Instant::now();let x=f();std::hint::black_box(&x);(x,now.elapsed().as_secs_f64()*1...
+    |    ^^^^^
+
+warning: function `verify` is never used
+   --> peer_fixture.rs:233:4
+    |
+233 | fn verify(refs:&[Out],tests:&[Out],tol:f64)->(f64,f64,usize,usize,usize,usize){
+    |    ^^^^^^
+
+warning: function `run` is never used
+   --> peer_fixture.rs:252:4
+    |
+252 | fn run(mode:&str,qc:usize,tol:f64,rep:usize)->String{
+    |    ^^^
+
+warning: 10 warnings emitted
+

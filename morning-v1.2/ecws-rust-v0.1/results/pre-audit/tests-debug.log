@@ -1,0 +1,34 @@
+# Public log: machine-local path prefixes redacted; test output and measurement values retained.
+   Compiling ecws-exact-trial v0.1.0 ([bundle-root]/ecws-rust-v0.1)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.21s
+     Running unittests src/lib.rs (target/debug/build/ecws-exact-trial/ca60017d2dd52ce7/out/ecws_exact_trial-ca60017d2dd52ce7)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs (target/debug/build/ecws-exact-trial/89e514d4c2c5fde4/out/ecws_exact_trial-89e514d4c2c5fde4)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/exact.rs (target/debug/build/ecws-exact-trial/a5239c6cd2c10a02/out/exact-a5239c6cd2c10a02)
+
+running 6 tests
+test reject_and_overflow ... ok
+test forced_matches_independent_event_sum ... ok
+test no_defect_and_exact_zero ... ok
+test delayed_gain_and_fallback ... ok
+test bidirectional_certifies_far_receivers ... ok
+exact identity and certificate comparisons 25713
+test duhamel_and_bounds ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.15s
+
+   Doc-tests ecws_exact_trial
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

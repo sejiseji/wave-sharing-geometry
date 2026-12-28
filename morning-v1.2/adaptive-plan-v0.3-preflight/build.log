@@ -1,0 +1,3 @@
+# Public log: machine-local path prefixes redacted; test output and measurement values retained.
+   Compiling wsg-zero-preflight v0.1.0 ([bundle-root]/adaptive-plan-v0.3-preflight)
+    Finished `release` profile [optimized] target(s) in 0.32s

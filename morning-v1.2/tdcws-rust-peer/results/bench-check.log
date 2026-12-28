@@ -1,0 +1,7 @@
+sparse_late_full 32 {'cache_bytes': 2270208, 'reused_nonzero': 16965, 'reused_zero': 124860, 'possible_changed': 63, 'changed': 63, 'delta_entries': 2, 'queries': 141888}
+sparse_early_full 32 {'cache_bytes': 2270208, 'reused_nonzero': 17028, 'reused_zero': 124331, 'possible_changed': 529, 'changed': 526, 'delta_entries': 1, 'queries': 141888}
+large_full 32 {'cache_bytes': 2270208, 'reused_nonzero': 801, 'reused_zero': 124757, 'possible_changed': 16330, 'changed': 16153, 'delta_entries': 6912, 'queries': 141888}
+sparse_late_sparse 32 {'cache_bytes': 2270208, 'reused_nonzero': 16965, 'reused_zero': 124860, 'possible_changed': 63, 'changed': 63, 'delta_entries': 2, 'queries': 64}
+sparse_late_sparse 2 {'cache_bytes': 150528, 'reused_nonzero': 1194, 'reused_zero': 8214, 'possible_changed': 0, 'changed': 0, 'delta_entries': 2, 'queries': 4}
+large_full 16 {'cache_bytes': 91136, 'reused_nonzero': 222, 'reused_zero': 3682, 'possible_changed': 1792, 'changed': 1755, 'delta_entries': 576, 'queries': 5696}
+PASS exact six benchmark workloads, all non-time metrics match repeated process

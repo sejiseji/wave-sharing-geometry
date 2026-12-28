@@ -1,5 +1,7 @@
 # Wave-Sharing Geometry (WSG)
 
+**Additional research (2026-12-29): [WSG morning research v0.2](morning-v1.2/README.md) · [日本語](morning-v1.2/README.ja.md).** ECWS-011 through TECWS-015, exact and interval-certified trials, time-varying response reuse, adjoint query planning, conditional selection, reproducible counterexamples, and an isolated game-observation benchmark. These are exploratory research candidates, not an upgrade of the v1.0 core, and no external human peer review or operational physical validation is claimed.
+
 **Start here: [WSG v1.0 research release candidate](release-v1.0-candidate/README.md)** — Rust core, independent 55-test/15-step verification, 78 Lean theorem declarations and 3 finite examples, and bilingual documentation. [Exploratory extensions and counterexamples](https://github.com/sejiseji/wave-sharing-geometry/tree/research/overnight-v1.1/overnight-v1.1) are maintained separately; they are not integrated into the core.
 **MIT-licensed research prototype.** [License](LICENSE) · [Scope of rights](NOTICE.md). The following v0.5 review and historical private tags are retained as research evidence; descriptions of earlier private status refer to their original dates.
 [日本語](README.ja.md)

@@ -1,0 +1,18 @@
+case (0, 'actual') checks 48 max_error 1.4965163135462412e-15 max_bound 1.3686373167529057e-12 exceeds_tol 8
+case (0, 'direct') checks 48 max_error 7.061162451515711e-16 max_bound 6.132369100369285e-13 exceeds_tol 0
+case (0, 'hybrid') checks 48 max_error 1.569275916009901e-15 max_bound 7.792923510525961e-13 exceeds_tol 0
+case (0, 'raw') checks 48 max_error 1.569275916009901e-15 max_bound 1.3570222901743451e-12 exceeds_tol 8
+case (1, 'actual') checks 48 max_error 1.3118119875584729e-15 max_bound 1.8129226617580988e-12 exceeds_tol 11
+case (1, 'direct') checks 48 max_error 1.1112084379390954e-15 max_bound 6.443465957861519e-13 exceeds_tol 0
+case (1, 'hybrid') checks 48 max_error 1.1112084379390954e-15 max_bound 6.443465957861519e-13 exceeds_tol 0
+case (1, 'raw') checks 48 max_error 1.0004929198336194 max_bound 17.777668229688622 exceeds_tol 42
+case (2, 'actual') checks 48 max_error 1.66573622107776e-15 max_bound 1.0200594903048086e-12 exceeds_tol 4
+case (2, 'direct') checks 48 max_error 1.0683450584800628e-15 max_bound 6.98645070759793e-13 exceeds_tol 0
+case (2, 'hybrid') checks 48 max_error 1.4601405135039663e-15 max_bound 7.641618742149043e-13 exceeds_tol 0
+case (2, 'raw') checks 48 max_error 1.4601405135039663e-15 max_bound 1.0112389442784075e-12 exceeds_tol 4
+case (3, 'actual') checks 48 max_error 1.3691422463223543e-16 max_bound 0.00021226142483952225 exceeds_tol 45
+case (3, 'direct') checks 48 max_error 8.604749622142014e-17 max_bound 7.575551765011885e-14 exceeds_tol 0
+case (3, 'hybrid') checks 48 max_error 8.604749622142014e-17 max_bound 7.575551765011885e-14 exceeds_tol 0
+case (3, 'raw') checks 48 max_error 0.03526458834804788 max_bound 1134565840.6382873 exceeds_tol 45
+exact alternate coefficient/output inclusion 768 exact interval corner inclusion 768
+PASS

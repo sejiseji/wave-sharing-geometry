@@ -1,0 +1,51 @@
+# Public log: machine-local path prefixes redacted; test output and measurement values retained.
+   Compiling dcws-exact-trial v0.1.0 ([verification-work]/bundle/dcws-rust-v0.1)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.95s
+     Running unittests src/lib.rs ([verification-work]/target/debug/build/dcws-exact-trial/aeb2165df7953f59/out/dcws_exact_trial-aeb2165df7953f59)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/bench.rs ([verification-work]/target/debug/build/dcws-exact-trial/925a9ca37c4ef966/out/bench-925a9ca37c4ef966)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs ([verification-work]/target/debug/build/dcws-exact-trial/134fde97189bfcd4/out/dcws_exact_trial-134fde97189bfcd4)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/difference.rs ([verification-work]/target/debug/build/dcws-exact-trial/c3bf3c29b67ed70f/out/difference-c3bf3c29b67ed70f)
+
+running 5 tests
+test actual_zero_overrides_surrogate_and_exact_baselines ... ok
+test signed_delayed_queries_and_reject ... ok
+test warm_kernel_contract ... ok
+test weak_edges_and_infinite ... ok
+test cutoffs_and_cones_many_cases ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.08s
+
+     Running tests/exact.rs ([verification-work]/target/debug/build/dcws-exact-trial/7703cc7e7b4b83f1/out/exact-7703cc7e7b4b83f1)
+
+running 7 tests
+test delayed_gain_and_fallback ... ok
+test bidirectional_certifies_far_receivers ... ok
+test endpoint_contract_and_nonzero_certificate ... ok
+test forced_matches_independent_event_sum ... ok
+test no_defect_and_exact_zero ... ok
+test reject_and_overflow ... ok
+test duhamel_and_bounds ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.16s
+
+   Doc-tests dcws_exact_trial
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

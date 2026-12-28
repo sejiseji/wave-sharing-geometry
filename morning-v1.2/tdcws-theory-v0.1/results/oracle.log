@@ -1,0 +1,3 @@
+explicit counterexamples: ordering, no reciprocity, A suffix, launch time, memory, cancellation, causal invalidation PASS
+36 seeded asymmetric schedules; exact coefficient checks 6132 certified unchanged 5153 potentially changed 979 cancelled potentials 42
+PASS

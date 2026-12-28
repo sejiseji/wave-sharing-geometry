@@ -1,0 +1,2 @@
+'TECWS.ordered_energy_product' depends on axioms: [propext]
+'TECWS.scalar_energy_preserved' depends on axioms: [propext, Quot.sound]

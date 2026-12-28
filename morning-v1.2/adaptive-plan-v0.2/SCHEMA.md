@@ -1,0 +1,25 @@
+# Adaptive evaluation input contract
+One CSV row per workload_id × mode × repeat. All modes within one workload must have identical requested output, model/time semantics, harness/measurement boundary, actual input, and query count. Repeats are repeated timing measurements, not independent workload samples.
+
+## Declared metadata (known before the test timing/selection)
+- workload_id: unique scenario. split_group: all variants that must not be distributed between train and test. split: train/test. model_key: common model lineage identity; default strict mode refuses crossing train/test with same model key. --allow-fixed-model permits a controlled fixed-model workload holdout, never independent model generalization.
+- family/harness: nearest-neighbor is calibrated only on same family + harness + method. Do not mix platforms, numeric contracts, unrelated timing boundaries, or cold/warm.
+- mode: direct, support, A-bank, CQWS, ECWS, DCWS, etc. Baseline policy uses direct if present, otherwise support; A-cache baseline uses A-bank then CQWS if present. No implicit warm cache.
+- n, edges, horizon, sources, receivers, variants, events_per_query: fixed feature vector; if potential rather than exact edge count is used, document. planned_queries: declared expected total queries, not future actual count. A known batch count may equal actual_queries; separate scenario when unknown.
+- actual_queries, observations: evaluation target size (not supplied to test predictor). For training only, actual_queries normalizes observed query cost. Positive integer counts.
+- epsilon, logical_peak_budget: declared bounds in same units. For exact dyadic arithmetic, normalize both errors to identical real value units (or consistently scaled integer units; document).
+- certified: 1 only if independent method contract establishes candidate correctness for all requested inputs including fallback and numeric arithmetic. 0 for merely observed agreement.
+- error_bound: conservative certificate known from method and input, **not** observed max error. Unknown blank. An adaptive method with guaranteed exact fallback can declare its verified tolerance budget. Runtime evidence goes separately in actual_error.
+- logical_peak_bound: conservative pre-execution logical peak bytes based on candidate's own declarations; known array estimates are distinct from full allocator/process/GPU peak. Unknown blank. Do not insert retained payload here. Budget applies to the declared logical bound, not OS available memory. In uncertain workload scenarios, actual query-dependent peak estimates are not valid prospective inputs unless upper bounded from a declared contract.
+
+## Outcome measurements (not predictor input on test)
+- repeat: unique within workload/mode.
+- prep_us, query_us: times in microseconds; total = sum from each repeat, median over repeats. Include all actual outputs; direct fallback included within query cost. Graph-build exclusion or warm bank setup only if identical/declared.
+- actual_error: observed maximum absolute error vs matching reference, blank if unavailable; check against error_bound and epsilon, not used to select. A contract violation invalidates numerical correctness for that candidate; it is reported and no safe claim follows.
+- fallback_solves: number of real direct fallback solves, **not** number of rejected output values. fallback_observations: corresponding output values. prep_unit_solves: true precompute solve count; direct_query_solves: non-fallback direct query solve count; retained_logical_bytes: resident cache payload/metadata defined by author. Blank if unavailable, not zero. Do not conflate direct query with fallback.
+
+## Evaluation
+The selector uses only declared inputs and nearest same-family/harness/mode feasible training workload, via sum of absolute log1p feature differences. Tie by workload_id. Prediction = median train preparation + median train query time per actual query × test planned queries. No tuning or held-out durations/actual queries used to select. With no priced feasible mode, use declared feasible direct baseline or refuse. Oracle uses observed held-out median time among candidates passing declared feasibility, strictly retrospective. It is not future-aware selector. Report contract violations separately.
+--cost-only explicitly disables certificate and memory gate to study timing behavior only. Output labels retrospective best measured cost only; no certified feasibility or deployment claim. Even there output observed correctness and unknown bounds. 
+
+delta_nnz is an optional nonnegative coefficient-support count, a feature known from the operator difference; blank if not known. --pool-families explicitly permits nearest same-harness/mode calibration across family labels if the identical family has no viable training candidate. Use only within identical solver/numeric/timing semantics; default is no pooling. Variants and events_per_query are declared features. Separate simple support baseline is reported when present. LOLO exact adapter groups by base ring size to avoid leakage among variants of one base reference.

@@ -1,0 +1,78 @@
+# Public log: machine-local path prefixes redacted; test output and measurement values retained.
+   Compiling dcws-physics-v01 v0.1.0 ([bundle-root]/dcws-physics-v0.1)
+warning: unused imports: `fmt::Write` and `fs`
+ --> src/bin/nonlocal.rs:4:25
+  |
+4 | use std::{time::Instant,fs,fmt::Write};
+  |                         ^^ ^^^^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: constant `TOLS` is never used
+  --> src/bin/nonlocal.rs:12:7
+   |
+12 | const TOLS:[f64;2]=[1e-6,1e-3];
+   |       ^^^^
+   |
+   = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: function `locations` is never used
+   --> src/bin/nonlocal.rs:124:4
+    |
+124 | fn locations(mode:&str)->([usize;NS],[usize;NR]){
+    |    ^^^^^^^^^
+
+warning: function `inputs` is never used
+   --> src/bin/nonlocal.rs:131:4
+    |
+131 | fn inputs(q:usize)->Vec<Ev>{
+    |    ^^^^^^
+
+warning: method `bytes` is never used
+   --> src/bin/nonlocal.rs:167:8
+    |
+142 | impl Base{
+    | --------- method in this implementation
+...
+167 |     fn bytes(&self)->usize{self.offsets.len()*8+self.slot.len()*8+self.obs.len()*8+self.residual.len()*8}
+    |        ^^^^^
+
+warning: method `bytes` is never used
+   --> src/bin/nonlocal.rs:174:8
+    |
+170 | impl<'a> Patch<'a>{
+    | ------------------ method in this implementation
+...
+174 |     fn bytes(&self)->usize{(self.source.len()+self.recv.len())*H*8}
+    |        ^^^^^
+
+warning: method `bytes` is never used
+   --> src/bin/nonlocal.rs:191:8
+    |
+177 | impl Actual {
+    | ----------- method in this implementation
+...
+191 |     fn bytes(&self)->usize{(self.values.len()+self.bound.len())*8}
+    |        ^^^^^
+
+warning: function `timed` is never used
+   --> src/bin/nonlocal.rs:232:4
+    |
+232 | fn timed<T>(f:impl FnOnce()->T)->(T,f64){let now=Instant::now();let x=f();std::hint::black_box(&x);(x,now.elapsed().as_secs_f64()*1...
+    |    ^^^^^
+
+warning: function `verify` is never used
+   --> src/bin/nonlocal.rs:233:4
+    |
+233 | fn verify(refs:&[Out],tests:&[Out],tol:f64)->(f64,f64,usize,usize,usize,usize){
+    |    ^^^^^^
+
+warning: function `run` is never used
+   --> src/bin/nonlocal.rs:252:4
+    |
+252 | fn run(mode:&str,qc:usize,tol:f64,rep:usize)->String{
+    |    ^^^
+
+warning: `dcws-physics-v01` (bin "nonlocal") generated 10 warnings (run `cargo fix --bin "nonlocal" -p dcws-physics-v01` to apply 1 suggestion)
+    Finished `release` profile [optimized] target(s) in 0.42s
+     Running `target/release/nonlocal`

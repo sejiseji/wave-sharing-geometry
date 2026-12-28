@@ -1,0 +1,2 @@
+ba59b1636ee45b682a6af4adb6e2c1000b2c77ae293b401da070964da0559d5a  ../dcws-physics-v0.1/results/nonlocal-run1.csv
+1e097620bedad875594b82f02a9e6141b98a6ed2776d1af88a8c08da72d49b0d  ../dcws-physics-v0.1/results/nonlocal-run2.csv

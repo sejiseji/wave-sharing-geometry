@@ -1,0 +1,22 @@
+# Public log: machine-local path prefixes redacted; test output and measurement values retained.
+   Compiling tdcws_overlay v0.1.0 ([bundle-root]/tdcws-overlay-peer)
+warning: unused import: `std::sync::Arc`
+ --> tests/adversarial.rs:2:5
+  |
+2 | use std::sync::Arc;
+  |     ^^^^^^^^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: `tdcws_overlay` (test "adversarial") generated 1 warning (run `cargo fix --test "adversarial" -p tdcws_overlay` to apply 1 suggestion)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.14s
+     Running tests/adversarial.rs (target/debug/build/tdcws_overlay/29cd488a2bb0102e/out/adversarial-29cd488a2bb0102e)
+
+running 3 tests
+test temporal_order_no_reciprocity_after_compaction ... ok
+test dirty_unchanged_revert_and_branch ... ok
+independent dense finite-schedule coefficient checks 561312
+test independent_seeded_revision_oracle ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.65s
+

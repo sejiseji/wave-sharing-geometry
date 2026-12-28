@@ -1,0 +1,64 @@
+# Public log: machine-local path prefixes redacted; test output and measurement values retained.
+   Compiling tdcws_overlay v0.1.0 ([verification-work]/bundle/tdcws-overlay-peer)
+warning: unused import: `std::sync::Arc`
+ --> tests/adversarial.rs:2:5
+  |
+2 | use std::sync::Arc;
+  |     ^^^^^^^^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: `tdcws_overlay` (test "adversarial") generated 1 warning (run `cargo fix --test "adversarial" -p tdcws_overlay` to apply 1 suggestion)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.16s
+     Running unittests src/lib.rs ([verification-work]/target/debug/build/tdcws_overlay/d966ea1ae7e3a1e5/out/tdcws_overlay-d966ea1ae7e3a1e5)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/bench.rs ([verification-work]/target/debug/build/tdcws_overlay/ee69ef28bf4c2cfb/out/bench-ee69ef28bf4c2cfb)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/memory.rs ([verification-work]/target/debug/build/tdcws_overlay/49a873b7a1fed98b/out/memory-49a873b7a1fed98b)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/adversarial.rs ([verification-work]/target/debug/build/tdcws_overlay/29cd488a2bb0102e/out/adversarial-29cd488a2bb0102e)
+
+running 3 tests
+test dirty_unchanged_revert_and_branch ... ok
+test temporal_order_no_reciprocity_after_compaction ... ok
+test independent_seeded_revision_oracle ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.66s
+
+     Running tests/baseline.rs ([verification-work]/target/debug/build/tdcws_overlay/a267b32119fdbd84/out/baseline-a267b32119fdbd84)
+
+running 4 tests
+test boundaries ... ok
+test temporal_order ... ok
+test weak_deletion_diagonal ... ok
+test overflow ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/overlay.rs ([verification-work]/target/debug/build/tdcws_overlay/78a250b0c00501fb/out/overlay-78a250b0c00501fb)
+
+running 3 tests
+test overlapping_reverting_zero_depth ... ok
+test overflow_atomic ... ok
+test seeded_multigeneration ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.28s
+
+   Doc-tests tdcws_overlay
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

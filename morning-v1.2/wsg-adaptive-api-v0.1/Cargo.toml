@@ -1,0 +1,9 @@
+[package]
+name="wsg-adaptive-api"
+version="0.1.0"
+edition="2021"
+publish=false
+[dependencies]
+wsg-core={path="../release-v1.0-candidate/wsg-core"}
+dcws-exact-trial={path="../dcws-rust-v0.1"}
+wsg-temporal-factor={path="../overnight-v1.1/temporal-factor"}

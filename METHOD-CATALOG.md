@@ -24,3 +24,8 @@ Add a separate record without changing verified prior methods, proofs or tests:
 6. Prior work, research distinction, applications and safety limitations.
 
 Only CQWS-001 is currently registered as research-reviewed.
+
+
+## Additional exploratory research (2026-12-29)
+
+See [morning-v1.2/README.md](morning-v1.2/README.md) ([日本語](morning-v1.2/README.ja.md)) for candidate ECWS-011, DCWS-012, TDCWS-013, TAWS-014 and TECWS-015. These candidates are separately archived with conditional definitions, experiments, counterexamples and AI-assisted independent checks. They are not promoted to the frozen CQWS core; the historical v0.5 status above describes that earlier review.

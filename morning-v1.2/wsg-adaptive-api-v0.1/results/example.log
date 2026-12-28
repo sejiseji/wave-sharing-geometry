@@ -1,0 +1,5 @@
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.00s
+     Running `target/debug/examples/typed`
+dyadic 64 certified exact intervals, 0 fallbacks
+float evidence (not certified): EmpiricalAgainstDirect { max_abs_difference: 0.0, tolerance: 1e-12, compared_values: 32 }
+temporal empirical evidence: EmpiricalAgainstDirect { max_abs_difference: 0.0, tolerance: 1e-12, compared_values: 32 }

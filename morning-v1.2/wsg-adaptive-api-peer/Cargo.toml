@@ -1,0 +1,7 @@
+[package]
+name="wsg-adaptive-independent-qa"
+version="0.1.0"
+edition="2021"
+publish=false
+[dependencies]
+wsg-adaptive-api={path="../wsg-adaptive-api-v0.1"}

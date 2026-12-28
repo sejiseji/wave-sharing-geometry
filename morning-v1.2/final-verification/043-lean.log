@@ -1,0 +1,2 @@
+'ConstantSplit.projection_zero_sum' depends on axioms: [propext, Quot.sound]
+'ConstantSplit.homogeneous_constant_mode' depends on axioms: [propext, Quot.sound]

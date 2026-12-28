@@ -1,0 +1,47 @@
+# Public log: machine-local path prefixes redacted; test output and measurement values retained.
+   Compiling taws_weighted v0.1.0 ([verification-work]/bundle/taws-weighted-v0.1)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.82s
+     Running unittests src/lib.rs ([verification-work]/target/debug/build/taws_weighted/e7b6479159cedb75/out/taws_weighted-e7b6479159cedb75)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/bench.rs ([verification-work]/target/debug/build/taws_weighted/a454e2c8504626aa/out/bench-a454e2c8504626aa)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/holdout.rs ([verification-work]/target/debug/build/taws_weighted/b8152d17645d93c1/out/holdout-b8152d17645d93c1)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/baseline.rs ([verification-work]/target/debug/build/taws_weighted/5d9a9b937e3dda6d/out/baseline-5d9a9b937e3dda6d)
+
+running 5 tests
+test double_star_mixed ... ok
+test ordered_nonreciprocity ... ok
+test provenance_bounds_and_overflow ... ok
+test exhaustive_cover ... ok
+test seeded_asymmetric_all_queries ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.08s
+
+     Running tests/weighted.rs ([verification-work]/target/debug/build/taws_weighted/8dba19a5c8a56dc1/out/weighted-8dba19a5c8a56dc1)
+
+running 3 tests
+test count_vs_work_reversal_and_bounds ... ok
+test every_two_by_two_equal_age_graph ... ok
+test seeded_heterogeneous_prefix_choices ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.06s
+
+   Doc-tests taws_weighted
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

@@ -1,0 +1,14 @@
+# Public log: machine-local path prefixes redacted; test output and measurement values retained.
+     Locking 2 packages to highest compatible versions
+   Compiling wsg-core v1.0.0-rc.1 ([bundle-root]/release-v1.0-candidate/wsg-core)
+   Compiling dcws-exact-trial v0.1.0 ([bundle-root]/dcws-rust-v0.1)
+   Compiling wsg-zero-preflight v0.1.0 ([bundle-root]/adaptive-plan-v0.3-preflight)
+    Finished `release` profile [optimized] target(s) in 0.80s
+     Running unittests src/main.rs (target/release/build/wsg-zero-preflight/bd434bf72da49962/out/wsg_zero_preflight-bd434bf72da49962)
+
+running 2 tests
+test tests::disconnected_and_signed_cancellation ... ok
+test tests::boundary_delay_and_weak_edge ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

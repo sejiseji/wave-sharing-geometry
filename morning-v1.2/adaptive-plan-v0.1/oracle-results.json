@@ -1,0 +1,84 @@
+{
+  "exhaustive_cases": 1700,
+  "short": [
+    70,
+    [
+      "support"
+    ]
+  ],
+  "long": [
+    280,
+    [
+      "CQWS",
+      "CQWS",
+      "CQWS",
+      "CQWS",
+      "CQWS",
+      "CQWS",
+      "CQWS",
+      "CQWS",
+      "CQWS",
+      "CQWS",
+      "CQWS",
+      "CQWS"
+    ]
+  ],
+  "myopic": [
+    730,
+    [
+      "support",
+      "support",
+      "support",
+      "support",
+      "support",
+      "support",
+      "support",
+      "support",
+      "support",
+      "support",
+      "support",
+      "support"
+    ]
+  ],
+  "same_solve_different_miss_counts": [
+    [
+      118,
+      52,
+      1
+    ],
+    [
+      118,
+      52,
+      4
+    ]
+  ],
+  "static_reuse_regret": {
+    "rent": {
+      "1": 0,
+      "12": 440
+    },
+    "buy": {
+      "1": 55,
+      "12": 0
+    }
+  },
+  "known_dcws": [
+    100,
+    [
+      "B-bank",
+      "B-bank",
+      "B-bank",
+      "B-bank"
+    ]
+  ],
+  "bounded_ecws": [
+    132,
+    [
+      "B-bank",
+      "B-bank",
+      "B-bank",
+      "B-bank"
+    ]
+  ],
+  "no_feasible": null
+}

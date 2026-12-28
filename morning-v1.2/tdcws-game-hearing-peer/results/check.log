@@ -1,0 +1,12 @@
+independent exact same-age and reciprocity counterexamples; prefix q<18 independence PASS; CSV exact threshold 116 rows
+summary all median/min/max columns verified
+late 1 0.0603 0.0802 2.5971 2.7185 4.2111 1.6771 0.3604 nonzero/true/stale/flips ['79', '65', '19', '1']
+late 8 0.4156 0.4586 2.3601 2.5005 3.8993 1.5868 0.3973 nonzero/true/stale/flips ['623', '521', '142', '4']
+late 32 1.5696 1.4641 2.4086 2.5031 4.0393 1.7514 0.5901 nonzero/true/stale/flips ['2517', '2145', '568', '14']
+early 1 0.054 0.0689 2.2899 2.4513 3.8812 1.6247 0.4664 nonzero/true/stale/flips ['85', '60', '78', '8']
+early 8 0.414 0.4611 2.3022 2.4453 3.9221 1.6556 0.5128 nonzero/true/stale/flips ['648', '534', '290', '16']
+early 32 1.5869 1.5182 2.4079 2.487 4.0861 1.8226 0.6748 nonzero/true/stale/flips ['2554', '2136', '1098', '60']
+late+early+mixed 1 0.1872 0.2309 7.0465 7.3748 7.5856 5.2694 1.8053 nonzero/true/stale/flips ['241', '180', '140', '14']
+late+early+mixed 8 1.2871 1.4956 7.1611 7.4067 7.8759 5.5663 2.1111 nonzero/true/stale/flips ['1887', '1572', '810', '44']
+late+early+mixed 32 4.8972 4.7115 7.4244 7.516 8.5024 6.1735 2.7165 nonzero/true/stale/flips ['7573', '6422', '3164', '164']
+PASS 96 independent exact sessions / 11136 actual observations, matching stale values, all 72 log rows

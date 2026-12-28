@@ -1,0 +1,7 @@
+strict_nonlocal_antipode_coefficient -12800/718928929719
+Fraction exact inclusion 192 returned/proxy values, fallback 22
+direct max_exact_error 1.0906387057885875e-15 max_certified_bound 8.187613911658628e-13
+actual max_exact_error 5.698258026515313e-16 max_certified_bound 9.878953338254006e-13
+raw_proxy max_exact_error 0.1675997835833758 max_certified_bound 1.7540915195588536
+hybrid max_exact_error 1.957340066242578e-05 max_certified_bound 0.00080737103017273
+Fraction exact interval enclosure 24 operations, subnormal/underflow included

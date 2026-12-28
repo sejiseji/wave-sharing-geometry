@@ -1,0 +1,4 @@
+'OverlayLookup.delta_exact' depends on axioms: [propext, Quot.sound]
+'OverlayLookup.chain_exact' does not depend on any axioms
+'OverlayLookup.compact_exact' does not depend on any axioms
+'OverlayLookup.coalesce_exact' depends on axioms: [propext, Quot.sound]

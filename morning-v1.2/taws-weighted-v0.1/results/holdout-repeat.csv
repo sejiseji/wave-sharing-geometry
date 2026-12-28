@@ -1,0 +1,9 @@
+case,strategy,queries,nonzero,groups,steps,work_proxy,plan_plus_1_us,plan_plus_16_us,plan_plus_64_us
+holdout_disconnected_sparse,Forward,50,35,23,439,262560,178.500,2210.917,6543.292
+holdout_disconnected_sparse,Adjoint,50,35,23,73,44640,13.125,182.709,724.792
+holdout_disconnected_sparse,UnitCover,50,35,2,40,24000,15.584,143.458,549.083
+holdout_disconnected_sparse,WeightedPrefix,50,35,2,24,14400,104.292,173.084,393.708
+holdout_dense_component,Forward,64,39,32,640,384000,246.250,3761.583,14787.291
+holdout_dense_component,Adjoint,64,39,33,113,69216,24.000,356.708,1401.083
+holdout_dense_component,UnitCover,64,39,2,40,24000,20.875,235.250,986.875
+holdout_dense_component,WeightedPrefix,64,39,2,25,15072,169.250,255.875,599.958

@@ -1,0 +1,13 @@
+closed 1 [1, 1, 1] [0, 0, 0] direct:22.437 / support:3.458 / A-bank:28.354 / preflight-cold:30.562 / preflight-ready:0.771
+closed 16 [16, 16, 16] [0, 0, 0] direct:354.167 / support:20.229 / A-bank:47.666 / preflight-cold:30.687 / preflight-ready:1.042
+far-open 1 [1, 1, 1] [0, 0, 0] direct:22.188 / support:5.749 / A-bank:30.292 / preflight-cold:30.312 / preflight-ready:0.688
+far-open 16 [16, 16, 16] [0, 0, 0] direct:346.104 / support:32.770 / A-bank:59.542 / preflight-cold:30.354 / preflight-ready:1.042
+full-field 1 [0, 0, 0] [2048, 1833, 1850] direct:23.667 / support:29.813 / A-bank:211.230 / preflight-cold:52.645 / preflight-ready:24.583
+full-field 16 [0, 0, 0] [33152, 32116, 31684] direct:380.062 / support:406.167 / A-bank:1226.626 / preflight-cold:414.333 / preflight-ready:385.313
+mixed 1 [0, 0, 0] [47, 43, 41] direct:22.084 / support:26.084 / A-bank:109.208 / preflight-cold:52.604 / preflight-ready:23.146
+mixed 16 [8, 8, 8] [380, 356, 365] direct:342.062 / support:200.875 / A-bank:151.583 / preflight-cold:207.291 / preflight-ready:178.020
+near 1 [0, 0, 0] [47, 43, 41] direct:22.395 / support:26.501 / A-bank:109.855 / preflight-cold:53.375 / preflight-ready:23.605
+near 16 [0, 0, 0] [756, 730, 715] direct:359.458 / support:373.562 / A-bank:145.646 / preflight-cold:390.458 / preflight-ready:360.896
+weak-shortcut 1 [0, 0, 0] [52, 54, 65] direct:19.812 / support:26.187 / A-bank:128.313 / preflight-cold:48.501 / preflight-ready:21.000
+weak-shortcut 16 [0, 0, 0] [748, 784, 970] direct:315.125 / support:347.396 / A-bank:185.500 / preflight-cold:347.271 / preflight-ready:317.645
+cases 36 timing_rows 1800 observations 225488 zero_queries 126

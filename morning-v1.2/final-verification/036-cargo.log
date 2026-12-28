@@ -1,0 +1,49 @@
+# Public log: machine-local path prefixes redacted; test output and measurement values retained.
+   Compiling wsg-adaptive-api v0.1.0 ([verification-work]/bundle/wsg-adaptive-api-v0.1)
+   Compiling wsg-adaptive-independent-qa v0.1.0 ([verification-work]/bundle/wsg-adaptive-api-peer)
+warning: unused dependency `wsg-adaptive-api`
+ --> Cargo.toml:7:1
+  |
+7 | wsg-adaptive-api={path="../wsg-adaptive-api-v0.1"}
+  | ^^^^^^^^^^^^^^^^
+  |
+  = note: `cargo::unused_dependencies` is set to `warn` by default
+help: consider removing the dependency on `wsg-adaptive-api`
+help: to still use for development builds, move to `dev-dependencies`
+warning: `wsg-adaptive-independent-qa` (manifest) generated 1 warning
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.43s
+     Running unittests src/lib.rs ([verification-work]/target/debug/build/wsg-adaptive-independent-qa/75a086d893dc0ebb/out/wsg_adaptive_independent_qa-75a086d893dc0ebb)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/exact.rs ([verification-work]/target/debug/build/wsg-adaptive-independent-qa/a50a3f04ed0bca76/out/exact-a50a3f04ed0bca76)
+
+running 4 tests
+test admission_matrix_and_numeric_not_interchangeable ... ok
+test exact_value_contract_order_version_and_budget ... ok
+test malformed_boundaries ... ok
+test certified_intervals_against_independent_exact ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/float_temporal.rs ([verification-work]/target/debug/build/wsg-adaptive-independent-qa/1f26028f4f199d15/out/float_temporal-1f26028f4f199d15)
+
+running 3 tests
+test advisory_rejects_mismatched_domain_unknown_peak_and_duplicates ... ok
+test float_empirical_never_certifies_and_rejects_stale ... ok
+test temporal_catalog_identity_pair_budget_and_empirical ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests wsg_adaptive_independent_qa
+
+running 4 tests
+test src/lib.rs - (line 18) - compile fail ... ok
+test src/lib.rs - (line 11) - compile fail ... ok
+test src/lib.rs - (line 3) - compile fail ... ok
+test src/lib.rs - (line 7) - compile fail ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.05s
+

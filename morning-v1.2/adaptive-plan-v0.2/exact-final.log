@@ -1,0 +1,56 @@
+16384 viable 4 chosen 4 best 4 median regret 1 worst 1 chosen modes Counter({'direct': 4})
+short_single direct direct 1
+diagonal_12 REJECT/UNPRICED []
+disconnected_B_6 direct direct 1
+homogeneous_6 direct direct 1
+removed_12 REJECT/UNPRICED []
+local_near_12 REJECT/UNPRICED []
+local_offsite_12 REJECT/UNPRICED []
+long_far_24 REJECT/UNPRICED []
+long_full_4 REJECT/UNPRICED []
+long_mixed_1 direct direct 1
+long_mixed_24 REJECT/UNPRICED []
+long_nonzero_24 REJECT/UNPRICED []
+long_zero_24 REJECT/UNPRICED []
+131072 viable 12 chosen 12 best 9 median regret 1 worst 1.412116587602669219749922616 chosen modes Counter({'direct': 6, 'support': 4, 'DCWS': 2})
+short_single direct direct 1
+diagonal_12 DCWS direct 1.412116587602669219749922616
+disconnected_B_6 direct direct 1
+homogeneous_6 DCWS DCWS 1
+removed_12 direct support 1.038996416772021485398171366
+local_near_12 direct direct 1
+local_offsite_12 direct direct 1
+long_far_24 support support 1
+long_full_4 REJECT/UNPRICED []
+long_mixed_1 direct direct 1
+long_mixed_24 support direct 1.003242076796586049905504268
+long_nonzero_24 support support 1
+long_zero_24 support support 1
+1048576 viable 13 chosen 13 best 11 median regret 1 worst 13.97694485641094782256977215 chosen modes Counter({'A-bank': 8, 'direct': 5})
+short_single direct direct 1
+diagonal_12 A-bank A-bank 1
+disconnected_B_6 direct direct 1
+homogeneous_6 direct A-bank 1.929744606552040484152585008
+removed_12 A-bank A-bank 1
+local_near_12 A-bank A-bank 1
+local_offsite_12 A-bank A-bank 1
+long_far_24 A-bank A-bank 1
+long_full_4 direct direct 1
+long_mixed_1 direct direct 1
+long_mixed_24 A-bank A-bank 1
+long_nonzero_24 A-bank A-bank 1
+long_zero_24 A-bank support 13.97694485641094782256977215
+16777216 viable 13 chosen 13 best 11 median regret 1 worst 13.97694485641094782256977215 chosen modes Counter({'A-bank': 8, 'direct': 5})
+short_single direct direct 1
+diagonal_12 A-bank A-bank 1
+disconnected_B_6 direct direct 1
+homogeneous_6 direct A-bank 1.929744606552040484152585008
+removed_12 A-bank A-bank 1
+local_near_12 A-bank A-bank 1
+local_offsite_12 A-bank A-bank 1
+long_far_24 A-bank A-bank 1
+long_full_4 direct direct 1
+long_mixed_1 direct direct 1
+long_mixed_24 A-bank A-bank 1
+long_nonzero_24 A-bank A-bank 1
+long_zero_24 A-bank support 13.97694485641094782256977215

@@ -1,0 +1,5 @@
+case,method,pre_update_live,peak_live,peak_extra,post_update_both_live,post_drop_old_live
+late,clone,4563932,6837860,2273928,6836516,4563932
+late,overlay,4564076,4588020,23944,4568212,4568212
+large,clone,4563932,7035940,2472008,6836516,4563932
+large,overlay,4564076,5587124,1023048,5369364,5369364

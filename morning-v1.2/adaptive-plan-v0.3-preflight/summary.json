@@ -1,0 +1,2218 @@
+{
+  "cases": 36,
+  "timing_rows": 1800,
+  "observations": 225488,
+  "proved_zero_queries": 126,
+  "per_layout": [
+    {
+      "layout": "closed",
+      "queries": 1,
+      "zero_queries": [
+        1,
+        1,
+        1
+      ],
+      "nonzero_observations": [
+        0,
+        0,
+        0
+      ],
+      "direct": {
+        "prep_us": 0.0,
+        "query_us": 22.4165,
+        "total_us": 22.436999999999998,
+        "solves": 1.0,
+        "extra_requested_array_bytes": 0.0
+      },
+      "support": {
+        "prep_us": 3.3754999999999997,
+        "query_us": 0.083,
+        "total_us": 3.4585,
+        "solves": 0.0,
+        "extra_requested_array_bytes": 128.0
+      },
+      "A-bank": {
+        "prep_us": 28.0,
+        "query_us": 0.35450000000000004,
+        "total_us": 28.354,
+        "solves": 0.0,
+        "extra_requested_array_bytes": 320.0
+      },
+      "preflight-cold": {
+        "prep_us": 30.458,
+        "query_us": 0.042,
+        "total_us": 30.5625,
+        "solves": 0.0,
+        "extra_requested_array_bytes": 11520.0
+      },
+      "preflight-ready": {
+        "prep_us": 0.709,
+        "query_us": 0.042,
+        "total_us": 0.771,
+        "solves": 0.0,
+        "extra_requested_array_bytes": 11520.0
+      }
+    },
+    {
+      "layout": "closed",
+      "queries": 16,
+      "zero_queries": [
+        16,
+        16,
+        16
+      ],
+      "nonzero_observations": [
+        0,
+        0,
+        0
+      ],
+      "direct": {
+        "prep_us": 0.0,
+        "query_us": 354.1455,
+        "total_us": 354.16650000000004,
+        "solves": 16.0,
+        "extra_requested_array_bytes": 0.0
+      },
+      "support": {
+        "prep_us": 18.2915,
+        "query_us": 2.1455,
+        "total_us": 20.229,
+        "solves": 0.0,
+        "extra_requested_array_bytes": 536.0
+      },
+      "A-bank": {
+        "prep_us": 42.8125,
+        "query_us": 4.9165,
+        "total_us": 47.6665,
+        "solves": 0.0,
+        "extra_requested_array_bytes": 1544.0
+      },
+      "preflight-cold": {
+        "prep_us": 30.375,
+        "query_us": 0.292,
+        "total_us": 30.686999999999998,
+        "solves": 0.0,
+        "extra_requested_array_bytes": 11520.0
+      },
+      "preflight-ready": {
+        "prep_us": 0.75,
+        "query_us": 0.292,
+        "total_us": 1.042,
+        "solves": 0.0,
+        "extra_requested_array_bytes": 11520.0
+      }
+    },
+    {
+      "layout": "far-open",
+      "queries": 1,
+      "zero_queries": [
+        1,
+        1,
+        1
+      ],
+      "nonzero_observations": [
+        0,
+        0,
+        0
+      ],
+      "direct": {
+        "prep_us": 0.0,
+        "query_us": 22.1665,
+        "total_us": 22.1875,
+        "solves": 1.0,
+        "extra_requested_array_bytes": 0.0
+      },
+      "support": {
+        "prep_us": 5.666,
+        "query_us": 0.084,
+        "total_us": 5.749499999999999,
+        "solves": 0.0,
+        "extra_requested_array_bytes": 128.0
+      },
+      "A-bank": {
+        "prep_us": 29.9585,
+        "query_us": 0.333,
+        "total_us": 30.292,
+        "solves": 0.0,
+        "extra_requested_array_bytes": 320.0
+      },
+      "preflight-cold": {
+        "prep_us": 30.2705,
+        "query_us": 0.042,
+        "total_us": 30.3125,
+        "solves": 0.0,
+        "extra_requested_array_bytes": 11536.0
+      },
+      "preflight-ready": {
+        "prep_us": 0.625,
+        "query_us": 0.042,
+        "total_us": 0.6875,
+        "solves": 0.0,
+        "extra_requested_array_bytes": 11536.0
+      }
+    },
+    {
+      "layout": "far-open",
+      "queries": 16,
+      "zero_queries": [
+        16,
+        16,
+        16
+      ],
+      "nonzero_observations": [
+        0,
+        0,
+        0
+      ],
+      "direct": {
+        "prep_us": 0.0,
+        "query_us": 346.10400000000004,
+        "total_us": 346.10400000000004,
+        "solves": 16.0,
+        "extra_requested_array_bytes": 0.0
+      },
+      "support": {
+        "prep_us": 30.811999999999998,
+        "query_us": 1.7915,
+        "total_us": 32.7705,
+        "solves": 0.0,
+        "extra_requested_array_bytes": 536.0
+      },
+      "A-bank": {
+        "prep_us": 54.9165,
+        "query_us": 4.625,
+        "total_us": 59.542,
+        "solves": 0.0,
+        "extra_requested_array_bytes": 1544.0
+      },
+      "preflight-cold": {
+        "prep_us": 30.021,
+        "query_us": 0.292,
+        "total_us": 30.354,
+        "solves": 0.0,
+        "extra_requested_array_bytes": 11536.0
+      },
+      "preflight-ready": {
+        "prep_us": 0.75,
+        "query_us": 0.292,
+        "total_us": 1.0415,
+        "solves": 0.0,
+        "extra_requested_array_bytes": 11536.0
+      }
+    },
+    {
+      "layout": "full-field",
+      "queries": 1,
+      "zero_queries": [
+        0,
+        0,
+        0
+      ],
+      "nonzero_observations": [
+        2048,
+        1833,
+        1850
+      ],
+      "direct": {
+        "prep_us": 0.0,
+        "query_us": 23.646,
+        "total_us": 23.667,
+        "solves": 1.0,
+        "extra_requested_array_bytes": 0.0
+      },
+      "support": {
+        "prep_us": 6.604,
+        "query_us": 23.6875,
+        "total_us": 29.813499999999998,
+        "solves": 1.0,
+        "extra_requested_array_bytes": 6176.0
+      },
+      "A-bank": {
+        "prep_us": 166.20850000000002,
+        "query_us": 45.083,
+        "total_us": 211.2295,
+        "solves": 4.0,
+        "extra_requested_array_bytes": 160224.0
+      },
+      "preflight-cold": {
+        "prep_us": 28.625,
+        "query_us": 23.9375,
+        "total_us": 52.6455,
+        "solves": 1.0,
+        "extra_requested_array_bytes": 11568.0
+      },
+      "preflight-ready": {
+        "prep_us": 0.917,
+        "query_us": 23.6875,
+        "total_us": 24.583,
+        "solves": 1.0,
+        "extra_requested_array_bytes": 11568.0
+      }
+    },
+    {
+      "layout": "full-field",
+      "queries": 16,
+      "zero_queries": [
+        0,
+        0,
+        0
+      ],
+      "nonzero_observations": [
+        33152,
+        32116,
+        31684
+      ],
+      "direct": {
+        "prep_us": 0.0,
+        "query_us": 380.04150000000004,
+        "total_us": 380.0625,
+        "solves": 16.0,
+        "extra_requested_array_bytes": 0.0
+      },
+      "support": {
+        "prep_us": 15.479,
+        "query_us": 386.396,
+        "total_us": 406.16650000000004,
+        "solves": 16.0,
+        "extra_requested_array_bytes": 11336.0
+      },
+      "A-bank": {
+        "prep_us": 416.35450000000003,
+        "query_us": 793.8330000000001,
+        "total_us": 1226.6255,
+        "solves": 9.0,
+        "extra_requested_array_bytes": 354088.0
+      },
+      "preflight-cold": {
+        "prep_us": 28.146,
+        "query_us": 385.04150000000004,
+        "total_us": 414.33349999999996,
+        "solves": 16.0,
+        "extra_requested_array_bytes": 11568.0
+      },
+      "preflight-ready": {
+        "prep_us": 0.9584999999999999,
+        "query_us": 384.375,
+        "total_us": 385.313,
+        "solves": 16.0,
+        "extra_requested_array_bytes": 11568.0
+      }
+    },
+    {
+      "layout": "mixed",
+      "queries": 1,
+      "zero_queries": [
+        0,
+        0,
+        0
+      ],
+      "nonzero_observations": [
+        47,
+        43,
+        41
+      ],
+      "direct": {
+        "prep_us": 0.0,
+        "query_us": 22.0835,
+        "total_us": 22.0835,
+        "solves": 1.0,
+        "extra_requested_array_bytes": 0.0
+      },
+      "support": {
+        "prep_us": 4.896,
+        "query_us": 21.9375,
+        "total_us": 26.0835,
+        "solves": 1.0,
+        "extra_requested_array_bytes": 128.0
+      },
+      "A-bank": {
+        "prep_us": 108.229,
+        "query_us": 1.0,
+        "total_us": 109.208,
+        "solves": 4.0,
+        "extra_requested_array_bytes": 3456.0
+      },
+      "preflight-cold": {
+        "prep_us": 30.083,
+        "query_us": 22.2295,
+        "total_us": 52.604,
+        "solves": 1.0,
+        "extra_requested_array_bytes": 11568.0
+      },
+      "preflight-ready": {
+        "prep_us": 1.1045,
+        "query_us": 22.124499999999998,
+        "total_us": 23.146,
+        "solves": 1.0,
+        "extra_requested_array_bytes": 11568.0
+      }
+    },
+    {
+      "layout": "mixed",
+      "queries": 16,
+      "zero_queries": [
+        8,
+        8,
+        8
+      ],
+      "nonzero_observations": [
+        380,
+        356,
+        365
+      ],
+      "direct": {
+        "prep_us": 0.0,
+        "query_us": 342.0625,
+        "total_us": 342.0625,
+        "solves": 16.0,
+        "extra_requested_array_bytes": 0.0
+      },
+      "support": {
+        "prep_us": 24.124499999999998,
+        "query_us": 176.2505,
+        "total_us": 200.8745,
+        "solves": 8.0,
+        "extra_requested_array_bytes": 464.0
+      },
+      "A-bank": {
+        "prep_us": 140.625,
+        "query_us": 10.9585,
+        "total_us": 151.583,
+        "solves": 4.0,
+        "extra_requested_array_bytes": 9984.0
+      },
+      "preflight-cold": {
+        "prep_us": 30.083,
+        "query_us": 176.97899999999998,
+        "total_us": 207.29149999999998,
+        "solves": 8.0,
+        "extra_requested_array_bytes": 11568.0
+      },
+      "preflight-ready": {
+        "prep_us": 1.125,
+        "query_us": 176.8545,
+        "total_us": 178.0205,
+        "solves": 8.0,
+        "extra_requested_array_bytes": 11568.0
+      }
+    },
+    {
+      "layout": "near",
+      "queries": 1,
+      "zero_queries": [
+        0,
+        0,
+        0
+      ],
+      "nonzero_observations": [
+        47,
+        43,
+        41
+      ],
+      "direct": {
+        "prep_us": 0.0,
+        "query_us": 22.375,
+        "total_us": 22.3955,
+        "solves": 1.0,
+        "extra_requested_array_bytes": 0.0
+      },
+      "support": {
+        "prep_us": 4.938,
+        "query_us": 22.3125,
+        "total_us": 26.500500000000002,
+        "solves": 1.0,
+        "extra_requested_array_bytes": 128.0
+      },
+      "A-bank": {
+        "prep_us": 108.854,
+        "query_us": 1.0625,
+        "total_us": 109.8545,
+        "solves": 4.0,
+        "extra_requested_array_bytes": 3456.0
+      },
+      "preflight-cold": {
+        "prep_us": 30.6455,
+        "query_us": 23.0,
+        "total_us": 53.375,
+        "solves": 1.0,
+        "extra_requested_array_bytes": 11568.0
+      },
+      "preflight-ready": {
+        "prep_us": 1.167,
+        "query_us": 22.5,
+        "total_us": 23.6045,
+        "solves": 1.0,
+        "extra_requested_array_bytes": 11568.0
+      }
+    },
+    {
+      "layout": "near",
+      "queries": 16,
+      "zero_queries": [
+        0,
+        0,
+        0
+      ],
+      "nonzero_observations": [
+        756,
+        730,
+        715
+      ],
+      "direct": {
+        "prep_us": 0.0,
+        "query_us": 359.438,
+        "total_us": 359.45849999999996,
+        "solves": 16.0,
+        "extra_requested_array_bytes": 0.0
+      },
+      "support": {
+        "prep_us": 13.0415,
+        "query_us": 360.7085,
+        "total_us": 373.5625,
+        "solves": 16.0,
+        "extra_requested_array_bytes": 248.0
+      },
+      "A-bank": {
+        "prep_us": 128.7295,
+        "query_us": 17.1875,
+        "total_us": 145.64600000000002,
+        "solves": 4.0,
+        "extra_requested_array_bytes": 7832.0
+      },
+      "preflight-cold": {
+        "prep_us": 30.2705,
+        "query_us": 359.875,
+        "total_us": 390.45849999999996,
+        "solves": 16.0,
+        "extra_requested_array_bytes": 11568.0
+      },
+      "preflight-ready": {
+        "prep_us": 1.166,
+        "query_us": 359.709,
+        "total_us": 360.89599999999996,
+        "solves": 16.0,
+        "extra_requested_array_bytes": 11568.0
+      }
+    },
+    {
+      "layout": "weak-shortcut",
+      "queries": 1,
+      "zero_queries": [
+        0,
+        0,
+        0
+      ],
+      "nonzero_observations": [
+        52,
+        54,
+        65
+      ],
+      "direct": {
+        "prep_us": 0.0,
+        "query_us": 19.811999999999998,
+        "total_us": 19.811999999999998,
+        "solves": 1.0,
+        "extra_requested_array_bytes": 0.0
+      },
+      "support": {
+        "prep_us": 6.771,
+        "query_us": 19.646,
+        "total_us": 26.186999999999998,
+        "solves": 1.0,
+        "extra_requested_array_bytes": 152.0
+      },
+      "A-bank": {
+        "prep_us": 126.646,
+        "query_us": 1.667,
+        "total_us": 128.313,
+        "solves": 4.0,
+        "extra_requested_array_bytes": 4584.0
+      },
+      "preflight-cold": {
+        "prep_us": 28.208,
+        "query_us": 20.271,
+        "total_us": 48.5005,
+        "solves": 1.0,
+        "extra_requested_array_bytes": 11552.0
+      },
+      "preflight-ready": {
+        "prep_us": 1.083,
+        "query_us": 19.9165,
+        "total_us": 21.0,
+        "solves": 1.0,
+        "extra_requested_array_bytes": 11552.0
+      }
+    },
+    {
+      "layout": "weak-shortcut",
+      "queries": 16,
+      "zero_queries": [
+        0,
+        0,
+        0
+      ],
+      "nonzero_observations": [
+        748,
+        784,
+        970
+      ],
+      "direct": {
+        "prep_us": 0.0,
+        "query_us": 315.10400000000004,
+        "total_us": 315.125,
+        "solves": 16.0,
+        "extra_requested_array_bytes": 0.0
+      },
+      "support": {
+        "prep_us": 30.7915,
+        "query_us": 319.66650000000004,
+        "total_us": 347.39599999999996,
+        "solves": 16.0,
+        "extra_requested_array_bytes": 608.0
+      },
+      "A-bank": {
+        "prep_us": 160.9795,
+        "query_us": 22.25,
+        "total_us": 185.5,
+        "solves": 4.0,
+        "extra_requested_array_bytes": 20192.0
+      },
+      "preflight-cold": {
+        "prep_us": 28.771,
+        "query_us": 317.64599999999996,
+        "total_us": 347.2705,
+        "solves": 16.0,
+        "extra_requested_array_bytes": 11552.0
+      },
+      "preflight-ready": {
+        "prep_us": 1.1875,
+        "query_us": 316.4375,
+        "total_us": 317.64549999999997,
+        "solves": 16.0,
+        "extra_requested_array_bytes": 11552.0
+      }
+    }
+  ],
+  "per_case": [
+    {
+      "layout": "closed",
+      "seed": 71,
+      "queries": 1,
+      "zero_queries": 1,
+      "nonzero_observations": 0,
+      "observations": 64,
+      "modes": {
+        "direct": {
+          "prep_us": 0.041,
+          "query_us": 73.208,
+          "total_us": 73.333,
+          "solves": 1.0,
+          "extra_requested_array_bytes": 0.0
+        },
+        "support": {
+          "prep_us": 9.8955,
+          "query_us": 0.3335,
+          "total_us": 10.187000000000001,
+          "solves": 0.0,
+          "extra_requested_array_bytes": 128.0
+        },
+        "A-bank": {
+          "prep_us": 76.2295,
+          "query_us": 1.271,
+          "total_us": 77.209,
+          "solves": 0.0,
+          "extra_requested_array_bytes": 320.0
+        },
+        "preflight-cold": {
+          "prep_us": 75.8125,
+          "query_us": 0.16649999999999998,
+          "total_us": 76.229,
+          "solves": 0.0,
+          "extra_requested_array_bytes": 11520.0
+        },
+        "preflight-ready": {
+          "prep_us": 1.938,
+          "query_us": 0.125,
+          "total_us": 2.1045,
+          "solves": 0.0,
+          "extra_requested_array_bytes": 11520.0
+        }
+      }
+    },
+    {
+      "layout": "closed",
+      "seed": 71,
+      "queries": 16,
+      "zero_queries": 16,
+      "nonzero_observations": 0,
+      "observations": 1024,
+      "modes": {
+        "direct": {
+          "prep_us": 0.042,
+          "query_us": 772.3335,
+          "total_us": 772.3755,
+          "solves": 16.0,
+          "extra_requested_array_bytes": 0.0
+        },
+        "support": {
+          "prep_us": 35.5835,
+          "query_us": 4.6255,
+          "total_us": 40.188,
+          "solves": 0.0,
+          "extra_requested_array_bytes": 536.0
+        },
+        "A-bank": {
+          "prep_us": 94.1045,
+          "query_us": 11.521,
+          "total_us": 105.875,
+          "solves": 0.0,
+          "extra_requested_array_bytes": 1544.0
+        },
+        "preflight-cold": {
+          "prep_us": 67.625,
+          "query_us": 0.7084999999999999,
+          "total_us": 68.3125,
+          "solves": 0.0,
+          "extra_requested_array_bytes": 11520.0
+        },
+        "preflight-ready": {
+          "prep_us": 1.583,
+          "query_us": 0.6875,
+          "total_us": 2.2495000000000003,
+          "solves": 0.0,
+          "extra_requested_array_bytes": 11520.0
+        }
+      }
+    },
+    {
+      "layout": "closed",
+      "seed": 83,
+      "queries": 1,
+      "zero_queries": 1,
+      "nonzero_observations": 0,
+      "observations": 64,
+      "modes": {
+        "direct": {
+          "prep_us": 0.0,
+          "query_us": 22.4165,
+          "total_us": 22.436999999999998,
+          "solves": 1.0,
+          "extra_requested_array_bytes": 0.0
+        },
+        "support": {
+          "prep_us": 3.3754999999999997,
+          "query_us": 0.083,
+          "total_us": 3.4585,
+          "solves": 0.0,
+          "extra_requested_array_bytes": 128.0
+        },
+        "A-bank": {
+          "prep_us": 28.0,
+          "query_us": 0.35450000000000004,
+          "total_us": 28.354,
+          "solves": 0.0,
+          "extra_requested_array_bytes": 320.0
+        },
+        "preflight-cold": {
+          "prep_us": 30.458,
+          "query_us": 0.042,
+          "total_us": 30.5625,
+          "solves": 0.0,
+          "extra_requested_array_bytes": 11520.0
+        },
+        "preflight-ready": {
+          "prep_us": 0.709,
+          "query_us": 0.042,
+          "total_us": 0.771,
+          "solves": 0.0,
+          "extra_requested_array_bytes": 11520.0
+        }
+      }
+    },
+    {
+      "layout": "closed",
+      "seed": 83,
+      "queries": 16,
+      "zero_queries": 16,
+      "nonzero_observations": 0,
+      "observations": 1024,
+      "modes": {
+        "direct": {
+          "prep_us": 0.0,
+          "query_us": 354.1455,
+          "total_us": 354.16650000000004,
+          "solves": 16.0,
+          "extra_requested_array_bytes": 0.0
+        },
+        "support": {
+          "prep_us": 18.2915,
+          "query_us": 2.1455,
+          "total_us": 20.229,
+          "solves": 0.0,
+          "extra_requested_array_bytes": 608.0
+        },
+        "A-bank": {
+          "prep_us": 42.8125,
+          "query_us": 4.9165,
+          "total_us": 47.6665,
+          "solves": 0.0,
+          "extra_requested_array_bytes": 1760.0
+        },
+        "preflight-cold": {
+          "prep_us": 30.375,
+          "query_us": 0.292,
+          "total_us": 30.686999999999998,
+          "solves": 0.0,
+          "extra_requested_array_bytes": 11520.0
+        },
+        "preflight-ready": {
+          "prep_us": 0.75,
+          "query_us": 0.292,
+          "total_us": 1.042,
+          "solves": 0.0,
+          "extra_requested_array_bytes": 11520.0
+        }
+      }
+    },
+    {
+      "layout": "closed",
+      "seed": 97,
+      "queries": 1,
+      "zero_queries": 1,
+      "nonzero_observations": 0,
+      "observations": 64,
+      "modes": {
+        "direct": {
+          "prep_us": 0.0,
+          "query_us": 19.417,
+          "total_us": 19.4375,
+          "solves": 1.0,
+          "extra_requested_array_bytes": 0.0
+        },
+        "support": {
+          "prep_us": 3.0,
+          "query_us": 0.083,
+          "total_us": 3.0835,
+          "solves": 0.0,
+          "extra_requested_array_bytes": 128.0
+        },
+        "A-bank": {
+          "prep_us": 24.6465,
+          "query_us": 0.333,
+          "total_us": 24.9795,
+          "solves": 0.0,
+          "extra_requested_array_bytes": 320.0
+        },
+        "preflight-cold": {
+          "prep_us": 27.3125,
+          "query_us": 0.042,
+          "total_us": 27.354,
+          "solves": 0.0,
+          "extra_requested_array_bytes": 11520.0
+        },
+        "preflight-ready": {
+          "prep_us": 0.646,
+          "query_us": 0.0415,
+          "total_us": 0.688,
+          "solves": 0.0,
+          "extra_requested_array_bytes": 11520.0
+        }
+      }
+    },
+    {
+      "layout": "closed",
+      "seed": 97,
+      "queries": 16,
+      "zero_queries": 16,
+      "nonzero_observations": 0,
+      "observations": 1024,
+      "modes": {
+        "direct": {
+          "prep_us": 0.0,
+          "query_us": 308.8125,
+          "total_us": 308.8335,
+          "solves": 16.0,
+          "extra_requested_array_bytes": 0.0
+        },
+        "support": {
+          "prep_us": 14.2915,
+          "query_us": 1.7085,
+          "total_us": 15.917,
+          "solves": 0.0,
+          "extra_requested_array_bytes": 536.0
+        },
+        "A-bank": {
+          "prep_us": 35.583,
+          "query_us": 4.438,
+          "total_us": 40.021,
+          "solves": 0.0,
+          "extra_requested_array_bytes": 1544.0
+        },
+        "preflight-cold": {
+          "prep_us": 27.354,
+          "query_us": 0.27049999999999996,
+          "total_us": 27.625,
+          "solves": 0.0,
+          "extra_requested_array_bytes": 11520.0
+        },
+        "preflight-ready": {
+          "prep_us": 0.729,
+          "query_us": 0.25,
+          "total_us": 0.979,
+          "solves": 0.0,
+          "extra_requested_array_bytes": 11520.0
+        }
+      }
+    },
+    {
+      "layout": "far-open",
+      "seed": 71,
+      "queries": 1,
+      "zero_queries": 1,
+      "nonzero_observations": 0,
+      "observations": 64,
+      "modes": {
+        "direct": {
+          "prep_us": 0.042,
+          "query_us": 45.104,
+          "total_us": 45.146,
+          "solves": 1.0,
+          "extra_requested_array_bytes": 0.0
+        },
+        "support": {
+          "prep_us": 11.4375,
+          "query_us": 0.167,
+          "total_us": 11.604,
+          "solves": 0.0,
+          "extra_requested_array_bytes": 128.0
+        },
+        "A-bank": {
+          "prep_us": 61.4585,
+          "query_us": 0.6875,
+          "total_us": 62.1455,
+          "solves": 0.0,
+          "extra_requested_array_bytes": 320.0
+        },
+        "preflight-cold": {
+          "prep_us": 63.854,
+          "query_us": 0.10400000000000001,
+          "total_us": 63.979,
+          "solves": 0.0,
+          "extra_requested_array_bytes": 11536.0
+        },
+        "preflight-ready": {
+          "prep_us": 1.375,
+          "query_us": 0.0835,
+          "total_us": 1.4585,
+          "solves": 0.0,
+          "extra_requested_array_bytes": 11536.0
+        }
+      }
+    },
+    {
+      "layout": "far-open",
+      "seed": 71,
+      "queries": 16,
+      "zero_queries": 16,
+      "nonzero_observations": 0,
+      "observations": 1024,
+      "modes": {
+        "direct": {
+          "prep_us": 0.041,
+          "query_us": 668.0,
+          "total_us": 668.0415,
+          "solves": 16.0,
+          "extra_requested_array_bytes": 0.0
+        },
+        "support": {
+          "prep_us": 50.75,
+          "query_us": 3.229,
+          "total_us": 53.7915,
+          "solves": 0.0,
+          "extra_requested_array_bytes": 536.0
+        },
+        "A-bank": {
+          "prep_us": 98.4585,
+          "query_us": 8.9795,
+          "total_us": 107.2705,
+          "solves": 0.0,
+          "extra_requested_array_bytes": 1544.0
+        },
+        "preflight-cold": {
+          "prep_us": 58.2915,
+          "query_us": 0.5834999999999999,
+          "total_us": 58.854,
+          "solves": 0.0,
+          "extra_requested_array_bytes": 11536.0
+        },
+        "preflight-ready": {
+          "prep_us": 1.3335,
+          "query_us": 0.5415000000000001,
+          "total_us": 1.875,
+          "solves": 0.0,
+          "extra_requested_array_bytes": 11536.0
+        }
+      }
+    },
+    {
+      "layout": "far-open",
+      "seed": 83,
+      "queries": 1,
+      "zero_queries": 1,
+      "nonzero_observations": 0,
+      "observations": 64,
+      "modes": {
+        "direct": {
+          "prep_us": 0.0,
+          "query_us": 22.1665,
+          "total_us": 22.1875,
+          "solves": 1.0,
+          "extra_requested_array_bytes": 0.0
+        },
+        "support": {
+          "prep_us": 5.666,
+          "query_us": 0.0835,
+          "total_us": 5.749499999999999,
+          "solves": 0.0,
+          "extra_requested_array_bytes": 128.0
+        },
+        "A-bank": {
+          "prep_us": 29.9585,
+          "query_us": 0.333,
+          "total_us": 30.292,
+          "solves": 0.0,
+          "extra_requested_array_bytes": 320.0
+        },
+        "preflight-cold": {
+          "prep_us": 30.2705,
+          "query_us": 0.042,
+          "total_us": 30.3125,
+          "solves": 0.0,
+          "extra_requested_array_bytes": 11536.0
+        },
+        "preflight-ready": {
+          "prep_us": 0.625,
+          "query_us": 0.042,
+          "total_us": 0.6875,
+          "solves": 0.0,
+          "extra_requested_array_bytes": 11536.0
+        }
+      }
+    },
+    {
+      "layout": "far-open",
+      "seed": 83,
+      "queries": 16,
+      "zero_queries": 16,
+      "nonzero_observations": 0,
+      "observations": 1024,
+      "modes": {
+        "direct": {
+          "prep_us": 0.0,
+          "query_us": 346.10400000000004,
+          "total_us": 346.10400000000004,
+          "solves": 16.0,
+          "extra_requested_array_bytes": 0.0
+        },
+        "support": {
+          "prep_us": 30.811999999999998,
+          "query_us": 1.7915,
+          "total_us": 32.7705,
+          "solves": 0.0,
+          "extra_requested_array_bytes": 608.0
+        },
+        "A-bank": {
+          "prep_us": 54.9165,
+          "query_us": 4.625,
+          "total_us": 59.542,
+          "solves": 0.0,
+          "extra_requested_array_bytes": 1760.0
+        },
+        "preflight-cold": {
+          "prep_us": 30.021,
+          "query_us": 0.292,
+          "total_us": 30.354,
+          "solves": 0.0,
+          "extra_requested_array_bytes": 11536.0
+        },
+        "preflight-ready": {
+          "prep_us": 0.75,
+          "query_us": 0.292,
+          "total_us": 1.0415,
+          "solves": 0.0,
+          "extra_requested_array_bytes": 11536.0
+        }
+      }
+    },
+    {
+      "layout": "far-open",
+      "seed": 97,
+      "queries": 1,
+      "zero_queries": 1,
+      "nonzero_observations": 0,
+      "observations": 64,
+      "modes": {
+        "direct": {
+          "prep_us": 0.0,
+          "query_us": 19.354,
+          "total_us": 19.354,
+          "solves": 1.0,
+          "extra_requested_array_bytes": 0.0
+        },
+        "support": {
+          "prep_us": 4.708,
+          "query_us": 0.084,
+          "total_us": 4.7915,
+          "solves": 0.0,
+          "extra_requested_array_bytes": 128.0
+        },
+        "A-bank": {
+          "prep_us": 25.958,
+          "query_us": 0.333,
+          "total_us": 26.2915,
+          "solves": 0.0,
+          "extra_requested_array_bytes": 320.0
+        },
+        "preflight-cold": {
+          "prep_us": 27.25,
+          "query_us": 0.0415,
+          "total_us": 27.292,
+          "solves": 0.0,
+          "extra_requested_array_bytes": 11536.0
+        },
+        "preflight-ready": {
+          "prep_us": 0.6045,
+          "query_us": 0.0415,
+          "total_us": 0.6255,
+          "solves": 0.0,
+          "extra_requested_array_bytes": 11536.0
+        }
+      }
+    },
+    {
+      "layout": "far-open",
+      "seed": 97,
+      "queries": 16,
+      "zero_queries": 16,
+      "nonzero_observations": 0,
+      "observations": 1024,
+      "modes": {
+        "direct": {
+          "prep_us": 0.0,
+          "query_us": 307.9785,
+          "total_us": 308.0205,
+          "solves": 16.0,
+          "extra_requested_array_bytes": 0.0
+        },
+        "support": {
+          "prep_us": 24.125,
+          "query_us": 1.625,
+          "total_us": 25.8335,
+          "solves": 0.0,
+          "extra_requested_array_bytes": 536.0
+        },
+        "A-bank": {
+          "prep_us": 45.313,
+          "query_us": 4.229,
+          "total_us": 49.5835,
+          "solves": 0.0,
+          "extra_requested_array_bytes": 1544.0
+        },
+        "preflight-cold": {
+          "prep_us": 27.25,
+          "query_us": 0.25,
+          "total_us": 27.5205,
+          "solves": 0.0,
+          "extra_requested_array_bytes": 11536.0
+        },
+        "preflight-ready": {
+          "prep_us": 0.729,
+          "query_us": 0.25,
+          "total_us": 0.958,
+          "solves": 0.0,
+          "extra_requested_array_bytes": 11536.0
+        }
+      }
+    },
+    {
+      "layout": "full-field",
+      "seed": 71,
+      "queries": 1,
+      "zero_queries": 0,
+      "nonzero_observations": 2048,
+      "observations": 4096,
+      "modes": {
+        "direct": {
+          "prep_us": 0.0205,
+          "query_us": 30.0205,
+          "total_us": 30.0415,
+          "solves": 1.0,
+          "extra_requested_array_bytes": 0.0
+        },
+        "support": {
+          "prep_us": 8.708,
+          "query_us": 30.063000000000002,
+          "total_us": 38.605000000000004,
+          "solves": 1.0,
+          "extra_requested_array_bytes": 6176.0
+        },
+        "A-bank": {
+          "prep_us": 225.8125,
+          "query_us": 62.5835,
+          "total_us": 288.39599999999996,
+          "solves": 4.0,
+          "extra_requested_array_bytes": 162800.0
+        },
+        "preflight-cold": {
+          "prep_us": 34.833,
+          "query_us": 30.521,
+          "total_us": 65.3335,
+          "solves": 1.0,
+          "extra_requested_array_bytes": 11568.0
+        },
+        "preflight-ready": {
+          "prep_us": 1.1875,
+          "query_us": 30.041,
+          "total_us": 31.2085,
+          "solves": 1.0,
+          "extra_requested_array_bytes": 11568.0
+        }
+      }
+    },
+    {
+      "layout": "full-field",
+      "seed": 71,
+      "queries": 16,
+      "zero_queries": 0,
+      "nonzero_observations": 33152,
+      "observations": 65536,
+      "modes": {
+        "direct": {
+          "prep_us": 0.0,
+          "query_us": 456.313,
+          "total_us": 456.313,
+          "solves": 16.0,
+          "extra_requested_array_bytes": 0.0
+        },
+        "support": {
+          "prep_us": 17.375,
+          "query_us": 453.479,
+          "total_us": 470.08349999999996,
+          "solves": 16.0,
+          "extra_requested_array_bytes": 11336.0
+        },
+        "A-bank": {
+          "prep_us": 480.625,
+          "query_us": 940.5,
+          "total_us": 1421.125,
+          "solves": 9.0,
+          "extra_requested_array_bytes": 354088.0
+        },
+        "preflight-cold": {
+          "prep_us": 32.4165,
+          "query_us": 462.708,
+          "total_us": 495.64549999999997,
+          "solves": 16.0,
+          "extra_requested_array_bytes": 11568.0
+        },
+        "preflight-ready": {
+          "prep_us": 1.125,
+          "query_us": 458.125,
+          "total_us": 459.2295,
+          "solves": 16.0,
+          "extra_requested_array_bytes": 11568.0
+        }
+      }
+    },
+    {
+      "layout": "full-field",
+      "seed": 83,
+      "queries": 1,
+      "zero_queries": 0,
+      "nonzero_observations": 1833,
+      "observations": 4096,
+      "modes": {
+        "direct": {
+          "prep_us": 0.0,
+          "query_us": 23.646,
+          "total_us": 23.667,
+          "solves": 1.0,
+          "extra_requested_array_bytes": 0.0
+        },
+        "support": {
+          "prep_us": 5.3335,
+          "query_us": 23.6875,
+          "total_us": 29.0,
+          "solves": 1.0,
+          "extra_requested_array_bytes": 5144.0
+        },
+        "A-bank": {
+          "prep_us": 129.66649999999998,
+          "query_us": 44.2505,
+          "total_us": 173.917,
+          "solves": 3.0,
+          "extra_requested_array_bytes": 119512.0
+        },
+        "preflight-cold": {
+          "prep_us": 28.625,
+          "query_us": 23.9375,
+          "total_us": 52.6455,
+          "solves": 1.0,
+          "extra_requested_array_bytes": 11568.0
+        },
+        "preflight-ready": {
+          "prep_us": 0.917,
+          "query_us": 23.6875,
+          "total_us": 24.583,
+          "solves": 1.0,
+          "extra_requested_array_bytes": 11568.0
+        }
+      }
+    },
+    {
+      "layout": "full-field",
+      "seed": 83,
+      "queries": 16,
+      "zero_queries": 0,
+      "nonzero_observations": 32116,
+      "observations": 65536,
+      "modes": {
+        "direct": {
+          "prep_us": 0.0205,
+          "query_us": 380.04150000000004,
+          "total_us": 380.0625,
+          "solves": 16.0,
+          "extra_requested_array_bytes": 0.0
+        },
+        "support": {
+          "prep_us": 15.479,
+          "query_us": 386.396,
+          "total_us": 406.16650000000004,
+          "solves": 16.0,
+          "extra_requested_array_bytes": 11336.0
+        },
+        "A-bank": {
+          "prep_us": 416.35450000000003,
+          "query_us": 793.8330000000001,
+          "total_us": 1226.6255,
+          "solves": 9.0,
+          "extra_requested_array_bytes": 354088.0
+        },
+        "preflight-cold": {
+          "prep_us": 28.146,
+          "query_us": 385.04150000000004,
+          "total_us": 414.33349999999996,
+          "solves": 16.0,
+          "extra_requested_array_bytes": 11568.0
+        },
+        "preflight-ready": {
+          "prep_us": 0.9584999999999999,
+          "query_us": 384.375,
+          "total_us": 385.313,
+          "solves": 16.0,
+          "extra_requested_array_bytes": 11568.0
+        }
+      }
+    },
+    {
+      "layout": "full-field",
+      "seed": 97,
+      "queries": 1,
+      "zero_queries": 0,
+      "nonzero_observations": 1850,
+      "observations": 4096,
+      "modes": {
+        "direct": {
+          "prep_us": 0.0,
+          "query_us": 23.0835,
+          "total_us": 23.0835,
+          "solves": 1.0,
+          "extra_requested_array_bytes": 0.0
+        },
+        "support": {
+          "prep_us": 6.604,
+          "query_us": 23.313000000000002,
+          "total_us": 29.813499999999998,
+          "solves": 1.0,
+          "extra_requested_array_bytes": 6176.0
+        },
+        "A-bank": {
+          "prep_us": 166.20850000000002,
+          "query_us": 45.083,
+          "total_us": 211.2295,
+          "solves": 4.0,
+          "extra_requested_array_bytes": 160224.0
+        },
+        "preflight-cold": {
+          "prep_us": 27.479,
+          "query_us": 23.5835,
+          "total_us": 51.0,
+          "solves": 1.0,
+          "extra_requested_array_bytes": 11568.0
+        },
+        "preflight-ready": {
+          "prep_us": 0.9165000000000001,
+          "query_us": 23.1045,
+          "total_us": 24.021,
+          "solves": 1.0,
+          "extra_requested_array_bytes": 11568.0
+        }
+      }
+    },
+    {
+      "layout": "full-field",
+      "seed": 97,
+      "queries": 16,
+      "zero_queries": 0,
+      "nonzero_observations": 31684,
+      "observations": 65536,
+      "modes": {
+        "direct": {
+          "prep_us": 0.0,
+          "query_us": 379.5625,
+          "total_us": 379.5625,
+          "solves": 16.0,
+          "extra_requested_array_bytes": 0.0
+        },
+        "support": {
+          "prep_us": 14.75,
+          "query_us": 378.25,
+          "total_us": 392.833,
+          "solves": 16.0,
+          "extra_requested_array_bytes": 11336.0
+        },
+        "A-bank": {
+          "prep_us": 399.1875,
+          "query_us": 766.875,
+          "total_us": 1167.2915,
+          "solves": 9.0,
+          "extra_requested_array_bytes": 354088.0
+        },
+        "preflight-cold": {
+          "prep_us": 27.4795,
+          "query_us": 380.79150000000004,
+          "total_us": 409.27099999999996,
+          "solves": 16.0,
+          "extra_requested_array_bytes": 11568.0
+        },
+        "preflight-ready": {
+          "prep_us": 0.958,
+          "query_us": 380.7495,
+          "total_us": 381.72900000000004,
+          "solves": 16.0,
+          "extra_requested_array_bytes": 11568.0
+        }
+      }
+    },
+    {
+      "layout": "mixed",
+      "seed": 71,
+      "queries": 1,
+      "zero_queries": 0,
+      "nonzero_observations": 47,
+      "observations": 64,
+      "modes": {
+        "direct": {
+          "prep_us": 0.041,
+          "query_us": 31.5,
+          "total_us": 31.5415,
+          "solves": 1.0,
+          "extra_requested_array_bytes": 0.0
+        },
+        "support": {
+          "prep_us": 8.062000000000001,
+          "query_us": 31.4585,
+          "total_us": 39.5625,
+          "solves": 1.0,
+          "extra_requested_array_bytes": 128.0
+        },
+        "A-bank": {
+          "prep_us": 170.583,
+          "query_us": 1.667,
+          "total_us": 172.25,
+          "solves": 4.0,
+          "extra_requested_array_bytes": 3648.0
+        },
+        "preflight-cold": {
+          "prep_us": 43.375,
+          "query_us": 31.958,
+          "total_us": 75.25,
+          "solves": 1.0,
+          "extra_requested_array_bytes": 11568.0
+        },
+        "preflight-ready": {
+          "prep_us": 1.521,
+          "query_us": 31.604,
+          "total_us": 33.188,
+          "solves": 1.0,
+          "extra_requested_array_bytes": 11568.0
+        }
+      }
+    },
+    {
+      "layout": "mixed",
+      "seed": 71,
+      "queries": 16,
+      "zero_queries": 8,
+      "nonzero_observations": 380,
+      "observations": 1024,
+      "modes": {
+        "direct": {
+          "prep_us": 0.0205,
+          "query_us": 463.6875,
+          "total_us": 463.6875,
+          "solves": 16.0,
+          "extra_requested_array_bytes": 0.0
+        },
+        "support": {
+          "prep_us": 29.5,
+          "query_us": 237.6255,
+          "total_us": 266.8755,
+          "solves": 8.0,
+          "extra_requested_array_bytes": 440.0
+        },
+        "A-bank": {
+          "prep_us": 190.10399999999998,
+          "query_us": 14.9585,
+          "total_us": 205.0625,
+          "solves": 4.0,
+          "extra_requested_array_bytes": 9736.0
+        },
+        "preflight-cold": {
+          "prep_us": 41.3955,
+          "query_us": 238.438,
+          "total_us": 277.5205,
+          "solves": 8.0,
+          "extra_requested_array_bytes": 11568.0
+        },
+        "preflight-ready": {
+          "prep_us": 1.5835,
+          "query_us": 238.3535,
+          "total_us": 239.749,
+          "solves": 8.0,
+          "extra_requested_array_bytes": 11568.0
+        }
+      }
+    },
+    {
+      "layout": "mixed",
+      "seed": 83,
+      "queries": 1,
+      "zero_queries": 0,
+      "nonzero_observations": 43,
+      "observations": 64,
+      "modes": {
+        "direct": {
+          "prep_us": 0.0,
+          "query_us": 22.0835,
+          "total_us": 22.0835,
+          "solves": 1.0,
+          "extra_requested_array_bytes": 0.0
+        },
+        "support": {
+          "prep_us": 4.167,
+          "query_us": 21.9375,
+          "total_us": 26.0835,
+          "solves": 1.0,
+          "extra_requested_array_bytes": 104.0
+        },
+        "A-bank": {
+          "prep_us": 95.3125,
+          "query_us": 1.0,
+          "total_us": 96.3335,
+          "solves": 3.0,
+          "extra_requested_array_bytes": 2504.0
+        },
+        "preflight-cold": {
+          "prep_us": 30.083,
+          "query_us": 22.2295,
+          "total_us": 52.604,
+          "solves": 1.0,
+          "extra_requested_array_bytes": 11568.0
+        },
+        "preflight-ready": {
+          "prep_us": 1.1045,
+          "query_us": 22.124499999999998,
+          "total_us": 23.146,
+          "solves": 1.0,
+          "extra_requested_array_bytes": 11568.0
+        }
+      }
+    },
+    {
+      "layout": "mixed",
+      "seed": 83,
+      "queries": 16,
+      "zero_queries": 8,
+      "nonzero_observations": 356,
+      "observations": 1024,
+      "modes": {
+        "direct": {
+          "prep_us": 0.0,
+          "query_us": 342.0625,
+          "total_us": 342.0625,
+          "solves": 16.0,
+          "extra_requested_array_bytes": 0.0
+        },
+        "support": {
+          "prep_us": 24.124499999999998,
+          "query_us": 176.2505,
+          "total_us": 200.8745,
+          "solves": 8.0,
+          "extra_requested_array_bytes": 464.0
+        },
+        "A-bank": {
+          "prep_us": 140.625,
+          "query_us": 10.9585,
+          "total_us": 151.583,
+          "solves": 4.0,
+          "extra_requested_array_bytes": 9984.0
+        },
+        "preflight-cold": {
+          "prep_us": 30.083,
+          "query_us": 176.97899999999998,
+          "total_us": 207.29149999999998,
+          "solves": 8.0,
+          "extra_requested_array_bytes": 11568.0
+        },
+        "preflight-ready": {
+          "prep_us": 1.125,
+          "query_us": 176.8545,
+          "total_us": 178.0205,
+          "solves": 8.0,
+          "extra_requested_array_bytes": 11568.0
+        }
+      }
+    },
+    {
+      "layout": "mixed",
+      "seed": 97,
+      "queries": 1,
+      "zero_queries": 0,
+      "nonzero_observations": 41,
+      "observations": 64,
+      "modes": {
+        "direct": {
+          "prep_us": 0.0,
+          "query_us": 19.9585,
+          "total_us": 19.979,
+          "solves": 1.0,
+          "extra_requested_array_bytes": 0.0
+        },
+        "support": {
+          "prep_us": 4.896,
+          "query_us": 19.9165,
+          "total_us": 24.8125,
+          "solves": 1.0,
+          "extra_requested_array_bytes": 128.0
+        },
+        "A-bank": {
+          "prep_us": 108.229,
+          "query_us": 0.959,
+          "total_us": 109.208,
+          "solves": 4.0,
+          "extra_requested_array_bytes": 3456.0
+        },
+        "preflight-cold": {
+          "prep_us": 27.5,
+          "query_us": 20.167,
+          "total_us": 47.6875,
+          "solves": 1.0,
+          "extra_requested_array_bytes": 11568.0
+        },
+        "preflight-ready": {
+          "prep_us": 1.0,
+          "query_us": 20.167,
+          "total_us": 21.1875,
+          "solves": 1.0,
+          "extra_requested_array_bytes": 11568.0
+        }
+      }
+    },
+    {
+      "layout": "mixed",
+      "seed": 97,
+      "queries": 16,
+      "zero_queries": 8,
+      "nonzero_observations": 365,
+      "observations": 1024,
+      "modes": {
+        "direct": {
+          "prep_us": 0.0,
+          "query_us": 318.10400000000004,
+          "total_us": 318.125,
+          "solves": 16.0,
+          "extra_requested_array_bytes": 0.0
+        },
+        "support": {
+          "prep_us": 22.0835,
+          "query_us": 164.1255,
+          "total_us": 187.27100000000002,
+          "solves": 8.0,
+          "extra_requested_array_bytes": 464.0
+        },
+        "A-bank": {
+          "prep_us": 128.542,
+          "query_us": 10.3335,
+          "total_us": 138.72899999999998,
+          "solves": 4.0,
+          "extra_requested_array_bytes": 9984.0
+        },
+        "preflight-cold": {
+          "prep_us": 28.5,
+          "query_us": 162.333,
+          "total_us": 190.60399999999998,
+          "solves": 8.0,
+          "extra_requested_array_bytes": 11568.0
+        },
+        "preflight-ready": {
+          "prep_us": 1.042,
+          "query_us": 162.91649999999998,
+          "total_us": 164.0,
+          "solves": 8.0,
+          "extra_requested_array_bytes": 11568.0
+        }
+      }
+    },
+    {
+      "layout": "near",
+      "seed": 71,
+      "queries": 1,
+      "zero_queries": 0,
+      "nonzero_observations": 47,
+      "observations": 64,
+      "modes": {
+        "direct": {
+          "prep_us": 0.0415,
+          "query_us": 41.437,
+          "total_us": 41.4785,
+          "solves": 1.0,
+          "extra_requested_array_bytes": 0.0
+        },
+        "support": {
+          "prep_us": 10.7295,
+          "query_us": 41.042,
+          "total_us": 53.5005,
+          "solves": 1.0,
+          "extra_requested_array_bytes": 128.0
+        },
+        "A-bank": {
+          "prep_us": 229.6255,
+          "query_us": 2.333,
+          "total_us": 232.3125,
+          "solves": 4.0,
+          "extra_requested_array_bytes": 3648.0
+        },
+        "preflight-cold": {
+          "prep_us": 56.0,
+          "query_us": 41.5835,
+          "total_us": 97.5215,
+          "solves": 1.0,
+          "extra_requested_array_bytes": 11568.0
+        },
+        "preflight-ready": {
+          "prep_us": 1.979,
+          "query_us": 41.25,
+          "total_us": 43.292500000000004,
+          "solves": 1.0,
+          "extra_requested_array_bytes": 11568.0
+        }
+      }
+    },
+    {
+      "layout": "near",
+      "seed": 71,
+      "queries": 16,
+      "zero_queries": 0,
+      "nonzero_observations": 756,
+      "observations": 1024,
+      "modes": {
+        "direct": {
+          "prep_us": 0.041,
+          "query_us": 555.9375,
+          "total_us": 555.9784999999999,
+          "solves": 16.0,
+          "extra_requested_array_bytes": 0.0
+        },
+        "support": {
+          "prep_us": 20.084,
+          "query_us": 553.125,
+          "total_us": 572.5,
+          "solves": 16.0,
+          "extra_requested_array_bytes": 248.0
+        },
+        "A-bank": {
+          "prep_us": 198.58350000000002,
+          "query_us": 27.083,
+          "total_us": 225.66649999999998,
+          "solves": 4.0,
+          "extra_requested_array_bytes": 7832.0
+        },
+        "preflight-cold": {
+          "prep_us": 48.083,
+          "query_us": 561.375,
+          "total_us": 611.2705000000001,
+          "solves": 16.0,
+          "extra_requested_array_bytes": 11568.0
+        },
+        "preflight-ready": {
+          "prep_us": 1.854,
+          "query_us": 555.479,
+          "total_us": 557.3745,
+          "solves": 16.0,
+          "extra_requested_array_bytes": 11568.0
+        }
+      }
+    },
+    {
+      "layout": "near",
+      "seed": 83,
+      "queries": 1,
+      "zero_queries": 0,
+      "nonzero_observations": 43,
+      "observations": 64,
+      "modes": {
+        "direct": {
+          "prep_us": 0.0,
+          "query_us": 22.375,
+          "total_us": 22.3955,
+          "solves": 1.0,
+          "extra_requested_array_bytes": 0.0
+        },
+        "support": {
+          "prep_us": 4.2085,
+          "query_us": 22.3125,
+          "total_us": 26.500500000000002,
+          "solves": 1.0,
+          "extra_requested_array_bytes": 104.0
+        },
+        "A-bank": {
+          "prep_us": 97.271,
+          "query_us": 1.0625,
+          "total_us": 98.3335,
+          "solves": 3.0,
+          "extra_requested_array_bytes": 2504.0
+        },
+        "preflight-cold": {
+          "prep_us": 30.6455,
+          "query_us": 23.0,
+          "total_us": 53.375,
+          "solves": 1.0,
+          "extra_requested_array_bytes": 11568.0
+        },
+        "preflight-ready": {
+          "prep_us": 1.167,
+          "query_us": 22.5,
+          "total_us": 23.6045,
+          "solves": 1.0,
+          "extra_requested_array_bytes": 11568.0
+        }
+      }
+    },
+    {
+      "layout": "near",
+      "seed": 83,
+      "queries": 16,
+      "zero_queries": 0,
+      "nonzero_observations": 730,
+      "observations": 1024,
+      "modes": {
+        "direct": {
+          "prep_us": 0.0,
+          "query_us": 359.438,
+          "total_us": 359.45849999999996,
+          "solves": 16.0,
+          "extra_requested_array_bytes": 0.0
+        },
+        "support": {
+          "prep_us": 13.0415,
+          "query_us": 360.7085,
+          "total_us": 373.5625,
+          "solves": 16.0,
+          "extra_requested_array_bytes": 248.0
+        },
+        "A-bank": {
+          "prep_us": 128.7295,
+          "query_us": 17.1875,
+          "total_us": 145.64600000000002,
+          "solves": 4.0,
+          "extra_requested_array_bytes": 7832.0
+        },
+        "preflight-cold": {
+          "prep_us": 30.2705,
+          "query_us": 359.875,
+          "total_us": 390.45849999999996,
+          "solves": 16.0,
+          "extra_requested_array_bytes": 11568.0
+        },
+        "preflight-ready": {
+          "prep_us": 1.166,
+          "query_us": 359.709,
+          "total_us": 360.89599999999996,
+          "solves": 16.0,
+          "extra_requested_array_bytes": 11568.0
+        }
+      }
+    },
+    {
+      "layout": "near",
+      "seed": 97,
+      "queries": 1,
+      "zero_queries": 0,
+      "nonzero_observations": 41,
+      "observations": 64,
+      "modes": {
+        "direct": {
+          "prep_us": 0.0,
+          "query_us": 19.979,
+          "total_us": 20.0,
+          "solves": 1.0,
+          "extra_requested_array_bytes": 0.0
+        },
+        "support": {
+          "prep_us": 4.938,
+          "query_us": 20.0,
+          "total_us": 24.938000000000002,
+          "solves": 1.0,
+          "extra_requested_array_bytes": 128.0
+        },
+        "A-bank": {
+          "prep_us": 108.854,
+          "query_us": 1.0,
+          "total_us": 109.8545,
+          "solves": 4.0,
+          "extra_requested_array_bytes": 3456.0
+        },
+        "preflight-cold": {
+          "prep_us": 27.729,
+          "query_us": 20.25,
+          "total_us": 48.104,
+          "solves": 1.0,
+          "extra_requested_array_bytes": 11568.0
+        },
+        "preflight-ready": {
+          "prep_us": 1.0205,
+          "query_us": 20.1455,
+          "total_us": 21.1875,
+          "solves": 1.0,
+          "extra_requested_array_bytes": 11568.0
+        }
+      }
+    },
+    {
+      "layout": "near",
+      "seed": 97,
+      "queries": 16,
+      "zero_queries": 0,
+      "nonzero_observations": 715,
+      "observations": 1024,
+      "modes": {
+        "direct": {
+          "prep_us": 0.0,
+          "query_us": 326.7495,
+          "total_us": 326.7495,
+          "solves": 16.0,
+          "extra_requested_array_bytes": 0.0
+        },
+        "support": {
+          "prep_us": 11.5415,
+          "query_us": 326.25,
+          "total_us": 337.97950000000003,
+          "solves": 16.0,
+          "extra_requested_array_bytes": 248.0
+        },
+        "A-bank": {
+          "prep_us": 116.3955,
+          "query_us": 16.0835,
+          "total_us": 132.208,
+          "solves": 4.0,
+          "extra_requested_array_bytes": 7832.0
+        },
+        "preflight-cold": {
+          "prep_us": 27.666,
+          "query_us": 327.625,
+          "total_us": 354.625,
+          "solves": 16.0,
+          "extra_requested_array_bytes": 11568.0
+        },
+        "preflight-ready": {
+          "prep_us": 1.0415,
+          "query_us": 326.60400000000004,
+          "total_us": 327.7295,
+          "solves": 16.0,
+          "extra_requested_array_bytes": 11568.0
+        }
+      }
+    },
+    {
+      "layout": "weak-shortcut",
+      "seed": 71,
+      "queries": 1,
+      "zero_queries": 0,
+      "nonzero_observations": 52,
+      "observations": 64,
+      "modes": {
+        "direct": {
+          "prep_us": 0.041,
+          "query_us": 28.271,
+          "total_us": 28.311999999999998,
+          "solves": 1.0,
+          "extra_requested_array_bytes": 0.0
+        },
+        "support": {
+          "prep_us": 9.4375,
+          "query_us": 28.146,
+          "total_us": 37.396,
+          "solves": 1.0,
+          "extra_requested_array_bytes": 152.0
+        },
+        "A-bank": {
+          "prep_us": 155.1035,
+          "query_us": 1.875,
+          "total_us": 156.9785,
+          "solves": 4.0,
+          "extra_requested_array_bytes": 4360.0
+        },
+        "preflight-cold": {
+          "prep_us": 40.5625,
+          "query_us": 28.688000000000002,
+          "total_us": 69.2295,
+          "solves": 1.0,
+          "extra_requested_array_bytes": 11552.0
+        },
+        "preflight-ready": {
+          "prep_us": 1.5,
+          "query_us": 28.5625,
+          "total_us": 30.0415,
+          "solves": 1.0,
+          "extra_requested_array_bytes": 11552.0
+        }
+      }
+    },
+    {
+      "layout": "weak-shortcut",
+      "seed": 71,
+      "queries": 16,
+      "zero_queries": 0,
+      "nonzero_observations": 748,
+      "observations": 1024,
+      "modes": {
+        "direct": {
+          "prep_us": 0.0,
+          "query_us": 420.625,
+          "total_us": 420.6455,
+          "solves": 16.0,
+          "extra_requested_array_bytes": 0.0
+        },
+        "support": {
+          "prep_us": 37.771,
+          "query_us": 418.66700000000003,
+          "total_us": 456.667,
+          "solves": 16.0,
+          "extra_requested_array_bytes": 560.0
+        },
+        "A-bank": {
+          "prep_us": 175.9375,
+          "query_us": 22.625,
+          "total_us": 199.083,
+          "solves": 4.0,
+          "extra_requested_array_bytes": 17680.0
+        },
+        "preflight-cold": {
+          "prep_us": 37.354,
+          "query_us": 421.125,
+          "total_us": 458.583,
+          "solves": 16.0,
+          "extra_requested_array_bytes": 11552.0
+        },
+        "preflight-ready": {
+          "prep_us": 1.542,
+          "query_us": 419.75,
+          "total_us": 421.292,
+          "solves": 16.0,
+          "extra_requested_array_bytes": 11552.0
+        }
+      }
+    },
+    {
+      "layout": "weak-shortcut",
+      "seed": 83,
+      "queries": 1,
+      "zero_queries": 0,
+      "nonzero_observations": 54,
+      "observations": 64,
+      "modes": {
+        "direct": {
+          "prep_us": 0.0,
+          "query_us": 19.811999999999998,
+          "total_us": 19.811999999999998,
+          "solves": 1.0,
+          "extra_requested_array_bytes": 0.0
+        },
+        "support": {
+          "prep_us": 6.4995,
+          "query_us": 19.646,
+          "total_us": 26.0625,
+          "solves": 1.0,
+          "extra_requested_array_bytes": 152.0
+        },
+        "A-bank": {
+          "prep_us": 108.3125,
+          "query_us": 1.375,
+          "total_us": 109.7085,
+          "solves": 4.0,
+          "extra_requested_array_bytes": 4584.0
+        },
+        "preflight-cold": {
+          "prep_us": 28.208,
+          "query_us": 20.271,
+          "total_us": 48.5005,
+          "solves": 1.0,
+          "extra_requested_array_bytes": 11552.0
+        },
+        "preflight-ready": {
+          "prep_us": 1.0625,
+          "query_us": 19.9165,
+          "total_us": 21.0,
+          "solves": 1.0,
+          "extra_requested_array_bytes": 11552.0
+        }
+      }
+    },
+    {
+      "layout": "weak-shortcut",
+      "seed": 83,
+      "queries": 16,
+      "zero_queries": 0,
+      "nonzero_observations": 784,
+      "observations": 1024,
+      "modes": {
+        "direct": {
+          "prep_us": 0.0,
+          "query_us": 315.10400000000004,
+          "total_us": 315.125,
+          "solves": 16.0,
+          "extra_requested_array_bytes": 0.0
+        },
+        "support": {
+          "prep_us": 30.7915,
+          "query_us": 315.95799999999997,
+          "total_us": 345.85350000000005,
+          "solves": 16.0,
+          "extra_requested_array_bytes": 608.0
+        },
+        "A-bank": {
+          "prep_us": 138.4375,
+          "query_us": 18.8125,
+          "total_us": 157.25,
+          "solves": 4.0,
+          "extra_requested_array_bytes": 20192.0
+        },
+        "preflight-cold": {
+          "prep_us": 28.1665,
+          "query_us": 316.0625,
+          "total_us": 344.4165,
+          "solves": 16.0,
+          "extra_requested_array_bytes": 11552.0
+        },
+        "preflight-ready": {
+          "prep_us": 1.1665,
+          "query_us": 316.4375,
+          "total_us": 317.64549999999997,
+          "solves": 16.0,
+          "extra_requested_array_bytes": 11552.0
+        }
+      }
+    },
+    {
+      "layout": "weak-shortcut",
+      "seed": 97,
+      "queries": 1,
+      "zero_queries": 0,
+      "nonzero_observations": 65,
+      "observations": 80,
+      "modes": {
+        "direct": {
+          "prep_us": 0.0,
+          "query_us": 19.4795,
+          "total_us": 19.5,
+          "solves": 1.0,
+          "extra_requested_array_bytes": 0.0
+        },
+        "support": {
+          "prep_us": 6.771,
+          "query_us": 19.436999999999998,
+          "total_us": 26.186999999999998,
+          "solves": 1.0,
+          "extra_requested_array_bytes": 180.0
+        },
+        "A-bank": {
+          "prep_us": 126.646,
+          "query_us": 1.667,
+          "total_us": 128.313,
+          "solves": 5.0,
+          "extra_requested_array_bytes": 5280.0
+        },
+        "preflight-cold": {
+          "prep_us": 27.875,
+          "query_us": 19.6665,
+          "total_us": 47.6665,
+          "solves": 1.0,
+          "extra_requested_array_bytes": 11552.0
+        },
+        "preflight-ready": {
+          "prep_us": 1.083,
+          "query_us": 19.604,
+          "total_us": 20.6665,
+          "solves": 1.0,
+          "extra_requested_array_bytes": 11552.0
+        }
+      }
+    },
+    {
+      "layout": "weak-shortcut",
+      "seed": 97,
+      "queries": 16,
+      "zero_queries": 0,
+      "nonzero_observations": 970,
+      "observations": 1280,
+      "modes": {
+        "direct": {
+          "prep_us": 0.021,
+          "query_us": 310.9995,
+          "total_us": 311.04150000000004,
+          "solves": 16.0,
+          "extra_requested_array_bytes": 0.0
+        },
+        "support": {
+          "prep_us": 26.9585,
+          "query_us": 319.66650000000004,
+          "total_us": 347.39599999999996,
+          "solves": 16.0,
+          "extra_requested_array_bytes": 628.0
+        },
+        "A-bank": {
+          "prep_us": 160.9795,
+          "query_us": 22.25,
+          "total_us": 185.5,
+          "solves": 5.0,
+          "extra_requested_array_bytes": 21248.0
+        },
+        "preflight-cold": {
+          "prep_us": 28.771,
+          "query_us": 317.64599999999996,
+          "total_us": 347.2705,
+          "solves": 16.0,
+          "extra_requested_array_bytes": 11552.0
+        },
+        "preflight-ready": {
+          "prep_us": 1.1875,
+          "query_us": 310.875,
+          "total_us": 312.0415,
+          "solves": 16.0,
+          "extra_requested_array_bytes": 11552.0
+        }
+      }
+    }
+  ]
+}

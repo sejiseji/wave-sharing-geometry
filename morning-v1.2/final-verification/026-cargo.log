@@ -1,0 +1,15 @@
+# Public log: machine-local path prefixes redacted; test output and measurement values retained.
+   Compiling tdcws v0.1.0 ([verification-work]/bundle/tdcws-rust-v0.1)
+   Compiling tdcws-independent-qa v0.1.0 ([verification-work]/bundle/tdcws-rust-peer)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.40s
+     Running tests/oracle.rs ([verification-work]/target/debug/build/tdcws-independent-qa/d8dde1858c8d2daa/out/oracle-d8dde1858c8d2daa)
+
+running 5 tests
+test directed_fraction_memory_and_launch_time ... ok
+test documented_checked_intermediate_order_counterexample ... ok
+test malformed_and_overflow_rollback ... ok
+test revision_identity_and_chain ... ok
+test exhaustive_3840_schedules_92160_coefficients ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.14s
+

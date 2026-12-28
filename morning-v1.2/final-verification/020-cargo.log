@@ -1,0 +1,35 @@
+# Public log: machine-local path prefixes redacted; test output and measurement values retained.
+   Compiling wsg-core v1.0.0-rc.1 ([verification-work]/bundle/release-v1.0-candidate/wsg-core)
+   Compiling wsg-temporal-factor v0.1.0 ([verification-work]/bundle/overnight-v1.1/temporal-factor)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.64s
+     Running unittests src/lib.rs ([verification-work]/target/debug/build/wsg-temporal-factor/275f40caf701e02e/out/wsg_temporal_factor-275f40caf701e02e)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs ([verification-work]/target/debug/build/wsg-temporal-factor/122378271bbc3ea0/out/wsg_temporal_factor-122378271bbc3ea0)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/temporal.rs ([verification-work]/target/debug/build/wsg-temporal-factor/3e717421a5802f84/out/temporal-3e717421a5802f84)
+
+running 7 tests
+test budget_envelope_and_validation ... ok
+test delayed_negative_independent_gains ... ok
+test observed_overflow_after_gain_sum ... ok
+test versions_and_unprepared_contract ... ok
+test zero_and_clipped_prefix ... ok
+test randomized_composed_vs_expanded ... ok
+test zero_sparse_long_template_expansion_is_bounded ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.08s
+
+   Doc-tests wsg_temporal_factor
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

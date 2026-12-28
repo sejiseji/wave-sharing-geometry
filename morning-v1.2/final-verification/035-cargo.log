@@ -1,0 +1,28 @@
+# Public log: machine-local path prefixes redacted; test output and measurement values retained.
+   Compiling wsg-temporal-factor v0.1.0 ([verification-work]/bundle/overnight-v1.1/temporal-factor)
+   Compiling wsg-adaptive-api v0.1.0 ([verification-work]/bundle/wsg-adaptive-api-v0.1)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.51s
+     Running unittests src/lib.rs ([verification-work]/target/debug/build/wsg-adaptive-api/35ad59d83e1c5880/out/wsg_adaptive_api-35ad59d83e1c5880)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/facade.rs ([verification-work]/target/debug/build/wsg-adaptive-api/876f5c909e5b04a4/out/facade-876f5c909e5b04a4)
+
+running 6 tests
+test float_is_empirical_not_certified ... ok
+test exact_methods_order_and_support_zero ... ok
+test ranking_never_crosses_domains ... ok
+test stale_and_input_rejection ... ok
+test temporal_contract_and_empirical ... ok
+test interval_covers_independent_true_values ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+   Doc-tests wsg_adaptive_api
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

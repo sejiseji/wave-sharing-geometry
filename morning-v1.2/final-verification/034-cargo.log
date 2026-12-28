@@ -1,0 +1,12 @@
+# Public log: machine-local path prefixes redacted; test output and measurement values retained.
+   Compiling dcws-exact-trial v0.1.0 ([verification-work]/bundle/dcws-rust-v0.1)
+   Compiling wsg-zero-preflight v0.1.0 ([verification-work]/bundle/adaptive-plan-v0.3-preflight)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.45s
+     Running unittests src/main.rs ([verification-work]/target/debug/build/wsg-zero-preflight/6a002d2e5cbab9c9/out/wsg_zero_preflight-6a002d2e5cbab9c9)
+
+running 2 tests
+test tests::boundary_delay_and_weak_edge ... ok
+test tests::disconnected_and_signed_cancellation ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+

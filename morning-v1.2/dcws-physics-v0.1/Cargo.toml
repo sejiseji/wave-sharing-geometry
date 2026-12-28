@@ -1,0 +1,9 @@
+[package]
+name = "dcws-physics-v01"
+version = "0.1.0"
+edition = "2021"
+publish = false
+[features]
+small-oracle=[]
+[profile.release]
+opt-level=3

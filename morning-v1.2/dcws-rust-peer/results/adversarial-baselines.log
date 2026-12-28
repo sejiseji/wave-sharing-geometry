@@ -1,0 +1,13 @@
+# Public log: machine-local path prefixes redacted; test output and measurement values retained.
+   Compiling dcws-exact-trial v0.1.0 ([bundle-root]/dcws-rust-peer)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.13s
+     Running tests/adversarial.rs (target/debug/build/dcws-exact-trial/898d717a99767ca2/out/adversarial-898d717a99767ca2)
+
+running 3 tests
+test quotient_and_cache_model_contract ... ok
+test invalid_contract_and_extreme_events ... ok
+Independent exact checked coefficient/query values 72613
+test independent_adversarial_graphs ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.33s
+

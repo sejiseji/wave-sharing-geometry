@@ -1,0 +1,1 @@
+fresh Fraction oracle PASS 13 {'positive_edge_period_trace': '-191/64', 'positive_edge_period_det': '1', 'shifted_kernel_counterexample': ['1/2', '1'], 'alternating_two_step_eigenvalue': '-4', 'six_period_growth': '4096', 'endpoint_energy_zero': True, 'same_order_reciprocity_counterexample': ['1/16', '0']}

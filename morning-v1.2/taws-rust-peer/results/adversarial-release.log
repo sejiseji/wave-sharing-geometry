@@ -1,0 +1,15 @@
+# Public log: machine-local path prefixes redacted; test output and measurement values retained.
+   Compiling taws v0.1.0 ([bundle-root]/taws-rust-peer)
+    Finished `release` profile [optimized] target(s) in 0.63s
+     Running tests/adversarial.rs (target/release/build/taws/7870f901794186f4/out/adversarial-7870f901794186f4)
+
+running 4 tests
+test time_tags_noncommutation_and_mixed_cover ... ok
+test limits_empty_constant_and_overflow ... ok
+cover graphs exhaustive/sampled 945
+test exhaustive_cover ... ok
+independent dense direct values 57636
+test independent_random_signed_time_varying ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+

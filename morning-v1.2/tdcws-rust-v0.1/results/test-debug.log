@@ -1,0 +1,31 @@
+# Public log: machine-local path prefixes redacted; test output and measurement values retained.
+   Compiling tdcws v0.1.0 ([bundle-root]/tdcws-rust-v0.1)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.26s
+     Running unittests src/lib.rs (target/debug/build/tdcws/dd14b5a0c73f87ca/out/tdcws-dd14b5a0c73f87ca)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/bench.rs (target/debug/build/tdcws/2c937ab20de40281/out/bench-2c937ab20de40281)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/check.rs (target/debug/build/tdcws/5aedf80d20506d53/out/check-5aedf80d20506d53)
+
+running 4 tests
+test temporal_order ... ok
+test boundaries ... ok
+test weak_deletion_diagonal ... ok
+test overflow ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests tdcws
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

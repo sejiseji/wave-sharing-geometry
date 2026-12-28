@@ -1,0 +1,2 @@
+365a074bec2afaa4322da4250de7b811417a0af5f6f74ffc25e533061cc40240  ../dcws-physics-v0.1/results/run1.csv
+881451b7d476358e05d674cc3f865588bfc20f0369aa6568701214ef0e199fe6  ../dcws-physics-v0.1/results/run2.csv

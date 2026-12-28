@@ -1,5 +1,7 @@
 # 波共有幾何 (Wave-Sharing Geometry, WSG)
 
+**追加研究（2026-12-29）：[WSG午前研究 v0.2](morning-v1.2/README.ja.md)・[English](morning-v1.2/README.md)。** ECWS-011～TECWS-015の定義・厳密検査・誤差保証付き試作、時変差分・随伴・条件選択、適用限界と反例、ゲーム観測の人工例。v1.0本体を更新するものではなく、外部の人間による査読や実環境の物理的妥当性検証は未実施です。
+
 **最新版：[WSG v1.0 研究公開候補](release-v1.0-candidate/README.ja.md)** — 統合Rust API、独立55テスト・15工程、Lean78定理・有限例3件、日英資料を収録。[追加研究・反例](https://github.com/sejiseji/wave-sharing-geometry/tree/research/overnight-v1.1/overnight-v1.1) は別の研究枝に保存し、v1.0基盤には未統合です。
 **MITライセンスの研究試作です。** [ライセンス](LICENSE)・[権利の範囲](NOTICE.md)。以下のv0.5検証記録と非公開時代のタグ・記述は当時の研究証跡として保持します。
 [English](README.md)

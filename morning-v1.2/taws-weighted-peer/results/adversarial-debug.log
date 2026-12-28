@@ -1,0 +1,13 @@
+# Public log: machine-local path prefixes redacted; test output and measurement values retained.
+   Compiling taws_weighted v0.1.0 ([bundle-root]/taws-weighted-peer)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.27s
+     Running tests/adversarial.rs (target/debug/build/taws_weighted/fb79c63278fc126e/out/adversarial-fb79c63278fc126e)
+
+running 3 tests
+test capacity_and_age_guards ... ok
+test integrated_plan_brute_and_dense ... ok
+897+ prefix graph cases, duplicate rechecks extra
+test brute_prefix_exhaustive_and_seeded ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.05s
+

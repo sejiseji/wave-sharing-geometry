@@ -5,3 +5,9 @@ Original software and associated documentation in this project are licensed unde
 本プロジェクト独自のソフトウェア・関連文書・人工例はMITライセンスです。引用先の論文、外部ソフトウェア、測定データその他第三者資料は各権利者の条件に従い、本プロジェクトが権利を付与するものではありません。第三者原文・原測定の音声や水槽データは同梱していません。再現のための取得・使用は原提供元の条件に従ってください。過去のタグ、ログ、非公開時代の記述は研究履歴として保持します。
 
 Concept and project direction: Sage (sejiseji). AI-assisted implementation and verification: [provenance](ORIGIN.ja.md). Independent reviews documented here are AI-assisted reviews, not external human peer review or institutional endorsement.
+
+## Additional research / 追加研究 (2026-12-29)
+
+The original code, notes, synthetic data and verification tools added in `morning-v1.2/` are published under the project MIT license. Public verification logs may omit local environment details; private evidence is retained separately. External sources remain subject to their own rights.
+
+`morning-v1.2/` に追加する独自コード・研究文書・人工データ・検証ツールはプロジェクトのMITライセンスで公開します。公開ログでは環境固有情報を省略する場合があります。原記録は別保存。引用先の権利は各提供元に帰属します。

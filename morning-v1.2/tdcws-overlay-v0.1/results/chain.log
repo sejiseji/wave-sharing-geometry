@@ -1,0 +1,7 @@
+    Finished `release` profile [optimized] target(s) in 0.00s
+     Running `target/release/bench`
+Chain test: depth,patches,capacity_bytes,query_us,materialize_us
+0,0,0,30.084,51.709
+1,63,3584,35.250,52.459
+2,652,39936,81.209,63.666
+3,1241,76288,96.166,64.917

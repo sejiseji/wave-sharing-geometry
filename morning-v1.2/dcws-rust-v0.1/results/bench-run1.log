@@ -1,0 +1,13 @@
+long_far_24 1536 exact values done
+long_nonzero_24 1536 exact values done
+long_zero_24 1536 exact values done
+long_mixed_24 1536 exact values done
+long_mixed_1 64 exact values done
+long_full_4 8192 exact values done
+local_near_12 576 exact values done
+local_offsite_12 576 exact values done
+removed_12 768 exact values done
+diagonal_12 768 exact values done
+disconnected_B_6 384 exact values done
+homogeneous_6 384 exact values done
+short_single 8 exact values done

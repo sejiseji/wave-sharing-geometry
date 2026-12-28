@@ -1,0 +1,5 @@
+# Public log: machine-local path prefixes redacted; test output and measurement values retained.
+   Compiling wsg-core v1.0.0-rc.1 ([bundle-root]/release-v1.0-candidate/wsg-core)
+   Compiling dcws-exact-trial v0.1.0 ([bundle-root]/dcws-rust-v0.1)
+    Finished `release` profile [optimized] target(s) in 0.96s
+     Running `target/release/bench`

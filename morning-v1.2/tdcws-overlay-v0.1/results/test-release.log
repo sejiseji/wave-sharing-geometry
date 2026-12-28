@@ -1,0 +1,46 @@
+# Public log: machine-local path prefixes redacted; test output and measurement values retained.
+   Compiling tdcws_overlay v0.1.0 ([bundle-root]/tdcws-overlay-v0.1)
+    Finished `release` profile [optimized] target(s) in 0.76s
+     Running unittests src/lib.rs (target/release/build/tdcws_overlay/3a9c88074fb6ec59/out/tdcws_overlay-3a9c88074fb6ec59)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/bench.rs (target/release/build/tdcws_overlay/789e0b2fd38b6085/out/bench-789e0b2fd38b6085)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/memory.rs (target/release/build/tdcws_overlay/9a1585ca880a1703/out/memory-9a1585ca880a1703)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/baseline.rs (target/release/build/tdcws_overlay/7977a62c638c046b/out/baseline-7977a62c638c046b)
+
+running 4 tests
+test temporal_order ... ok
+test boundaries ... ok
+test weak_deletion_diagonal ... ok
+test overflow ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/overlay.rs (target/release/build/tdcws_overlay/0e071e7c2b263789/out/overlay-0e071e7c2b263789)
+
+running 3 tests
+test overlapping_reverting_zero_depth ... ok
+test overflow_atomic ... ok
+test seeded_multigeneration ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.04s
+
+   Doc-tests tdcws_overlay
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

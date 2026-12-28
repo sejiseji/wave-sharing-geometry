@@ -1,0 +1,4 @@
+'TemporalFactor.shifted_atom' depends on axioms: [propext, Quot.sound]
+'TemporalFactor.template_apply_exact' depends on axioms: [propext, Quot.sound]
+'TemporalFactor.template_prefix_zero' depends on axioms: [propext, Quot.sound]
+'TemporalFactor.sum_independent_uses' depends on axioms: [propext, Quot.sound]

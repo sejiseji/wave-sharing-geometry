@@ -1,0 +1,32 @@
+# Public log: machine-local path prefixes redacted; test output and measurement values retained.
+   Compiling taws v0.1.0 ([bundle-root]/taws-rust-v0.1)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.39s
+     Running unittests src/lib.rs (target/debug/build/taws/615cc559a2c9efae/out/taws-615cc559a2c9efae)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/bench.rs (target/debug/build/taws/ce907f360fc73809/out/bench-ce907f360fc73809)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/check.rs (target/debug/build/taws/c4470347188ba576/out/check-c4470347188ba576)
+
+running 5 tests
+test ordered_nonreciprocity ... ok
+test double_star_mixed ... ok
+test provenance_bounds_and_overflow ... ok
+test exhaustive_cover ... ok
+test seeded_asymmetric_all_queries ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.06s
+
+   Doc-tests taws
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

@@ -1,0 +1,377 @@
+{
+  "status": {
+    "PASS": 61,
+    "FAIL": 0,
+    "SKIP": 0,
+    "UNAVAILABLE": 0
+  },
+  "absolute_path_locations": 0,
+  "checks": [
+    {
+      "kind": "provenance",
+      "subject": "release-v1.0-candidate/wsg-core/src/lib.rs",
+      "status": "PASS",
+      "detail": "expected source/license SHA-256"
+    },
+    {
+      "kind": "provenance",
+      "subject": "overnight-v1.1/temporal-factor/src/lib.rs",
+      "status": "PASS",
+      "detail": "expected source/license SHA-256"
+    },
+    {
+      "kind": "provenance",
+      "subject": "PUBLIC-DEPENDENCIES-LICENSE",
+      "status": "PASS",
+      "detail": "expected source/license SHA-256"
+    },
+    {
+      "kind": "provenance",
+      "subject": "PUBLIC-DEPENDENCIES-NOTICE.md",
+      "status": "PASS",
+      "detail": "expected source/license SHA-256"
+    },
+    {
+      "kind": "hash",
+      "subject": "adaptive-plan-v0.2/exact-source-sha256.txt",
+      "status": "PASS",
+      "detail": "1 checked; "
+    },
+    {
+      "kind": "hash",
+      "subject": "adaptive-plan-v0.2/physics-source-sha256.txt",
+      "status": "PASS",
+      "detail": "2 checked; "
+    },
+    {
+      "kind": "hash",
+      "subject": "adaptive-plan-v0.2/nonlocal-source-sha256.txt",
+      "status": "PASS",
+      "detail": "2 checked; "
+    },
+    {
+      "kind": "hash",
+      "subject": "adaptive-plan-v0.3-preflight/sha256.txt",
+      "status": "PASS",
+      "detail": "4 checked; "
+    },
+    {
+      "kind": "hash",
+      "subject": "dcws-physics-peer/results/review-snapshot.sha256",
+      "status": "PASS",
+      "detail": "5 checked; "
+    },
+    {
+      "kind": "hash",
+      "subject": "dcws-physics-v0.1/results/source.sha256",
+      "status": "PASS",
+      "detail": "5 checked; "
+    },
+    {
+      "kind": "hash",
+      "subject": "dcws-rust-v0.1/results/source.sha256",
+      "status": "PASS",
+      "detail": "5 checked; "
+    },
+    {
+      "kind": "hash",
+      "subject": "ecws-rust-v0.1/results/source.sha256",
+      "status": "PASS",
+      "detail": "3 checked; "
+    },
+    {
+      "kind": "hash",
+      "subject": "taws-rust-peer/results/source.sha256",
+      "status": "PASS",
+      "detail": "2 checked; "
+    },
+    {
+      "kind": "hash",
+      "subject": "taws-weighted-peer/results/source.sha256",
+      "status": "PASS",
+      "detail": "2 checked; "
+    },
+    {
+      "kind": "hash",
+      "subject": "tdcws-game-hearing-v0.1/results/source.sha256",
+      "status": "PASS",
+      "detail": "4 checked; "
+    },
+    {
+      "kind": "hash",
+      "subject": "tdcws-theory-v0.1/results/snapshot.sha256",
+      "status": "PASS",
+      "detail": "5 checked; "
+    },
+    {
+      "kind": "hash",
+      "subject": "tecws-constant-mode-v0.1/SHA256.txt",
+      "status": "PASS",
+      "detail": "4 checked; "
+    },
+    {
+      "kind": "hash",
+      "subject": "tecws-theory-v0.1/SHA256.txt",
+      "status": "PASS",
+      "detail": "4 checked; "
+    },
+    {
+      "kind": "hash",
+      "subject": "wsg-adaptive-api-v0.1/results/source.sha256",
+      "status": "PASS",
+      "detail": "7 checked; "
+    },
+    {
+      "kind": "cargo",
+      "subject": "release-v1.0-candidate/wsg-core",
+      "status": "PASS",
+      "detail": "exit=0; 1.26s; 019-cargo.log"
+    },
+    {
+      "kind": "cargo",
+      "subject": "overnight-v1.1/temporal-factor",
+      "status": "PASS",
+      "detail": "exit=0; 1.78s; 020-cargo.log"
+    },
+    {
+      "kind": "cargo",
+      "subject": "ecws-rust-v0.1",
+      "status": "PASS",
+      "detail": "exit=0; 1.62s; 021-cargo.log"
+    },
+    {
+      "kind": "cargo",
+      "subject": "dcws-rust-v0.1",
+      "status": "PASS",
+      "detail": "exit=0; 2.81s; 022-cargo.log"
+    },
+    {
+      "kind": "cargo",
+      "subject": "dcws-rust-peer",
+      "status": "PASS",
+      "detail": "exit=0; 1.56s; 023-cargo.log"
+    },
+    {
+      "kind": "cargo",
+      "subject": "dcws-physics-v0.1",
+      "status": "PASS",
+      "detail": "exit=0; 0.86s; 024-cargo.log"
+    },
+    {
+      "kind": "cargo",
+      "subject": "tdcws-rust-v0.1",
+      "status": "PASS",
+      "detail": "exit=0; 1.65s; 025-cargo.log"
+    },
+    {
+      "kind": "cargo",
+      "subject": "tdcws-rust-peer",
+      "status": "PASS",
+      "detail": "exit=0; 0.94s; 026-cargo.log"
+    },
+    {
+      "kind": "cargo",
+      "subject": "tdcws-overlay-v0.1",
+      "status": "PASS",
+      "detail": "exit=0; 2.79s; 027-cargo.log"
+    },
+    {
+      "kind": "cargo",
+      "subject": "tdcws-overlay-peer",
+      "status": "PASS",
+      "detail": "exit=0; 3.51s; 028-cargo.log"
+    },
+    {
+      "kind": "cargo",
+      "subject": "tdcws-game-hearing-v0.1",
+      "status": "PASS",
+      "detail": "exit=0; 0.72s; 029-cargo.log"
+    },
+    {
+      "kind": "cargo",
+      "subject": "taws-rust-v0.1",
+      "status": "PASS",
+      "detail": "exit=0; 1.63s; 030-cargo.log"
+    },
+    {
+      "kind": "cargo",
+      "subject": "taws-rust-peer",
+      "status": "PASS",
+      "detail": "exit=0; 0.67s; 031-cargo.log"
+    },
+    {
+      "kind": "cargo",
+      "subject": "taws-weighted-v0.1",
+      "status": "PASS",
+      "detail": "exit=0; 2.78s; 032-cargo.log"
+    },
+    {
+      "kind": "cargo",
+      "subject": "taws-weighted-peer",
+      "status": "PASS",
+      "detail": "exit=0; 0.65s; 033-cargo.log"
+    },
+    {
+      "kind": "cargo",
+      "subject": "adaptive-plan-v0.3-preflight",
+      "status": "PASS",
+      "detail": "exit=0; 0.84s; 034-cargo.log"
+    },
+    {
+      "kind": "cargo",
+      "subject": "wsg-adaptive-api-v0.1",
+      "status": "PASS",
+      "detail": "exit=0; 1.28s; 035-cargo.log"
+    },
+    {
+      "kind": "cargo",
+      "subject": "wsg-adaptive-api-peer",
+      "status": "PASS",
+      "detail": "exit=0; 1.51s; 036-cargo.log"
+    },
+    {
+      "kind": "lean",
+      "subject": "release-v1.0-candidate/lean/GraphFoundations.lean",
+      "status": "PASS",
+      "detail": "exit=0; 0.61s; 037-lean.log"
+    },
+    {
+      "kind": "lean",
+      "subject": "release-v1.0-candidate/lean/FiniteExample.lean",
+      "status": "PASS",
+      "detail": "exit=0; 0.21s; 038-lean.log"
+    },
+    {
+      "kind": "lean",
+      "subject": "release-v1.0-candidate/lean/ReleaseContract.lean",
+      "status": "PASS",
+      "detail": "exit=0; 0.43s; 039-lean.log"
+    },
+    {
+      "kind": "lean",
+      "subject": "ecws-theory-v0.1/ErrorContract.lean",
+      "status": "PASS",
+      "detail": "exit=0; 0.27s; 040-lean.log"
+    },
+    {
+      "kind": "lean",
+      "subject": "tdcws-theory-v0.1/TemporalDifference.lean",
+      "status": "PASS",
+      "detail": "exit=0; 0.20s; 041-lean.log"
+    },
+    {
+      "kind": "lean",
+      "subject": "tecws-theory-v0.1/EnergyContract.lean",
+      "status": "PASS",
+      "detail": "exit=0; 0.21s; 042-lean.log"
+    },
+    {
+      "kind": "lean",
+      "subject": "tecws-constant-mode-v0.1/ConstantSplit.lean",
+      "status": "PASS",
+      "detail": "exit=0; 0.20s; 043-lean.log"
+    },
+    {
+      "kind": "lean",
+      "subject": "taws-rust-v0.1/TemporalAdjoint.lean",
+      "status": "PASS",
+      "detail": "exit=0; 0.14s; 044-lean.log"
+    },
+    {
+      "kind": "lean",
+      "subject": "adaptive-plan-v0.1/Selection.lean",
+      "status": "PASS",
+      "detail": "exit=0; 0.21s; 045-lean.log"
+    },
+    {
+      "kind": "lean",
+      "subject": "adaptive-plan-v0.3-preflight/Preflight.lean",
+      "status": "PASS",
+      "detail": "exit=0; 0.20s; 046-lean.log"
+    },
+    {
+      "kind": "lean",
+      "subject": "tdcws-overlay-peer/lean/OverlayLookup.lean",
+      "status": "PASS",
+      "detail": "exit=0; 0.15s; 047-lean.log"
+    },
+    {
+      "kind": "lean",
+      "subject": "overnight-v1.1/temporal-factor/TemporalFactor.lean",
+      "status": "PASS",
+      "detail": "exit=0; 0.32s; 048-lean.log"
+    },
+    {
+      "kind": "python",
+      "subject": "ecws-theory-v0.1/oracle.py",
+      "status": "PASS",
+      "detail": "exit=0; 1.56s; 049-python.log"
+    },
+    {
+      "kind": "python",
+      "subject": "tdcws-theory-v0.1/oracle.py",
+      "status": "PASS",
+      "detail": "exit=0; 0.45s; 050-python.log"
+    },
+    {
+      "kind": "python",
+      "subject": "tecws-theory-v0.1/oracle.py",
+      "status": "PASS",
+      "detail": "exit=0; 1.89s; 051-python.log"
+    },
+    {
+      "kind": "python",
+      "subject": "tecws-constant-mode-v0.1/oracle.py",
+      "status": "PASS",
+      "detail": "exit=0; 0.73s; 052-python.log"
+    },
+    {
+      "kind": "python",
+      "subject": "taws-rust-v0.1/oracle.py",
+      "status": "PASS",
+      "detail": "exit=0; 0.31s; 053-python.log"
+    },
+    {
+      "kind": "python",
+      "subject": "adaptive-plan-v0.1/planner_oracle.py",
+      "status": "PASS",
+      "detail": "exit=0; 2.42s; 054-python.log"
+    },
+    {
+      "kind": "python",
+      "subject": "adaptive-plan-v0.2/selftest.py",
+      "status": "PASS",
+      "detail": "exit=0; 0.05s; 055-python.log"
+    },
+    {
+      "kind": "python",
+      "subject": "dcws-physics-v0.1/exact_oracle.py",
+      "status": "PASS",
+      "detail": "exit=0; 0.09s; 056-python.log"
+    },
+    {
+      "kind": "python",
+      "subject": "dcws-physics-peer/verify.py",
+      "status": "PASS",
+      "detail": "exit=0; 0.48s; 057-python.log"
+    },
+    {
+      "kind": "python",
+      "subject": "tdcws-rust-peer/verify_bench.py",
+      "status": "PASS",
+      "detail": "exit=0; 0.27s; 058-python.log"
+    },
+    {
+      "kind": "python",
+      "subject": "tdcws-rust-peer/exhaustive.py",
+      "status": "PASS",
+      "detail": "exit=0; 0.15s; 059-python.log"
+    },
+    {
+      "kind": "python",
+      "subject": "tdcws-game-hearing-peer/check.py",
+      "status": "PASS",
+      "detail": "exit=0; 0.36s; 060-python.log"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+a29850be22a66db3a9f7d29b369eef9ce628b5f899d965e7f520542ccd366dde  src/lib.rs
+291dc655ed325e73769705bdf7a2334055c03f87777c5d78805d7e192a19a1e9  tests/facade.rs
+b84296101564bcc3aa45d5ecdcabae82ac46a0f5331d3b0769ec95e437f6980c  examples/typed.rs
+51ee7b21bac3e30ec0491a53c898d0cec576b39d226e930eb58ef6599d8fb0f1  ../dcws-rust-v0.1/src/lib.rs
+ae62ffc9eb79eb2218d8a446ad2c99fab5f5b09800d7d58a9b3f6ac572b370bb  ../dcws-rust-v0.1/src/difference.rs
+366b58c978789fbd77ece816c924aa2b38c085ecba7f8f21c7402e6fccdc6f8e  ../release-v1.0-candidate/wsg-core/src/lib.rs
+13a79c7baec036a4767db3e91f23fbd1ddc27b2a7fcae05e20db5aef610bd1a1  ../overnight-v1.1/temporal-factor/src/lib.rs

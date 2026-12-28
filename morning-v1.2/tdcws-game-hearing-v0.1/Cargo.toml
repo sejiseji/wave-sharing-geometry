@@ -1,0 +1,9 @@
+[package]
+name="tdcws_game_hearing_v01"
+version="0.1.0"
+edition="2021"
+publish=false
+[dependencies]
+tdcws_overlay={path="../tdcws-overlay-v0.1"}
+[profile.release]
+opt-level=3
