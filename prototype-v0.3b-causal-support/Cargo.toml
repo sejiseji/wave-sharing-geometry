@@ -1,0 +1,5 @@
+[package]
+name = "wave-causal-support"
+version = "0.3.0"
+edition = "2021"
+[dependencies]

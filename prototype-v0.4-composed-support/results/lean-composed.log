@@ -1,0 +1,10 @@
+Foundations.lean:68:19: warning: unused variable `aBytes`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'ComposedSupport.factor_sum_exact' depends on axioms: [propext]
+'ComposedSupport.choice_budget' depends on axioms: [propext]
+'ComposedSupport.restriction_commutes' depends on axioms: [propext]
+'ComposedSupport.decode_exact' depends on axioms: [propext]
+'ComposedSupport.shifted_decode_exact' depends on axioms: [propext]
+'ComposedSupport.retained_samples_le' does not depend on any axioms
+'ComposedSupport.unreachable_empty' depends on axioms: [propext]
+'ComposedSupport.direct_preferred' does not depend on any axioms

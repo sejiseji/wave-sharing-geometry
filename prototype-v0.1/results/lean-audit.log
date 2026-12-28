@@ -1,0 +1,14 @@
+PASS parsed_rows=203 checked=184 Gx=7 Gxt=14
+REJECT unknown tag: unknown tag or row width: X
+REJECT duplicate header: missing or duplicate header
+REJECT missing factor: factor count
+REJECT duplicate factor: factor count
+REJECT missing branch: branch count
+REJECT duplicate branch: branch count
+REJECT missing observation: observation count
+REJECT duplicate observation: observation count
+REJECT same-count duplicate instead of missing observation: missing or duplicate observation 0/-4
+REJECT changed observation: observation mismatch at 0/-4: got 1, recomputed 0
+REJECT changed branch: observation mismatch at 0/2: got 4, recomputed 6
+REJECT changed selected history: observation mismatch at 0/2: got 4, recomputed 6
+PASS all 12 negative cases rejected

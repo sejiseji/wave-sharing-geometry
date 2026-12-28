@@ -1,0 +1,13 @@
+Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+'WaveSharingOptimization.lap_pull' depends on axioms: [propext, Quot.sound]
+'WaveSharingOptimization.step_pull' depends on axioms: [propext, Quot.sound]
+'WaveSharingOptimization.solve_pull' depends on axioms: [propext, Quot.sound]
+'WaveSharingOptimization.response_mirror' depends on axioms: [propext, Quot.sound]
+'WaveSharingOptimization.synchronize_mirror_factor' depends on axioms: [propext, Quot.sound]
+'WaveSharingOptimization.impulseRec_selfAdjoint' depends on axioms: [propext, Quot.sound]
+'WaveSharingOptimization.response_reciprocal' depends on axioms: [propext, Quot.sound]
+'WaveSharingOptimization.response_eq_impulseRec' depends on axioms: [propext, Quot.sound]
+'WaveSharingOptimization.stencil_response_reciprocal' depends on axioms: [propext, Quot.sound]
+PASS Foundations.lean
+18 theorem declarations
+PASS no sorryAx

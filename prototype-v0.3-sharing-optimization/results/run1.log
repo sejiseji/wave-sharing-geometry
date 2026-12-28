@@ -1,0 +1,22 @@
+   Compiling wave-sharing-optimization v0.3.0 ($HOME/research/wave-sharing-geometry/prototype-v0.3-sharing-optimization)
+    Finished `release` profile [optimized] target(s) in 0.49s
+     Running `target/release/wave-sharing-optimization`
+8src24recv legacy solves 8 pairs 192 payload 276480 B (+ map 0) prep 24721.8us read 60.8us pair 0.00e0 obs 1.56e-16
+8src24recv mirror solves 4 pairs 96 payload 138240 B (+ map 3072) prep 11166.5us read 69.8us pair 5.55e-17 obs 1.25e-16
+8src24recv reciprocal solves 8 pairs 192 payload 276480 B (+ map 3072) prep 21808.7us read 72.4us pair 0.00e0 obs 1.56e-16
+8src24recv both solves 4 pairs 96 payload 138240 B (+ map 3072) prep 10063.2us read 63.4us pair 5.55e-17 obs 1.25e-16
+32src8recv legacy solves 32 pairs 256 payload 368640 B (+ map 0) prep 79693.9us read 71.4us pair 0.00e0 obs 1.67e-16
+32src8recv mirror solves 16 pairs 128 payload 184320 B (+ map 4096) prep 39522.3us read 86.9us pair 6.94e-17 obs 1.80e-16
+32src8recv reciprocal solves 8 pairs 256 payload 368640 B (+ map 4096) prep 19613.7us read 94.3us pair 8.50e-17 obs 2.08e-16
+32src8recv both solves 4 pairs 128 payload 184320 B (+ map 4096) prep 10003.8us read 80.2us pair 9.89e-17 obs 1.94e-16
+32src8recv-disp legacy solves 32 pairs 256 payload 368640 B (+ map 0) prep 118413.2us read 75.5us pair 0.00e0 obs 1.67e-16
+32src8recv-disp mirror solves 16 pairs 128 payload 184320 B (+ map 4096) prep 62704.6us read 84.9us pair 1.08e-16 obs 1.87e-16
+32src8recv-disp reciprocal solves 8 pairs 256 payload 368640 B (+ map 4096) prep 29335.0us read 95.8us pair 1.01e-16 obs 1.48e-16
+32src8recv-disp both solves 4 pairs 128 payload 184320 B (+ map 4096) prep 14958.5us read 82.3us pair 9.89e-17 obs 1.47e-16
+16same legacy solves 16 pairs 256 payload 368640 B (+ map 0) prep 39198.8us read 65.3us pair 0.00e0 obs 1.14e-15
+16same mirror solves 8 pairs 128 payload 184320 B (+ map 4096) prep 19814.6us read 78.1us pair 6.11e-16 obs 1.14e-15
+16same reciprocal solves 16 pairs 136 payload 195840 B (+ map 4096) prep 39125.6us read 76.1us pair 7.08e-16 obs 1.14e-15
+16same both solves 8 pairs 72 payload 103680 B (+ map 4096) prep 20145.3us read 75.0us pair 7.08e-16 obs 1.14e-15
+2src-full legacy solves 2 pairs 16640 payload 23961600 B (+ map 0) prep 8321.1us read 9671.3us pair 0.00e0 obs 1.69e-15
+2src-full mirror solves 1 pairs 8320 payload 11980800 B (+ map 266240) prep 6549.5us read 11869.6us pair 8.60e-16 obs 1.59e-15
+PASS negative cases

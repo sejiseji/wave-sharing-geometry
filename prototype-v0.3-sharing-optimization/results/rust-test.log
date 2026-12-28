@@ -1,0 +1,14 @@
+   Compiling wave-sharing-optimization v0.3.0 ($HOME/research/wave-sharing-geometry/prototype-v0.3-sharing-optimization)
+    Finished `release` profile [optimized] target(s) in 0.45s
+     Running unittests src/main.rs (target/release/build/wave-sharing-optimization/79daf85074a3004f/out/wave_sharing_optimization-79daf85074a3004f)
+
+running 6 tests
+test tests::mirror_plan ... ok
+test tests::disabled_mirror ... ok
+test tests::triangular_plan ... ok
+test tests::transpose_plan ... ok
+test tests::direct_equal ... ok
+test tests::negative_all ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.23s
+

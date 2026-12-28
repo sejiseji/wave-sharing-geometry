@@ -1,0 +1,5 @@
+'CausalSupport.local_support_bound' depends on axioms: [propext, Quot.sound]
+'CausalSupport.disconnected_zero' depends on axioms: [propext, Quot.sound]
+'CausalSupport.suffix_is_exact' does not depend on any axioms
+'CausalSupport.shifted_suffix_is_exact' does not depend on any axioms
+'CausalSupport.suffix_length_nonincrease' does not depend on any axioms

@@ -1,0 +1,19 @@
+   Compiling wave-causal-support v0.3.0 ($HOME/research/wave-sharing-geometry/prototype-v0.3b-causal-support)
+warning: constant `P` is never used
+ --> src/main.rs:8:7
+  |
+8 | const P:usize=24;
+  |       ^
+  |
+  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: `wave-causal-support` (bin "wave-causal-support") generated 1 warning
+    Finished `release` profile [optimized] target(s) in 0.37s
+     Running `target/release/wave-causal-support`
+narrow_1src	5	0	1	24	180	34560	27272	23168	1	1	1	2351.62	2622.08	12.83	2831.42	8.96	2742.17	14.33	1.344e-16
+narrow_32src	5	0	32	24	180	1105920	807808	686592	32	32	32	1564.50	51061.54	191.58	52295.75	118.75	52193.04	137.21	2.776e-16
+mixed_32src	5	0	32	28	180	1290240	1184320	847200	32	32	32	1756.29	51858.17	224.08	52017.33	197.38	52849.96	182.25	8.882e-16
+dispersive_32src	5	0.025	32	24	180	1105920	955648	897984	32	32	32	2766.12	88509.79	198.08	88733.62	158.67	90280.17	196.42	4.996e-16
+short_horizon	5	0	32	24	60	368640	76288	21536	32	26	26	550.88	17289.46	26.67	14772.79	5.08	14741.21	7.71	1.541e-33
+closed_wall	0	0	32	24	180	1105920	256	6144	32	0	0	1573.46	51052.17	190.83	375.21	7.38	381.42	13.79	0.000e0
+PASS stale medium and source rejected, all omitted kernel coefficients exactly zero

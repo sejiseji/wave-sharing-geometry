@@ -1,0 +1,5 @@
+   Compiling wave-sharing-geometry v0.1.0 ($HOME/research/wave-sharing-geometry/prototype-v0.1)
+    Finished `release` profile [optimized] target(s) in 0.39s
+     Running `target/release/wave-sharing-geometry`
+AUDIT rows=184 Gx,Gxt=(7, 14)
+BENCH sites=256 ticks=4096 queries=200000 dense_payload=8388608 shared_numeric_payload=24592 dense_build_us=6700 dense_query_us=432 shared_query_with_oracle_us=1286 checksum=-2316

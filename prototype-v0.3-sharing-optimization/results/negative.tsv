@@ -1,0 +1,14 @@
+case	behavior	reason	max_abs_error
+odd_slit_5	legacy	neighbor-slot mapping not an automorphism	1.214306433184e-16
+asymmetric_obstacle	legacy	neighbor-slot mapping not an automorphism	1.205632815804e-16
+asymmetric_coefficient	legacy	coefficient breaks mirror	1.387778780781e-16
+receiver_missing_mirror	legacy	receiver support not mirror closed	1.556914319689e-16
+source_missing_mirror	legacy	source support not mirror closed	1.387778780781e-16
+reciprocity_nonsymmetric_coefficient	legacy	nonuniform coefficient: symmetric operator not certified	1.387778780781e-16
+duplicate_receiver	reject	duplicate IDs	NA
+duplicate_source	reject	duplicate IDs	NA
+stale_medium_wall	direct	cache identity mismatch	0.000000000000e0
+stale_medium_coefficient	direct	cache identity mismatch	0.000000000000e0
+stale_receiver_set	direct	cache receiver mismatch	0
+stale_source_set	direct	cache source mismatch	0
+asymmetric_wall_reciprocity_only	allowed	symmetric operator independent of mirror	0.000000000000e0

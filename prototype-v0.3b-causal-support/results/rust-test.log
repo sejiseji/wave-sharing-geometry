@@ -1,0 +1,13 @@
+   Compiling wave-causal-support v0.3.0 ($HOME/research/wave-sharing-geometry/prototype-v0.3b-causal-support)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.12s
+     Running unittests src/main.rs (target/debug/build/wave-causal-support/03b83b528348c513/out/wave_causal_support-03b83b528348c513)
+
+running 5 tests
+test tests::closed ... ok
+test tests::bound_beta ... ok
+test tests::reject_mutant ... ok
+test tests::asymmetric_mask ... ok
+test tests::equal_and_causal ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.64s
+

@@ -1,0 +1,12 @@
+   Compiling wave-sharing-diffraction v0.2.0 ($HOME/research/wave-sharing-geometry/prototype-v0.2-diffraction)
+    Finished `release` profile [optimized] target(s) in 0.22s
+     Running unittests src/main.rs (target/release/build/wave-sharing-diffraction/878100164b03a512/out/wave_sharing_diffraction-878100164b03a512)
+
+running 4 tests
+test tests::symmetric_laplacian_constant ... ok
+test tests::stale_rejected ... ok
+test tests::closed_wall_no_flux ... ok
+test tests::zero_and_causal ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+

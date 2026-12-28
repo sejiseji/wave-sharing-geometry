@@ -1,0 +1,22 @@
+   Compiling wave-sharing-composed v0.4.0 ($HOME/research/wave-sharing-geometry/prototype-v0.4-composed-support)
+warning: field `mode` is never read
+   --> src/main.rs:108:13
+    |
+108 | struct Plan{mode:Mode,groups:Vec<(usize,Vec<usize>)>,lookup:Vec<Loc>,pairs:usize}
+    |        ---- ^^^^
+    |        |
+    |        field in this struct
+    |
+    = note: `Plan` has a derived impl for the trait `Debug`, but this is intentionally ignored during dead code analysis
+    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: `wave-sharing-composed` (bin "wave-sharing-composed") generated 1 warning
+    Finished `release` profile [optimized] target(s) in 0.69s
+     Running `target/release/wave-sharing-composed --policy`
+PASS policy wide24x12
+PASS policy wide-disp24x12
+PASS policy asym24x12
+PASS policy nonuniform24x12
+PASS policy short24x12
+PASS policy blocked24x12
+PASS policy full2-90

@@ -1,0 +1,29 @@
+   Compiling wave-sharing-geometry v0.1.0 ($HOME/research/wave-sharing-geometry/prototype-v0.1)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.52s
+     Running unittests src/lib.rs (target/debug/build/wave-sharing-geometry/449546e174404dd4/out/wave_sharing_geometry-449546e174404dd4)
+
+running 9 tests
+test tests::serial ... ok
+test tests::causal_zero_extreme ... ok
+test tests::interference ... ok
+test tests::causal ... ok
+test tests::phase_shift ... ok
+test tests::restrict_cost ... ok
+test tests::invalid ... ok
+test tests::split_and_sync ... ok
+test tests::exact_discrete_wave ... ok
+
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs (target/debug/build/wave-sharing-geometry/74260ffebf98eecf/out/wave_sharing_geometry-74260ffebf98eecf)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests wave_sharing_geometry
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

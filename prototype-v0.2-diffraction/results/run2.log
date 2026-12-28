@@ -1,0 +1,16 @@
+    Finished `release` profile [optimized] target(s) in 0.00s
+     Running `target/release/wave-sharing-diffraction`
+slit=5 beta=0 sources=1 full direct 4317.8us pre 4629.2us shared 6481.4us max 1.25e-15 cache 11980800 B break_even never
+slit=5 beta=0 sources=1 probe direct 1914.2us pre 1867.4us shared 9.2us max 1.34e-16 cache 34560 B break_even 1
+slit=21 beta=0 sources=1 full direct 3239.6us pre 3151.4us shared 4717.6us max 1.65e-15 cache 11980800 B break_even never
+slit=21 beta=0 sources=1 probe direct 1625.5us pre 1795.2us shared 8.1us max 2.78e-16 cache 34560 B break_even 2
+slit=5 beta=0.025 sources=1 full direct 4410.2us pre 4293.8us shared 4313.0us max 1.39e-15 cache 11980800 B break_even 45
+slit=5 beta=0.025 sources=1 probe direct 2769.9us pre 2775.7us shared 8.3us max 2.01e-16 cache 34560 B break_even 2
+slit=5 beta=0 sources=2 probe direct 1626.0us pre 3362.5us shared 15.8us max 1.87e-16 cache 69120 B break_even 3
+slit=5 beta=0 sources=4 probe direct 1661.3us pre 6657.7us shared 30.8us max 2.08e-16 cache 138240 B break_even 5
+slit=5 beta=0 sources=8 probe direct 1651.7us pre 13453.4us shared 55.5us max 2.08e-16 cache 276480 B break_even 9
+slit=5 beta=0 sources=16 probe direct 1594.5us pre 26302.9us shared 101.7us max 2.15e-16 cache 552960 B break_even 18
+slit=5 beta=0 sources=32 probe direct 1606.3us pre 51013.2us shared 196.4us max 2.15e-16 cache 1105920 B break_even 37
+slit=5 beta=0 sources=1 full-impulse direct 2928.5us pre 2960.2us shared 268.5us max 0.00e0 cache 11980800 B break_even 2
+REJECT cache key changed (slit/beta/source/probe); ignoring changed wall gives max error 1.162334e-1, rms 1.872631e-2
+closed wall right peak 0.000e0; narrow-shadow 3.510e-2; wide-shadow 6.347e-2

@@ -1,0 +1,17 @@
+   Compiling wave-sharing-diffraction v0.2.0 ($HOME/research/wave-sharing-geometry/prototype-v0.2-diffraction)
+    Finished `release` profile [optimized] target(s) in 0.33s
+     Running `target/release/wave-sharing-diffraction`
+slit=5 beta=0 sources=1 full direct 3101.7us pre 3103.1us shared 4560.1us max 1.25e-15 cache 11980800 B break_even never
+slit=5 beta=0 sources=1 probe direct 1780.0us pre 1680.5us shared 8.3us max 1.34e-16 cache 34560 B break_even 1
+slit=21 beta=0 sources=1 full direct 2930.3us pre 2969.5us shared 4604.9us max 1.65e-15 cache 11980800 B break_even never
+slit=21 beta=0 sources=1 probe direct 1616.7us pre 1619.8us shared 8.0us max 2.78e-16 cache 34560 B break_even 2
+slit=5 beta=0.025 sources=1 full direct 3688.3us pre 4080.7us shared 4453.0us max 1.39e-15 cache 11980800 B break_even never
+slit=5 beta=0.025 sources=1 probe direct 2740.9us pre 2776.4us shared 10.9us max 2.01e-16 cache 34560 B break_even 2
+slit=5 beta=0 sources=2 probe direct 1634.0us pre 3213.0us shared 15.1us max 1.87e-16 cache 69120 B break_even 2
+slit=5 beta=0 sources=4 probe direct 1552.9us pre 6429.2us shared 27.9us max 2.08e-16 cache 138240 B break_even 5
+slit=5 beta=0 sources=8 probe direct 1642.5us pre 12970.2us shared 49.9us max 2.08e-16 cache 276480 B break_even 9
+slit=5 beta=0 sources=16 probe direct 1548.5us pre 26339.0us shared 91.5us max 2.15e-16 cache 552960 B break_even 19
+slit=5 beta=0 sources=32 probe direct 1693.8us pre 53263.7us shared 194.1us max 2.15e-16 cache 1105920 B break_even 36
+slit=5 beta=0 sources=1 full-impulse direct 3100.1us pre 3033.1us shared 274.2us max 0.00e0 cache 11980800 B break_even 2
+REJECT cache key changed (slit/beta/source/probe); ignoring changed wall gives max error 1.162334e-1, rms 1.872631e-2
+closed wall right peak 0.000e0; narrow-shadow 3.510e-2; wide-shadow 6.347e-2

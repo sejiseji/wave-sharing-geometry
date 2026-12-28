@@ -1,0 +1,8 @@
+PASS exact graph certificate: reachable=8074 unreachable=246
+REJECT missing row: missing/extra cells
+REJECT duplicate id: missing/duplicate id 1
+REJECT invalid source distance: source certificate
+REJECT invalid distance: edge potential invalid 0/1
+REJECT wrong topology: topology mismatch at 0
+REJECT source marked blocked: source certificate
+PASS all negative certificates rejected

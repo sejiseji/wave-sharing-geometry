@@ -1,0 +1,11 @@
+metric	value
+closed_wall_all_right_max	0.000000000000e0
+reflection_closed_minus_open_x30_y40_t100_179_max	1.459802312452e-1
+omega_dt_kx_0.2_beta0	7.988797546192e-2
+omega_dt_kx_0.2_beta025	8.013654087339e-2
+omega_dt_kx_0.7_beta0	2.751857176739e-1
+omega_dt_kx_0.7_beta025	2.851844027951e-1
+omega_dt_kx_1.2_beta0	4.556453350592e-1
+omega_dt_kx_1.2_beta025	4.998637842612e-1
+omega_dt_kx_2.1_beta0	7.086754095102e-1
+omega_dt_kx_2.1_beta025	8.684682733570e-1

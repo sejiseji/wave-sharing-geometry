@@ -1,0 +1,17 @@
+Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+'WaveSharing.causal_zero' depends on axioms: [propext]
+'WaveSharing.trailing_zero' depends on axioms: [propext, Quot.sound]
+'WaveSharing.delayed_causal_zero' depends on axioms: [propext, Quot.sound]
+'WaveSharing.serial_read' depends on axioms: [propext, Quot.sound]
+'WaveSharing.serial_assoc' depends on axioms: [propext]
+'WaveSharing.discrete_wave' depends on axioms: [propext, Quot.sound]
+'WaveSharing.split_same_initial' does not depend on any axioms
+'WaveSharing.diagonal_injective' does not depend on any axioms
+'WaveSharing.synchronization_excludes_off_diagonal' does not depend on any axioms
+'WaveSharing.same_observation_not_identity' depends on axioms: [propext]
+'WaveSharing.Gx_restriction' depends on axioms: [propext, Quot.sound]
+'WaveSharing.Gxt_restriction' depends on axioms: [propext, Quot.sound]
+'WaveSharing.abs_add_sub_max' depends on axioms: [propext, Quot.sound]
+PASS Foundations.lean
+17 theorem declarations
+PASS no sorryAx
