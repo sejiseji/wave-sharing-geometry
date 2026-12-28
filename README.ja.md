@@ -1,7 +1,7 @@
 # 波共有幾何 (Wave-Sharing Geometry, WSG)
 
-**最新版：[WSG v1.0 非公開配布候補](release-v1.0-candidate/README.ja.md)** — 統合Rust API、人工水波比較、独立55テスト・15工程、Lean78定理、日英資料を収録。以下はv0.5の検証記録。公開・ライセンス未決定。
-**因果商波共有 (Causal-Quotient Wave Sharing, CQWS) v0.5 研究査読版。非公開・公開ライセンス未設定。**  
+**最新版：[WSG v1.0 研究公開候補](release-v1.0-candidate/README.ja.md)** — 統合Rust API、独立55テスト・15工程、Lean78定理・有限例3件、日英資料を収録。[追加研究・反例](https://github.com/sejiseji/wave-sharing-geometry/tree/research/overnight-v1.1/overnight-v1.1) は別の研究枝に保存し、v1.0基盤には未統合です。
+**MITライセンスの研究試作です。** [ライセンス](LICENSE)・[権利の範囲](NOTICE.md)。以下のv0.5検証記録と非公開時代のタグ・記述は当時の研究証跡として保持します。
 [English](README.md)
 
 ## 1. 目的
@@ -81,4 +81,4 @@ Rust 1.101.0、Lean 4.19.0、Python 3、標準ライブラリのみ。対象デ�
 [詳細定義](review-v0.5-definition/DEFINITION.ja.md)、[物理査読](review-v0.5-physics/README.ja.md)、[数学査読](review-v0.5-math/README.ja.md)、[方式査読](review-v0.5-policy/AUDIT.ja.md)を参照。
 
 ## 9. 公開状態
-非公開の研究記録。公開ライセンス未設定。防災機関による承認・実災害データによる検証・特許性は認められたものではありません。言語選定は国際的な研究協力を意識したもので、WSGとの提携や推薦を意味しません。
+公開研究記録。独自のソフトウェアと関連文書をMITライセンスで公開します。防災機関による承認・実災害データによる検証・特許性は認められたものではありません。言語選定は国際的な研究協力を意識したもので、WSGとの提携や推薦を意味しません。

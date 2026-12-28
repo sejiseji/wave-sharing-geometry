@@ -1,7 +1,7 @@
 # Wave-Sharing Geometry (WSG)
 
-**Latest: [WSG v1.0 private release candidate](release-v1.0-candidate/README.md)** — integrated Rust core, artificial water-wave benchmark, independent 55-test/15-step verification, 78 Lean theorem declarations, bilingual documentation. The original v0.5 review follows. Private; publication/license undecided.
-**Causal-Quotient Wave Sharing (CQWS), v0.5 research review. Private, not yet publicly licensed.**  
+**Start here: [WSG v1.0 research release candidate](release-v1.0-candidate/README.md)** — Rust core, independent 55-test/15-step verification, 78 Lean theorem declarations and 3 finite examples, and bilingual documentation. [Exploratory extensions and counterexamples](https://github.com/sejiseji/wave-sharing-geometry/tree/research/overnight-v1.1/overnight-v1.1) are maintained separately; they are not integrated into the core.
+**MIT-licensed research prototype.** [License](LICENSE) · [Scope of rights](NOTICE.md). The following v0.5 review and historical private tags are retained as research evidence; descriptions of earlier private status refer to their original dates.
 [日本語](README.ja.md)
 
 ## 1. Purpose
@@ -81,4 +81,4 @@ Rust 1.101.0, Lean 4.19.0, Python 3, standard library only. Run within each subd
 See [full definition](review-v0.5-definition/DEFINITION.ja.md), [physics review](review-v0.5-physics/README.ja.md), [mathematics review](review-v0.5-math/README.ja.md), [policy audit](review-v0.5-policy/AUDIT.ja.md).
 
 ## 9. Release status
-Private research record. No public license has been granted. No disaster-management authorization, endorsement, validation on real hazard data, or patentability claim. Language selection is informed by international research cooperation, not by any partnership or endorsement of WSG by the cited institutions.
+Public research record; original software and associated documentation are available under the MIT License. No disaster-management authorization, endorsement, validation on real hazard data, or patentability claim. Language selection is informed by international research cooperation, not by any partnership or endorsement of WSG by the cited institutions.
