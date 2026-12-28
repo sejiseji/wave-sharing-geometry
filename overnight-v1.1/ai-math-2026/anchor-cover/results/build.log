@@ -1,0 +1,5 @@
+     Locking 1 package to highest compatible version
+   Compiling wsg-core v1.0.0-rc.1 (~/research/wave-sharing-geometry/release-v1.0-candidate/wsg-core)
+   Compiling wsg-anchor-cover-counterexample v0.1.0 (~/research/wave-sharing-geometry/overnight-v1.1/ai-math-2026/anchor-cover)
+    Finished `release` profile [optimized] target(s) in 0.61s
+     Running `/tmp/wsg-cover-target.LM1vnj/release/wsg-anchor-cover-counterexample`

@@ -1,0 +1,4 @@
+case	queries	uses_per_query	first_event_count	ordinary_us_median	preexpanded_us_median	template_prep_us_median	template_query_us_median	template_total_us_median	additional_logical_bytes	additional_retained_capacity
+short-single	1	1	1	1.584	1.375	3.125	0.834	3.958	3872	4056
+long-repeated	16	64	2560	2200.917	2106.708	8.417	74.750	83.042	7744	7952
+heterogeneous-once	1	32	512	26.625	24.916	53.791	3.333	57.208	123904	124832

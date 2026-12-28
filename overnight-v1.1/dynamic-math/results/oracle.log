@@ -1,0 +1,6 @@
+24 variable-edge cases passed
+probe_checks 552
+full_checks 1634
+cache_coefficients 8171
+nonzero_corrections 832
+negative witnesses {"baseline": {"correct": "5/16", "time": 3, "wrong": "11/32"}, "dynamic_reciprocity": {"forward": "1/16", "reverse": "0"}, "early": {"correct": "0", "time": 1, "wrong": "1/16"}, "ignore_dynamic_endpoints": {"correct": "1/16", "time": 2, "wrong": "0"}, "incremental": {"correct": "1/16", "time": 2, "wrong": "0"}, "switched_stability": {"determinant": "1", "trace": "-191/64"}}

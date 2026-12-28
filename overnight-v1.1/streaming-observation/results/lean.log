@@ -1,0 +1,4 @@
+'StreamingObservation.future_event_zero' depends on axioms: [propext, Quot.sound]
+'StreamingObservation.arrived_only' depends on axioms: [propext]
+'StreamingObservation.append_arrival' depends on axioms: [propext]
+'StreamingObservation.erase_and_add_future' depends on axioms: [propext, Quot.sound]

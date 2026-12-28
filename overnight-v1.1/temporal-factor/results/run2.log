@@ -1,0 +1,11 @@
+    Finished `release` profile [optimized] target(s) in 0.00s
+     Running `target/release/wsg-temporal-factor`
+short_once pass, max error 5.204e-18
+short_repeat pass, max error 2.776e-16
+long_once pass, max error 1.388e-16
+long_many_uses_once pass, max error 1.021e-14
+long_repeat pass, max error 1.021e-14
+mixed_once pass, max error 1.776e-15
+mixed_repeat pass, max error 8.882e-15
+late_negative_repeat pass, max error 6.883e-15
+long_low_reuse pass, max error 2.887e-15

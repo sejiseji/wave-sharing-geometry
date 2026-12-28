@@ -1,0 +1,18 @@
+     Locking 2 packages to highest compatible versions
+   Compiling wsg-core v1.0.0-rc.1 (~/research/wave-sharing-geometry/release-v1.0-candidate/wsg-core)
+   Compiling wsg-temporal-factor v0.1.0 (~/research/wave-sharing-geometry/overnight-v1.1/temporal-factor)
+   Compiling wsg-temporal-peer v0.1.0 (~/research/wave-sharing-geometry/overnight-v1.1/temporal-peer)
+    Finished `release` profile [optimized] target(s) in 0.79s
+     Running tests/peer.rs (target/release/build/wsg-temporal-peer/bc7bb24783105ca4/out/peer-bc7bb24783105ca4)
+
+running 6 tests
+extreme aggregated template: ordinary=Err(NonFiniteResponse), temporal=Ok([8.988465674311579e307, 0.0, 0.0])
+scaled extreme ordinary accepted: [4.4942328371557893e307, 8.988465674311579e307, 1.3482698511467367e308]; unit-template preparation rejected
+test actual_prepared_storage_and_lookup_workspace ... ok
+test h1_and_full_catalog_horizon_contract ... ok
+test finite_extremes_can_reverse_acceptance_both_ways ... ok
+test cache_identity_and_version_separation ... ok
+test spatial_temporal_support_and_independent_dyadic_reference ... ok
+test isolated_exact_horizon_prefix_contract ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s

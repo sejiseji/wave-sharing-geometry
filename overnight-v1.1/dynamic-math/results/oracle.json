@@ -1,0 +1,226 @@
+{
+  "cases": [
+    {
+      "n": 4,
+      "H": 8,
+      "probe_checks": 16,
+      "full_checks": 32,
+      "cache_coefficients": 128,
+      "nonzero_corrections": 18
+    },
+    {
+      "n": 5,
+      "H": 9,
+      "probe_checks": 18,
+      "full_checks": 45,
+      "cache_coefficients": 225,
+      "nonzero_corrections": 34
+    },
+    {
+      "n": 6,
+      "H": 10,
+      "probe_checks": 20,
+      "full_checks": 60,
+      "cache_coefficients": 360,
+      "nonzero_corrections": 28
+    },
+    {
+      "n": 7,
+      "H": 11,
+      "probe_checks": 22,
+      "full_checks": 77,
+      "cache_coefficients": 396,
+      "nonzero_corrections": 34
+    },
+    {
+      "n": 8,
+      "H": 12,
+      "probe_checks": 24,
+      "full_checks": 96,
+      "cache_coefficients": 432,
+      "nonzero_corrections": 32
+    },
+    {
+      "n": 4,
+      "H": 13,
+      "probe_checks": 26,
+      "full_checks": 52,
+      "cache_coefficients": 208,
+      "nonzero_corrections": 48
+    },
+    {
+      "n": 5,
+      "H": 14,
+      "probe_checks": 28,
+      "full_checks": 70,
+      "cache_coefficients": 350,
+      "nonzero_corrections": 42
+    },
+    {
+      "n": 6,
+      "H": 15,
+      "probe_checks": 30,
+      "full_checks": 90,
+      "cache_coefficients": 540,
+      "nonzero_corrections": 48
+    },
+    {
+      "n": 7,
+      "H": 8,
+      "probe_checks": 16,
+      "full_checks": 56,
+      "cache_coefficients": 288,
+      "nonzero_corrections": 18
+    },
+    {
+      "n": 8,
+      "H": 9,
+      "probe_checks": 18,
+      "full_checks": 72,
+      "cache_coefficients": 324,
+      "nonzero_corrections": 20
+    },
+    {
+      "n": 4,
+      "H": 10,
+      "probe_checks": 20,
+      "full_checks": 40,
+      "cache_coefficients": 160,
+      "nonzero_corrections": 34
+    },
+    {
+      "n": 5,
+      "H": 11,
+      "probe_checks": 22,
+      "full_checks": 55,
+      "cache_coefficients": 275,
+      "nonzero_corrections": 34
+    },
+    {
+      "n": 6,
+      "H": 12,
+      "probe_checks": 24,
+      "full_checks": 72,
+      "cache_coefficients": 432,
+      "nonzero_corrections": 38
+    },
+    {
+      "n": 7,
+      "H": 13,
+      "probe_checks": 26,
+      "full_checks": 91,
+      "cache_coefficients": 468,
+      "nonzero_corrections": 36
+    },
+    {
+      "n": 8,
+      "H": 14,
+      "probe_checks": 28,
+      "full_checks": 112,
+      "cache_coefficients": 504,
+      "nonzero_corrections": 48
+    },
+    {
+      "n": 4,
+      "H": 15,
+      "probe_checks": 30,
+      "full_checks": 60,
+      "cache_coefficients": 240,
+      "nonzero_corrections": 42
+    },
+    {
+      "n": 5,
+      "H": 8,
+      "probe_checks": 16,
+      "full_checks": 40,
+      "cache_coefficients": 200,
+      "nonzero_corrections": 26
+    },
+    {
+      "n": 6,
+      "H": 9,
+      "probe_checks": 18,
+      "full_checks": 54,
+      "cache_coefficients": 324,
+      "nonzero_corrections": 24
+    },
+    {
+      "n": 7,
+      "H": 10,
+      "probe_checks": 20,
+      "full_checks": 70,
+      "cache_coefficients": 360,
+      "nonzero_corrections": 28
+    },
+    {
+      "n": 8,
+      "H": 11,
+      "probe_checks": 22,
+      "full_checks": 88,
+      "cache_coefficients": 396,
+      "nonzero_corrections": 30
+    },
+    {
+      "n": 4,
+      "H": 12,
+      "probe_checks": 24,
+      "full_checks": 48,
+      "cache_coefficients": 192,
+      "nonzero_corrections": 32
+    },
+    {
+      "n": 5,
+      "H": 13,
+      "probe_checks": 26,
+      "full_checks": 65,
+      "cache_coefficients": 325,
+      "nonzero_corrections": 42
+    },
+    {
+      "n": 6,
+      "H": 14,
+      "probe_checks": 28,
+      "full_checks": 84,
+      "cache_coefficients": 504,
+      "nonzero_corrections": 44
+    },
+    {
+      "n": 7,
+      "H": 15,
+      "probe_checks": 30,
+      "full_checks": 105,
+      "cache_coefficients": 540,
+      "nonzero_corrections": 52
+    }
+  ],
+  "witness": {
+    "incremental": {
+      "time": 2,
+      "correct": "1/16",
+      "wrong": "0"
+    },
+    "baseline": {
+      "time": 3,
+      "correct": "5/16",
+      "wrong": "11/32"
+    },
+    "early": {
+      "time": 1,
+      "correct": "0",
+      "wrong": "1/16"
+    },
+    "ignore_dynamic_endpoints": {
+      "time": 2,
+      "correct": "1/16",
+      "wrong": "0"
+    },
+    "dynamic_reciprocity": {
+      "forward": "1/16",
+      "reverse": "0"
+    },
+    "switched_stability": {
+      "trace": "-191/64",
+      "determinant": "1"
+    }
+  }
+}

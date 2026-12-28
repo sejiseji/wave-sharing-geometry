@@ -1,0 +1,7 @@
+PASS real-symmetric time recurrence: real/imag independent, exact phase-preserving convolution, ordinary swap over 8 lags
+PASS Hermitian (not symmetric): K0->1(t1)=-i/8, K1->0(t1)=+i/8, conjugate swap; independent real-only paths fail
+PASS complex symmetric (not Hermitian): equal swap +i/8, conjugation is wrong; no stability implied
+PASS coherent intensity: 4,2,0 vs naive sum=2; cross term indispensable
+PASS causal time-prefix does not imply frequency zero: G(i/2) offdiag= C(a=Fraction(-528, 4405), b=Fraction(56, 4405)) ; complex symmetric, not Hermitian
+PASS Hermitian time kernels need not produce Hermitian complex-frequency resolvent
+PASS z=1 stationary resolvent singular: no generic finite steady response at resonance

@@ -1,0 +1,15 @@
+phase=0.00000,beta=0,closed=false,max_complex_abs_error=2.144196811e-15,peak_complex_magnitude=1.547307304e0,logical_cache=3552
+phase=1.57080,beta=0,closed=false,max_complex_abs_error=1.447836420e-15,peak_complex_magnitude=1.178914822e0,logical_cache=3552
+phase=3.14159,beta=0,closed=false,max_complex_abs_error=2.135015455e-15,peak_complex_magnitude=2.196535879e-1,logical_cache=3552
+phase=0.00000,beta=0,closed=true,max_complex_abs_error=0.000000000e0,peak_complex_magnitude=0.000000000e0,logical_cache=192
+phase=1.57080,beta=0,closed=true,max_complex_abs_error=0.000000000e0,peak_complex_magnitude=0.000000000e0,logical_cache=192
+phase=3.14159,beta=0,closed=true,max_complex_abs_error=0.000000000e0,peak_complex_magnitude=0.000000000e0,logical_cache=192
+phase=0.00000,beta=0.125,closed=false,max_complex_abs_error=3.815356981e-15,peak_complex_magnitude=1.539489769e0,logical_cache=3912
+phase=1.57080,beta=0.125,closed=false,max_complex_abs_error=3.554447979e-15,peak_complex_magnitude=1.167644708e0,logical_cache=3912
+phase=3.14159,beta=0.125,closed=false,max_complex_abs_error=2.989366980e-15,peak_complex_magnitude=2.197452856e-1,logical_cache=3912
+phase=0.00000,beta=0.125,closed=true,max_complex_abs_error=0.000000000e0,peak_complex_magnitude=0.000000000e0,logical_cache=192
+phase=1.57080,beta=0.125,closed=true,max_complex_abs_error=0.000000000e0,peak_complex_magnitude=0.000000000e0,logical_cache=192
+phase=3.14159,beta=0.125,closed=true,max_complex_abs_error=0.000000000e0,peak_complex_magnitude=0.000000000e0,logical_cache=192
+intensity: in-phase 4, quadrature 2, opposite phase 0; naive individual-intensity sum 2 for all
+complex Hermitian counterexample: K(0,1,1)=-i/8, K(1,0,1)=+i/8; raw real-style equality fails
+PASS 12 paired-real/independent complex wave comparisons, max 3.815356981e-15

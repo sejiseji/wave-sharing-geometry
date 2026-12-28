@@ -1,0 +1,6 @@
+PASS direction-time nonreciprocity and base-disconnected path: K_0to2(t2)= 1/16  K_2to0(t2)= 0
+PASS wrong baseline-only correction gives zero instead of 1/16
+PASS concurrent adjacent edge changes, exact old state and order-independent matrix assembly
+PASS dispersion extends support outside changed endpoints: deltaQ[0,2]= -1/512 , deltaQ[3,1]= -1/512
+PASS individually oscillatory switching unstable: trace -191/64 det 1 spectral_radius 2.599717876629124
+PASS exact finite dynamic correction during unstable switching; t21 diff mode -1354046435003599/4398046511104

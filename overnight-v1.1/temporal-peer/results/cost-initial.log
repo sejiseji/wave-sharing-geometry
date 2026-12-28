@@ -1,0 +1,3 @@
+   Compiling wsg-temporal-peer v0.1.0 (~/research/wave-sharing-geometry/overnight-v1.1/temporal-peer)
+    Finished `release` profile [optimized] target(s) in 0.25s
+     Running `target/release/examples/cost`

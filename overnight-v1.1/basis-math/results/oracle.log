@@ -1,0 +1,14 @@
+24 fixed finite exact-rational wave cases passed
+pairs 796
+unique 398
+basis 122
+pair_samples 11516
+exact_unique_sample 5790
+observations 1852
+stronger_output_cutoff 25
+baseline_coefficients 5286
+basis_samples 1571
+nonzero_mixing_coefficients 1428
+basis_plus_coefficients 2999
+cases coefficient-count win/tie/loss 24 0 0
+negative witnesses {"cancellation": {"basis_cutoff": 0, "output_cutoff": 1}, "capacity_loss": {"baseline": 3, "basis_plus_coefficients": 5}, "conditioning": {"coefficients": ["-2^60", "2^60"], "epsilon": "1/1152921504606846976", "exact": [0, 1], "float": [0.0, 0.0]}, "horizon": {"H2_rank": 1, "H3_rank": 2}, "nonintegral_coefficient": "1/2"}

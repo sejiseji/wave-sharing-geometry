@@ -1,11 +1,17 @@
 # WSG 演算候補の独立記録
-この枝は v1.0-private-rc1 を起点とする追加研究。既検証のタグ・main は変更しない。以下の識別子は研究上の命名であり、新規発明や特許性を意味しない。
+この枝は v1.0-private-rc1 を起点とする追加研究。既検証のタグ・main は変更しない。以下の識別子は研究上の命名であり、新規発明・商標権・特許性を意味しない。
 
-|識別子|正式候補名|概念|現時点の状態|
-|---|---|---|---|
-|CQWS-001|因果商波共有 / Causal-Quotient Wave Sharing|同値応答の代表化と因果支持の厳密除去|v1.0 private RCで検証済み|
-|TFWS-002|時間因子波共有 / Temporal-Factor Wave Sharing|同じ励起テンプレートと固定応答の畳み込みを共有し、独立イベントの時間シフト・利得で復号|独立数学・実測済み、資源境界の追加査読中。v1.0非採用|
-|LCWS-003|局所補正波共有 / Local-Correction Wave Sharing|固定基準演算子の応答を再利用して、時変の少数辺変更を因果的な補正源で表現|研究検証中、β=0・固定された変更候補辺・線形条件に限定。v1.0非採用|
-|SOWS-004|逐次観測波共有 / Sequential-Observation Wave Sharing|有限セッションのイベント時刻から将来の応答を重ね、必要な受信点をtick単位で読む構成|研究検証中、既知overlap-addに基づく。v1.0非採用|
+|識別子|正式候補名|概念・現在の検証範囲|
+|---|---|---|
+|CQWS-001|因果商波共有 / Causal-Quotient Wave Sharing|代表化と因果支持の厳密除去。v1.0 private RC|
+|TFWS-002|時間因子波共有 / Temporal-Factor Wave Sharing|固定テンプレート畳み込み、時間・利得で復号。数学・実装・独立査読済、資源/単発逆転あり|
+|LCWS-003|局所補正波共有 / Local-Correction Wave Sharing|基準応答を使う時変少数辺補正。β=0、変動辺候補固定。反例あり|
+|SOWS-004|逐次観測波共有 / Sequential-Observation Wave Sharing|有限セッション逐次イベント。既知overlap-add。バースト・密観測で逆転、査読中|
+|CRWS-005|複素応答波共有 / Complex-Response Wave Sharing|実対称演算子に対する複素入力/観測。独立比較・反例済、複素媒質一般ではない|
+|OQWS-006|軌道商状態共有 / Orbit-Quotient Wave Sharing|外部equitable partitionとクラス一様入力、縮約状態全場復号。重み付き相反。数学独立確認|
+|CFWS-007|結合場波共有 / Coupled-Field Wave Sharing|実・正・対称な二成分スカラー結合を頂点へ展開。人工例、一般ベクトル系ではない|
+|SPWS-008|疎ペア波共有 / Sparse-Pair Wave Sharing|因果支持の後に相反性と被覆で単位応答の計算端点を最小化。二部の場合の既知Kőnig。実装査読中|
+|LBWS-009|線形基底波共有 / Linear-Basis Wave Sharing|固定Hの応答代表の厳密線形基底。独立FractionとLean、f64と容量負例。Rust速度未検証|
+|TVCS-OP06|時変因果支持 / Time-Varying Causal Support|補助演算。β=0の既知時変辺順序で安全な時刻依存支持。見かけの到達/実振幅と区別|
 
-候補が検証済みに移行する条件は、適用契約、反証、数学（証明と仮定）、独立参照、時間・容量の実測、先行資料、再現コマンドの整備。既知技術の組合せを新物理原理とは表現しない。名称は出願や商標の主張ではない。
+CQWS以外の候補はv1.0非採用。実装統合、適用契約、反証、数学、独立参照、時間・容量実測、先行資料・再現の整備を個別に判断。既知技術の組合せを新しい物理原理とは表現しない。

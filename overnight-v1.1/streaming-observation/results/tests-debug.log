@@ -1,0 +1,32 @@
+   Compiling wsg-streaming-observation v0.1.0 (<HOME>/research/wave-sharing-geometry/overnight-v1.1/streaming-observation)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.13s
+     Running unittests src/lib.rs (target/debug/build/wsg-streaming-observation/ab3c2eaa501b4c9a/out/wsg_streaming_observation-ab3c2eaa501b4c9a)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs (target/debug/build/wsg-streaming-observation/ed14b80d386f4a6a/out/wsg_streaming_observation-ed14b80d386f4a6a)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/stream.rs (target/debug/build/wsg-streaming-observation/bc32f36043dfebee/out/stream-bc32f36043dfebee)
+
+running 6 tests
+test finite_session_does_not_wrap_or_continue ... ok
+test past_future_stale_and_atomic_input_reject ... ok
+test support_bound_and_budget ... ok
+test independent_tick_order_and_last_event ... ok
+test finite_overflow_poisoned_and_work_cap ... ok
+seed=0x2016122920261229 40 graphs, observations=3256, max=1.9895196601282805e-13
+test random_fixed_seed_streaming ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+   Doc-tests wsg_streaming_observation
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s

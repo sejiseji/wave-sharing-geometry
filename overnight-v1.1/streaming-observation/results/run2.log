@@ -1,0 +1,12 @@
+    Finished `release` profile [optimized] target(s) in 0.00s
+     Running `target/release/wsg-streaming-observation`
+short_sparse pass; direct tick 8.981us, streaming tick 0.065us
+long_sparse pass; direct tick 6.441us, streaming tick 0.048us
+long_mid pass; direct tick 5.379us, streaming tick 0.102us
+long_dense pass; direct tick 4.873us, streaming tick 1.960us
+very_dense pass; direct tick 4.933us, streaming tick 7.667us
+probes64_sparse pass; direct tick 4.716us, streaming tick 0.269us
+probes256_mid pass; direct tick 5.047us, streaming tick 3.193us
+probes512_dense pass; direct tick 5.244us, streaming tick 23.845us
+burst64 pass; direct tick 4.730us, streaming tick 0.145us
+burst_probes64 pass; direct tick 4.787us, streaming tick 5.464us

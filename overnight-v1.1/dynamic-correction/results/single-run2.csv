@@ -1,0 +1,11 @@
+# two-vertex first-transition analytic causal check passed, invalid edge/CFL/duplicate switch rejected
+# temporal_nonreciprocity forward_t2=4.000000000000e-2 reverse_t2=0.000000000000e0
+# simultaneous_neighbor_switches same t old-state and ordering check passed
+# parametric_growth individually-CFL-valid peak=1.313017511839e4 max_abs_error=3.637978807092e-12 peak_normalized=2.770700904055e-16
+case,vertices,horizon,changed_edges,user_observations,augmented_observations,external_sources,augmented_sources,queries,rep,extracted_payload_B,core_precompute_solves,prep_ms,direct_user_query_total_ms,corrected_with_user_extraction_query_total_ms,corrected_including_prep_ms,max_dynamic_augmented_abs_error,max_dynamic_user_abs_error,max_static_ref_error,max_stale_static_augmented_error,max_stale_static_user_error,reference_peak
+open-close,468,140,1,4,6,2,4,1,0,26880,4,0.921041000,0.365375000,0.024333000,0.945374000,1.318389841742e-16,1.318389841742e-16,9.801187639269e-17,1.688652805689e-2,4.516490771578e-3,3.141104907218e-2
+# open-close rep0 core-logical=11688 core-retained=12088 correction_events=160
+open-close,468,140,1,4,6,2,4,1,1,26880,4,0.979083000,0.368750000,0.023042000,1.002125000,1.318389841742e-16,1.318389841742e-16,9.801187639269e-17,1.688652805689e-2,4.516490771578e-3,3.141104907218e-2
+# open-close rep1 core-logical=11688 core-retained=12088 correction_events=160
+open-close,468,140,1,4,6,2,4,1,2,26880,4,0.771250000,0.322292000,0.019167000,0.790417000,1.318389841742e-16,1.318389841742e-16,9.801187639269e-17,1.688652805689e-2,4.516490771578e-3,3.141104907218e-2
+# open-close rep2 core-logical=11688 core-retained=12088 correction_events=160

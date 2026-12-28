@@ -1,0 +1,35 @@
+# nonconstant class: rejected, direct t0 orbit spread=1
+# inequitable altered edge: certificate rejected
+# invalid/overflow event rejected; duplicate zero aggregate accepted
+# ordinary quotient asymmetry qij=9 qji=18 mi=4 mj=2
+case,w,h,d,horizon,queries,rep,vertices,classes,quotient_asymmetric_directed_entries,min_class,max_class,direct_state_B,quotient_state_B,expanded_trace_B,prep_ms,direct_query_total_ms,quotient_query_total_ms,quotient_including_prep_ms,input_cert_query_total_ms,reduced_evolution_query_total_ms,max_full_field_abs_error
+2D-even,64,48,1,120,1,0,3072,768,0,4,4,73728,18432,2949120,0.363125000,1.085458000,0.517000000,0.880125000,0.006083000,0.240709000,1.249000902703e-16
+# 2D-even intermediate_reduced_full_trace_B=737280 (extra); reduced row weights use mass-weighted relation
+2D-even,64,48,1,120,1,1,3072,768,0,4,4,73728,18432,2949120,0.287584000,0.999333000,0.377166000,0.664750000,0.003084000,0.224917000,1.249000902703e-16
+# 2D-even intermediate_reduced_full_trace_B=737280 (extra); reduced row weights use mass-weighted relation
+2D-even,64,48,1,120,1,2,3072,768,0,4,4,73728,18432,2949120,0.287459000,1.012917000,0.364833000,0.652292000,0.002833000,0.212666000,1.249000902703e-16
+# 2D-even intermediate_reduced_full_trace_B=737280 (extra); reduced row weights use mass-weighted relation
+2D-even,64,48,1,120,8,0,3072,768,0,4,4,73728,18432,2949120,0.276125000,8.095417000,4.200915000,4.477040000,0.029083000,1.931292000,2.914335439641e-16
+# 2D-even intermediate_reduced_full_trace_B=737280 (extra); reduced row weights use mass-weighted relation
+2D-even,64,48,1,120,8,1,3072,768,0,4,4,73728,18432,2949120,0.328875000,7.686125000,4.346251000,4.675126000,0.026167000,1.942375000,2.914335439641e-16
+# 2D-even intermediate_reduced_full_trace_B=737280 (extra); reduced row weights use mass-weighted relation
+2D-even,64,48,1,120,8,2,3072,768,0,4,4,73728,18432,2949120,0.321833000,7.792666000,4.482956000,4.804789000,0.025583000,1.926211000,2.914335439641e-16
+# 2D-even intermediate_reduced_full_trace_B=737280 (extra); reduced row weights use mass-weighted relation
+2D-odd,65,49,1,120,8,0,3185,825,116,1,4,76440,19800,3057600,0.323958000,8.324123000,4.379958000,4.703916000,0.022376000,1.954627000,2.914335439641e-16
+# 2D-odd intermediate_reduced_full_trace_B=792000 (extra); reduced row weights use mass-weighted relation
+2D-odd,65,49,1,120,8,1,3185,825,116,1,4,76440,19800,3057600,0.323208000,8.292083000,4.384083000,4.707291000,0.024251000,1.863251000,2.914335439641e-16
+# 2D-odd intermediate_reduced_full_trace_B=792000 (extra); reduced row weights use mass-weighted relation
+2D-odd,65,49,1,120,8,2,3185,825,116,1,4,76440,19800,3057600,0.334958000,8.297708000,3.341290000,3.676248000,0.021708000,1.815791000,2.914335439641e-16
+# 2D-odd intermediate_reduced_full_trace_B=792000 (extra); reduced row weights use mass-weighted relation
+3D-odd,17,15,13,100,8,0,3315,504,382,1,8,79560,12096,2652000,0.444459000,8.584208000,2.602375000,3.046834000,0.024249000,1.084460000,2.567390744446e-16
+# 3D-odd intermediate_reduced_full_trace_B=403200 (extra); reduced row weights use mass-weighted relation
+3D-odd,17,15,13,100,8,1,3315,504,382,1,8,79560,12096,2652000,0.552667000,8.489208000,3.072165000,3.624832000,0.025165000,1.117919000,2.567390744446e-16
+# 3D-odd intermediate_reduced_full_trace_B=403200 (extra); reduced row weights use mass-weighted relation
+3D-odd,17,15,13,100,8,2,3315,504,382,1,8,79560,12096,2652000,0.423750000,8.659791000,2.437123000,2.860873000,0.023581000,1.093375000,2.567390744446e-16
+# 3D-odd intermediate_reduced_full_trace_B=403200 (extra); reduced row weights use mass-weighted relation
+3D-even,18,16,14,100,8,0,4032,504,0,8,8,96768,12096,3225600,0.477583000,11.093750000,3.345916000,3.823499000,0.037457000,1.085835000,2.636779683485e-16
+# 3D-even intermediate_reduced_full_trace_B=403200 (extra); reduced row weights use mass-weighted relation
+3D-even,18,16,14,100,8,1,4032,504,0,8,8,96768,12096,3225600,0.519500000,11.020540000,3.272793000,3.792293000,0.033833000,1.133042000,2.636779683485e-16
+# 3D-even intermediate_reduced_full_trace_B=403200 (extra); reduced row weights use mass-weighted relation
+3D-even,18,16,14,100,8,2,4032,504,0,8,8,96768,12096,3225600,0.570667000,11.030707000,3.213833000,3.784500000,0.033000000,1.148626000,2.636779683485e-16
+# 3D-even intermediate_reduced_full_trace_B=403200 (extra); reduced row weights use mass-weighted relation

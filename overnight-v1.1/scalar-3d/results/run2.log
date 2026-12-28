@@ -1,0 +1,9 @@
+    Finished `release` profile [optimized] target(s) in 0.00s
+     Running `/tmp/wsg-3d-target.atqOAj/release/wsg-scalar-3d-research`
+Flat: edges=5288 group=8 reps=12 solves=2 strict zeros=1024 max_error=9.714451465e-17 reciprocity_error=1.040834086e-16 independent peak=9.251970668e-2
+Aperture: edges=4850 group=4 reps=16 solves=2 strict zeros=1280 max_error=3.469446952e-17 reciprocity_error=5.551115123e-17 independent peak=5.198184818e-2
+Asymmetric mirrored actual response difference=1.304513106e-3
+Asymmetric: edges=4850 group=1 reps=64 solves=8 strict zeros=1280 max_error=3.469446952e-17 reciprocity_error=4.163336342e-17 independent peak=5.199495920e-2
+Closed: edges=4794 group=4 reps=16 solves=0 strict zeros=4096 max_error=0.000000000e0 reciprocity_error=0.000000000e0 independent peak=0.000000000e0
+3D discrete mode (1,2,3) all 92160 values: reference error=3.219646771e-15, core error=3.330669074e-15
+3D discrete mode (3,2,1) all 92160 values: reference error=7.716050021e-15, core error=7.605027719e-15

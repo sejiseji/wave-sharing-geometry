@@ -1,0 +1,7 @@
+[package]
+name="wsg-complex-response-study"
+version="0.1.0"
+edition="2021"
+publish=false
+[dependencies]
+wsg-core={path="../../release-v1.0-candidate/wsg-core"}

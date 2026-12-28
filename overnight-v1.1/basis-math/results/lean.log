@@ -1,0 +1,3 @@
+'LinearBasisSharing.finite_events_exact' depends on axioms: [propext, Quot.sound]
+'LinearBasisSharing.certified_support' depends on axioms: [propext]
+'LinearBasisSharing.independently_masked' depends on axioms: [propext]

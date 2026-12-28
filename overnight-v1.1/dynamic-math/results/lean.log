@@ -1,0 +1,2 @@
+'DynamicWSG.reconstruction_exact' depends on axioms: [propext, Quot.sound]
+'DynamicWSG.patch_reads_endpoints' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,5 @@
+symmetric,group=4,representatives=4,solves=1,logical=3008,max_error=1.998401444e-15
+asymmetric,group=2,representatives=8,solves=2,logical=5888,max_error=2.109423747e-15
+uncoupled,group=4,representatives=4,solves=1,logical=1640,max_error=9.992007222e-15
+antisymmetric constant-position mode max_error=9.464651285e-15; cross-component sample at tick1=1.250000000e-1; uncoupled exact zero
+PASS 36 independent coupled-chain cases, max error=9.992007222e-15

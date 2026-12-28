@@ -1,0 +1,11 @@
+     Locking 1 package to highest compatible version
+   Compiling wsg-core v1.0.0-rc.1 (~/research/wave-sharing-geometry/release-v1.0-candidate/wsg-core)
+   Compiling wsg-dispersion-boundary v0.1.0 (~/research/wave-sharing-geometry/overnight-v1.1/dispersion-boundary)
+    Finished `release` profile [optimized] target(s) in 0.62s
+     Running tests/core_cycle.rs (target/release/build/wsg-dispersion-boundary/cf37c9e625e65cc5/out/core_cycle-cf37c9e625e65cc5)
+
+running 2 tests
+test frozen_core_matches_local_exact_cycle_coefficients ... ok
+test actual_q_cycle_mode_matches_formula ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
