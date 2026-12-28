@@ -1,0 +1,5 @@
+operation,median_us,min_us,max_us,calls_per_repeat,repeats
+note_set+play+stop,0.5568339999999999,0.540709,0.694625,1000,7
+note_play+stop,0.188417,0.175334,0.211542,1000,7
+pcm_load+play+stop,11.252375,10.767458000000001,12.365208,1000,7
+pcm_play+stop,0.190583,0.183292,0.222583,1000,7

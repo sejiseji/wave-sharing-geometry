@@ -1,0 +1,2 @@
+oracle effects 120 samples 102174 exact True
+native file / gain compensation / calibration 2646 samples; 1LSB mismatch count 2627 calibrated exact True max_abs_preweighted 9752 sha256 0ae68af1218254a9b979f67e2f3cd6a17beff347722e371da25620d3f8242efa

@@ -21,6 +21,8 @@
 |ARWS-A06|音響応答波共有 / Acoustic-Response Wave Sharing|音響適用プロファイル。固定測定IRの再利用と既知の正則化補正、実音質とは区別。|
 |TDPS-A07|時刻付き配送支持 / Temporal Delivery Path Support|通信適用プロファイル。有限時刻の既知有向接続、単一packetのBoolean到達。容量/同時配送は別契約。|
 |PDWS-A08|固定パケット配送共有 / Packet Distribution Sharing|通信適用プロファイル。既知の配信木で同一payload共通辺送信を共有。容量/損失/再送/期限の別契約。|
+|PXWS-A09|Pyxel動的音響共有 / Pyxel Procedural Audio Sharing|ゲーム音響適用プロファイル。独自合成・固定IRの反復再利用。既登録native音源は置換しない。|
+|TSWS-A10|発話合成線形波共有 / TTS Linear-Stage Sharing|発話合成適用プロファイル。固定線形FIR・因果block・既知融合。実TTS全体ではない。|
 |TVCS-OP06|時変因果支持 / Time-Varying Causal Support|補助演算。β=0の既知時変辺順序で安全な時刻依存支持。見かけの到達/実振幅と区別|
 
 CQWS以外の候補はv1.0未統合・未承認。実装統合、適用契約、反証、数学、独立参照、時間・容量実測、先行資料・再現の整備を個別に判断。既知技術の組合せを新しい物理原理とは表現しない。

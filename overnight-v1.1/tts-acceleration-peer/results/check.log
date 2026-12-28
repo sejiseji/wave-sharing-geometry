@@ -1,0 +1,17 @@
+PASS independent exact 2-channel overlapping stride, 5 blocks, nonlinear and crop counterexamples
+bench1.csv single-short-once outlen 37 active 1 peak 1 terms 37 direct/shared_incl_prep 0.781 shared/ola_incl_prep 0.066
+bench1.csv one-stage-dense outlen 4103 active 1927 peak 242 terms 3630 direct/shared_incl_prep 1.014 shared/ola_incl_prep 0.023
+bench1.csv two-stage-short-once outlen 4125 active 1927 peak 242 terms 8954 direct/shared_incl_prep 6.983 shared/ola_incl_prep 0.037
+bench1.csv two-stage-short-repeated outlen 4125 active 1927 peak 242 terms 8954 direct/shared_incl_prep 7.276 shared/ola_incl_prep 0.039
+bench1.csv two-stage-sparse outlen 4125 active 241 peak 31 terms 1147 direct/shared_incl_prep 6.383 shared/ola_incl_prep 0.007
+bench1.csv two-stage-burst outlen 4125 active 241 peak 241 terms 8917 direct/shared_incl_prep 6.923 shared/ola_incl_prep 0.052
+bench1.csv long-dense outlen 6269 active 1928 peak 121 terms 510983 direct/shared_incl_prep 2.15 shared/ola_incl_prep 1.915
+bench2.csv single-short-once outlen 37 active 1 peak 1 terms 37 direct/shared_incl_prep 0.995 shared/ola_incl_prep 0.057
+bench2.csv one-stage-dense outlen 4103 active 1927 peak 242 terms 3630 direct/shared_incl_prep 0.997 shared/ola_incl_prep 0.021
+bench2.csv two-stage-short-once outlen 4125 active 1927 peak 242 terms 8954 direct/shared_incl_prep 7.026 shared/ola_incl_prep 0.038
+bench2.csv two-stage-short-repeated outlen 4125 active 1927 peak 242 terms 8954 direct/shared_incl_prep 6.988 shared/ola_incl_prep 0.037
+bench2.csv two-stage-sparse outlen 4125 active 241 peak 31 terms 1147 direct/shared_incl_prep 6.305 shared/ola_incl_prep 0.007
+bench2.csv two-stage-burst outlen 4125 active 241 peak 241 terms 8917 direct/shared_incl_prep 6.588 shared/ola_incl_prep 0.054
+bench2.csv long-dense outlen 6269 active 1928 peak 121 terms 510983 direct/shared_incl_prep 2.01 shared/ola_incl_prep 1.944
+source_sha256 381fe08a36467205673df1ca2f99909c1445806276416c5a4a5eb8be371e03f9
+PASS 14 aggregate rows and independent exact oracle

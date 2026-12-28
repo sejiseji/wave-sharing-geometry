@@ -46,7 +46,7 @@
 ## 03:35 JST追加：実用化の入口
 - [制約端末CEWS-A04](iot-edge-profile/README.ja.md)：無ヒープno_std、上位準備したQ13応答＋Q8 gainの積和。4受信×64tickで315B応答packet、Mac ABI指標RAM463B（packet含）対直接2064B。Mac端末相当処理約8.5–9.4倍、全256点で逆転。通常誤差max2.19e−4、最大gain16で誤差0.007811（理論上界0.0078125）。上位準備/通信・実MCU時間電力は別、packet識別子は認証でない。[独立査読](iot-edge-peer/REVIEW.ja.md)はLean7命題・2境界例、133,120係数と6,733切詰め、不正payload受理反例。
 - [移動観測MOWS-A05](moving-observer-game/README.ja.md)：固定人工マップ4 NPC移動、76,800観測値比較、差2.44e−15、隔離室厳密零。疎8sessionの準備済み5.230→0.176ms、準備7.103ms込みで不利、損益推定12session。密条件・最大tickは別。前の受信位置/発生位置を現在座標へ移す反例。査読対応で有限性と異常系を追加、[独立再確認](moving-observer-peer/REVIEW.ja.md)済、別Python640値と集計76,800値を区別。
-- [音響品質原典調査](audio-quality-review/REVIEW.ja.md)、[人工EQ実験](audio-correction/README.ja.md)、[独立査読](audio-correction-peer/REVIEW.ja.md)：既知正則化補正で人工周波数応答RMS 5.50→2.08dB、深ノッチの無制限逆は駆動飽和/大幅減衰。共通駆動上限の比較は同一出力音量とは異なる。因果FIR・実時間・実聴は未検証。公開測定のHD650装着変動データは取得したが解析器なし、安価機器の証明ではなく未解析。補正は既存DSP、ARWS-A06は固定応答再利用の適用プロフィール。
+- [音響品質原典調査](audio-quality-review/REVIEW.ja.md)、[人工EQ実験](audio-correction/README.ja.md)、[独立査読](audio-correction-peer/REVIEW.ja.md)：既知正則化補正で人工周波数応答RMS 5.50→2.08dB、深ノッチの無制限逆は駆動飽和/大幅減衰。共通駆動上限の比較は同一出力音量とは異なる。因果FIR・実時間・実聴は未検証。公開HD650装着変動データはCloud既存HDF5 C APIで解析成功。[8学習/4評価](audio-quality-review/fabian-hpir/REVIEW.ja.md)3.3265→1.0509dB、[独立全495分割検査](audio-quality-review/fabian-hpir-peer/REVIEW.ja.md)も改善、左右共有の低域悪化・平滑の劣位あり。安価機器や聴感の証明ではない。補正は既存DSP、ARWS-A06は固定応答再利用の適用プロフィール。
 
 ## 配送ネットワークへの接続（03:38 JST）
 - [時刻付き配送支持 TDPS-A07](timed-delivery/README.ja.md)：既知時刻の有向接続と待機による単一packetの可能到達。Lean3命題、100人工接続、5,400点時刻・2,958到達不能。静的union過大69件、各々到達可能でも容量1により2packet同時不可の反例。波の実数線形場とは別のBoolean契約。[独立査読](timed-delivery-peer/REVIEW.ja.md)で1636接続条件・27,540点時刻と512容量例の照合。
@@ -56,3 +56,11 @@
 
 ## 最終繰り返し検査（03:41 JST）
 クリーン一時コピーのオフライン検査で、34工程版に制約端末/移動観測/音響補正/配送支持を加え44工程、さらに固定配送共有と独立配送監査を加え47工程が全合格。[47工程ログ](reproduction/offline-run-final.log)。GPU・Swift・実測原データ再現は別証拠。量子計算はユーザー判断で探索保留、[既知研究の接点メモ](QUANTUM-NOTE.ja.md)のみ。公開・v1.0変更なし。
+
+## Pyxel・TTSへの接続（03:52 JST）
+- [Pyxel音響](pyxel-audio-profile/README.ja.md)、[独立査読](pyxel-audio-peer/REVIEW.ja.md)：DriftWithMeの既存SEは一度登録済、Pyxel2.9.9のnative音源混合はPython処理でないため現行変更不要。独自ノイズ×固定FIRの64イベントは38.79→0.63ms（準備込みの完全PCM cache）、独立120効果/102,174サンプル一致。短単発・異種seedで利益なし。headless APIやoffline WAV保存の比較は実ゲームFPS・live mixer負荷と別。人工WAVは再生成可能でGit非同梱。
+
+- [TTS線形加速profile](tts-acceleration-profile/README.ja.md)、[独立査読](tts-acceleration-peer/REVIEW.ja.md)：人工固定二段FIRの8回準備込み0.782→0.112ms、dyadic完全一致。効率的な一段・短単発で利益なし、長密なら融合核のFFT-OLA優位、バーストで最大積和1147→8917。stream総時間計測区間が異なるので公平なbatch結果と分離。実Irodori/TTS全体・聴感未計測。
+- [別機種Superlux実測](audio-quality-review/fabian-superlux/REVIEW.ja.md)：8学習/4評価において自機補正2.83→1.56dB、HD650の補正流用3.64dBで全8保持悪化。逆方向も自己専用1.05dBに劣る。価格・実音質・現場実装未検証、原データ旧ライセンスCC BY-NC-SA4.0を尊重して非同梱。[独立査読](audio-quality-review/fabian-superlux-peer/REVIEW.ja.md)で同機種56行/異機種24行の全集計・全495重複分割、学習データ分離を照合。
+
+追加のTTS線形試作・独立検査・Pyxel独自合成を加え、クリーンコピーのオフライン再実行51工程すべて合格。[51工程ログ](reproduction/offline-run-audio.log)。Pyxel native、GPU、公開実測音声の検証は別証跡。

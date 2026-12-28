@@ -1,0 +1,7 @@
+version 2.9.9 dummy audio headless; immediate play_pos note/PCM (0, 0.0) (0, 0.0)
+['note_set+play+stop', 0.541708, 0.5189170000000001, 0.616625, 1000, 7]
+['note_play+stop', 0.178125, 0.173917, 0.207125, 1000, 7]
+['pcm_load+play+stop', 11.145833, 10.761833000000001, 13.215834000000001, 1000, 7]
+['pcm_play+stop', 0.177375, 0.1735, 0.197666, 1000, 7]
+offline native export params _wave_params(nchannels=1, sampwidth=2, framerate=22050, nframes=2646, comptype='NONE', compname='not compressed') _wave_params(nchannels=1, sampwidth=2, framerate=22050, nframes=2646, comptype='NONE', compname='not compressed') exact PCM False sha256 0ae68af1218254a9b979f67e2f3cd6a17beff347722e371da25620d3f8242efa 9d0fd7f786527c4a735ef11d774af8d8ac42868d592e6ee47c321e0f34f414fb
+offline synth vs PCM sample mismatch or silence: speed comparison not made.

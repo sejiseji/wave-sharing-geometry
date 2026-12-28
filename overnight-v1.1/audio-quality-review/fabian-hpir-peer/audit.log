@@ -1,0 +1,183 @@
+{
+  "data_sha256": "e46dacf9e39b8fa36f963630b8ef5e1cfaeac804f1ab3f0b0eaa8342e5379434",
+  "source_shape": [
+    12,
+    2,
+    4096
+  ],
+  "rate_hz": 44100.0,
+  "delay": [
+    0.0,
+    0.0
+  ],
+  "training_only_reference": 1.6659736746546634,
+  "heldout_perturbation_no_leak": true,
+  "rows_reconciled": 56,
+  "max_csv_aggregate_error": 4.994483271403283e-09,
+  "gain_range_db": {
+    "uncorrected": [
+      0.0,
+      0.0
+    ],
+    "single-reseat-reg": [
+      -11.117319335835813,
+      5.999999999999998
+    ],
+    "single-reseat-third-octave-reg": [
+      -9.844942176706649,
+      5.999999999999998
+    ],
+    "train8-mean-plain-inverse": [
+      -10.852294635079613,
+      16.770547150308083
+    ],
+    "train8-mean-reg-no-smoothing": [
+      -10.859429840011813,
+      5.999999999999998
+    ],
+    "train8-third-octave-regularized-per-ear": [
+      -9.558920363552524,
+      5.999999999999998
+    ],
+    "train8-third-octave-regularized-shared-ears": [
+      -8.677011661003661,
+      5.999999999999998
+    ]
+  },
+  "heldout": {
+    "uncorrected:100-500": {
+      "mean": 0.8599409891991159,
+      "worst": 1.0159718633900117,
+      "improved": 0,
+      "worse": 0,
+      "equal": 8
+    },
+    "uncorrected:100-8000": {
+      "mean": 3.326544850708765,
+      "worst": 3.829603197128109,
+      "improved": 0,
+      "worse": 0,
+      "equal": 8
+    },
+    "single-reseat-reg:100-500": {
+      "mean": 0.2855263808534745,
+      "worst": 0.38688336158241043,
+      "improved": 8,
+      "worse": 0,
+      "equal": 0
+    },
+    "single-reseat-reg:100-8000": {
+      "mean": 1.0847577727329862,
+      "worst": 1.6051597705416973,
+      "improved": 8,
+      "worse": 0,
+      "equal": 0
+    },
+    "single-reseat-third-octave-reg:100-500": {
+      "mean": 0.2797926529672027,
+      "worst": 0.38196383585786703,
+      "improved": 8,
+      "worse": 0,
+      "equal": 0
+    },
+    "single-reseat-third-octave-reg:100-8000": {
+      "mean": 1.1740238172899669,
+      "worst": 1.642407456005243,
+      "improved": 8,
+      "worse": 0,
+      "equal": 0
+    },
+    "train8-mean-plain-inverse:100-500": {
+      "mean": 0.18382885297603407,
+      "worst": 0.2991062866296199,
+      "improved": 8,
+      "worse": 0,
+      "equal": 0
+    },
+    "train8-mean-plain-inverse:100-8000": {
+      "mean": 0.452013008145593,
+      "worst": 0.8068934291592207,
+      "improved": 8,
+      "worse": 0,
+      "equal": 0
+    },
+    "train8-mean-reg-no-smoothing:100-500": {
+      "mean": 0.2601205671536939,
+      "worst": 0.3881702534269657,
+      "improved": 8,
+      "worse": 0,
+      "equal": 0
+    },
+    "train8-mean-reg-no-smoothing:100-8000": {
+      "mean": 0.9494054779473264,
+      "worst": 1.598959714112623,
+      "improved": 8,
+      "worse": 0,
+      "equal": 0
+    },
+    "train8-third-octave-regularized-per-ear:100-500": {
+      "mean": 0.2569579274588399,
+      "worst": 0.3877123542217039,
+      "improved": 8,
+      "worse": 0,
+      "equal": 0
+    },
+    "train8-third-octave-regularized-per-ear:100-8000": {
+      "mean": 1.0508866367502678,
+      "worst": 1.6307756382597776,
+      "improved": 8,
+      "worse": 0,
+      "equal": 0
+    },
+    "train8-third-octave-regularized-shared-ears:100-500": {
+      "mean": 0.5040668628696309,
+      "worst": 0.7666585847741041,
+      "improved": 5,
+      "worse": 3,
+      "equal": 0
+    },
+    "train8-third-octave-regularized-shared-ears:100-8000": {
+      "mean": 1.091602055178927,
+      "worst": 1.7154001348434014,
+      "improved": 8,
+      "worse": 0,
+      "equal": 0
+    }
+  },
+  "partition_count": 495,
+  "overlapping_partitions_descriptive_only": {
+    "uncorrected": {
+      "mean": 3.422991070415153,
+      "min": 3.259049154018335,
+      "max": 3.6486252503741197
+    },
+    "train8-mean-plain-inverse": {
+      "mean": 0.5270371267827177,
+      "min": 0.3613465613671064,
+      "max": 0.7816242643449796
+    },
+    "train8-mean-reg-no-smoothing": {
+      "mean": 1.0372064379311958,
+      "min": 0.8569700068467674,
+      "max": 1.2669395760441213
+    },
+    "train8-third-octave-regularized-per-ear": {
+      "mean": 1.120087147838371,
+      "min": 0.9453195206034923,
+      "max": 1.332601354301127
+    },
+    "train8-third-octave-regularized-shared-ears": {
+      "mean": 1.1790502898228494,
+      "min": 1.0156281003976453,
+      "max": 1.3889580322910557
+    }
+  },
+  "partition_improvement_counts": {
+    "train8-mean-plain-inverse": 495,
+    "train8-mean-reg-no-smoothing": 495,
+    "train8-third-octave-regularized-per-ear": 495,
+    "train8-third-octave-regularized-shared-ears": 495,
+    "smoothed_beats_unsmoothed": 0,
+    "shared_beats_per_ear": 0
+  }
+}

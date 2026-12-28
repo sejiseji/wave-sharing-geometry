@@ -1,0 +1,5 @@
+Python 3.12.16
+2.3.5
+x86_64
+/usr/bin/ldd: line 43: printf: write error: Broken pipe
+ldd (Debian GLIBC 2.41-12+deb13u6) 2.41

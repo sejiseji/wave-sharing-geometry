@@ -1,0 +1,360 @@
+{
+  "data_sha256": "516c9c604815a78af86cecc41f2d5ef392c18510de498639de53e7ae036ffd0a",
+  "source_shape": [
+    12,
+    2,
+    4096
+  ],
+  "rate_hz": 44100.0,
+  "delay": [
+    0.0,
+    0.0
+  ],
+  "training_only_reference": 1.8033858178782123,
+  "heldout_perturbation_no_leak": true,
+  "rows_reconciled": 56,
+  "max_csv_aggregate_error": 4.921467011698155e-09,
+  "gain_range_db": {
+    "uncorrected": [
+      0.0,
+      0.0
+    ],
+    "single-reseat-reg": [
+      -7.424958182940642,
+      5.999999999999998
+    ],
+    "single-reseat-third-octave-reg": [
+      -6.224812779415019,
+      5.999999999999998
+    ],
+    "train8-mean-plain-inverse": [
+      -7.571058856166877,
+      13.095066887405329
+    ],
+    "train8-mean-reg-no-smoothing": [
+      -7.586240850193389,
+      5.999999999999998
+    ],
+    "train8-third-octave-regularized-per-ear": [
+      -6.339053157352231,
+      5.999999999999998
+    ],
+    "train8-third-octave-regularized-shared-ears": [
+      -5.7227232989563355,
+      5.999999999999998
+    ]
+  },
+  "heldout": {
+    "uncorrected:100-500": {
+      "mean": 1.5929833678061334,
+      "worst": 2.5124924024883377,
+      "improved": 0,
+      "worse": 0,
+      "equal": 8
+    },
+    "uncorrected:100-8000": {
+      "mean": 2.828831690908391,
+      "worst": 3.4884213475026127,
+      "improved": 0,
+      "worse": 0,
+      "equal": 8
+    },
+    "single-reseat-reg:100-500": {
+      "mean": 0.46943945884062765,
+      "worst": 0.8162038790673519,
+      "improved": 7,
+      "worse": 1,
+      "equal": 0
+    },
+    "single-reseat-reg:100-8000": {
+      "mean": 1.213415570119487,
+      "worst": 1.8851411546386447,
+      "improved": 8,
+      "worse": 0,
+      "equal": 0
+    },
+    "single-reseat-third-octave-reg:100-500": {
+      "mean": 0.4770761562356511,
+      "worst": 0.825641947424488,
+      "improved": 7,
+      "worse": 1,
+      "equal": 0
+    },
+    "single-reseat-third-octave-reg:100-8000": {
+      "mean": 1.4730875605361806,
+      "worst": 1.9117809552459184,
+      "improved": 8,
+      "worse": 0,
+      "equal": 0
+    },
+    "train8-mean-plain-inverse:100-500": {
+      "mean": 0.7442954692152779,
+      "worst": 1.1658727197761283,
+      "improved": 6,
+      "worse": 2,
+      "equal": 0
+    },
+    "train8-mean-plain-inverse:100-8000": {
+      "mean": 0.9246509102939482,
+      "worst": 1.8004902904857112,
+      "improved": 8,
+      "worse": 0,
+      "equal": 0
+    },
+    "train8-mean-reg-no-smoothing:100-500": {
+      "mean": 0.6752330894066566,
+      "worst": 1.0717113106774447,
+      "improved": 6,
+      "worse": 2,
+      "equal": 0
+    },
+    "train8-mean-reg-no-smoothing:100-8000": {
+      "mean": 1.1205920103315306,
+      "worst": 1.7242421697998307,
+      "improved": 8,
+      "worse": 0,
+      "equal": 0
+    },
+    "train8-third-octave-regularized-per-ear:100-500": {
+      "mean": 0.6820010533092911,
+      "worst": 1.0571475176602179,
+      "improved": 6,
+      "worse": 2,
+      "equal": 0
+    },
+    "train8-third-octave-regularized-per-ear:100-8000": {
+      "mean": 1.555011270007093,
+      "worst": 1.8706909052954377,
+      "improved": 8,
+      "worse": 0,
+      "equal": 0
+    },
+    "train8-third-octave-regularized-shared-ears:100-500": {
+      "mean": 1.0887981107595,
+      "worst": 1.752433446566454,
+      "improved": 7,
+      "worse": 1,
+      "equal": 0
+    },
+    "train8-third-octave-regularized-shared-ears:100-8000": {
+      "mean": 1.7609046819041745,
+      "worst": 2.2166577334454316,
+      "improved": 8,
+      "worse": 0,
+      "equal": 0
+    }
+  },
+  "partition_count": 495,
+  "overlapping_partitions_descriptive_only": {
+    "uncorrected": {
+      "mean": 2.730997835717222,
+      "min": 2.5134454888205706,
+      "max": 2.9700071862908124
+    },
+    "train8-mean-plain-inverse": {
+      "mean": 0.9400943254795467,
+      "min": 0.6026369597995446,
+      "max": 1.38378588991007
+    },
+    "train8-mean-reg-no-smoothing": {
+      "mean": 1.1360766740306358,
+      "min": 0.8321674902184788,
+      "max": 1.4789816679844465
+    },
+    "train8-third-octave-regularized-per-ear": {
+      "mean": 1.6017409892353935,
+      "min": 1.3884074104381456,
+      "max": 1.8074511802458426
+    },
+    "train8-third-octave-regularized-shared-ears": {
+      "mean": 1.7995861050983384,
+      "min": 1.584723562120524,
+      "max": 2.002293136036524
+    }
+  },
+  "partition_improvement_counts": {
+    "train8-mean-plain-inverse": 495,
+    "train8-mean-reg-no-smoothing": 495,
+    "train8-third-octave-regularized-per-ear": 495,
+    "train8-third-octave-regularized-shared-ears": 495,
+    "smoothed_beats_unsmoothed": 0,
+    "shared_beats_per_ear": 0
+  },
+  "cross": {
+    "reference_HD650": 1.6659736746546634,
+    "reference_Superlux": 1.8033858178782123,
+    "rows_reconciled": 24,
+    "max_csv_error": 4.915197138188887e-09,
+    "summary": {
+      "HD650:none:100-500": {
+        "mean": 0.8599409891991159,
+        "worst": 1.0159718633900117,
+        "better": 0,
+        "worse": 0,
+        "same": 8
+      },
+      "HD650:none:500-2000": {
+        "mean": 0.9051162765946514,
+        "worst": 1.0120522917236814,
+        "better": 0,
+        "worse": 0,
+        "same": 8
+      },
+      "HD650:none:2000-8000": {
+        "mean": 5.746214800912743,
+        "worst": 6.658716155337128,
+        "better": 0,
+        "worse": 0,
+        "same": 8
+      },
+      "HD650:none:100-8000": {
+        "mean": 3.326544850708765,
+        "worst": 3.829603197128109,
+        "better": 0,
+        "worse": 0,
+        "same": 8
+      },
+      "HD650:own:100-500": {
+        "mean": 0.2569579274588399,
+        "worst": 0.3877123542217039,
+        "better": 8,
+        "worse": 0,
+        "same": 0
+      },
+      "HD650:own:500-2000": {
+        "mean": 0.3442718243113412,
+        "worst": 0.4924547312069823,
+        "better": 8,
+        "worse": 0,
+        "same": 0
+      },
+      "HD650:own:2000-8000": {
+        "mean": 1.8024063726001165,
+        "worst": 2.8346581365780352,
+        "better": 8,
+        "worse": 0,
+        "same": 0
+      },
+      "HD650:own:100-8000": {
+        "mean": 1.0508866367502678,
+        "worst": 1.6307756382597776,
+        "better": 8,
+        "worse": 0,
+        "same": 0
+      },
+      "HD650:other:100-500": {
+        "mean": 0.7145282400365449,
+        "worst": 1.157047281342848,
+        "better": 4,
+        "worse": 4,
+        "same": 0
+      },
+      "HD650:other:500-2000": {
+        "mean": 1.181738350302166,
+        "worst": 1.3769371266684536,
+        "better": 0,
+        "worse": 8,
+        "same": 0
+      },
+      "HD650:other:2000-8000": {
+        "mean": 5.199699040875942,
+        "worst": 5.721816930006153,
+        "better": 8,
+        "worse": 0,
+        "same": 0
+      },
+      "HD650:other:100-8000": {
+        "mean": 3.0521415807408845,
+        "worst": 3.2953426311912675,
+        "better": 8,
+        "worse": 0,
+        "same": 0
+      },
+      "Superlux:none:100-500": {
+        "mean": 1.5929833678061334,
+        "worst": 2.5124924024883377,
+        "better": 0,
+        "worse": 0,
+        "same": 8
+      },
+      "Superlux:none:500-2000": {
+        "mean": 1.1859384967396824,
+        "worst": 1.2752824109934868,
+        "better": 0,
+        "worse": 0,
+        "same": 8
+      },
+      "Superlux:none:2000-8000": {
+        "mean": 4.5099263949151975,
+        "worst": 5.442735415526624,
+        "better": 0,
+        "worse": 0,
+        "same": 8
+      },
+      "Superlux:none:100-8000": {
+        "mean": 2.828831690908391,
+        "worst": 3.4884213475026127,
+        "better": 0,
+        "worse": 0,
+        "same": 8
+      },
+      "Superlux:own:100-500": {
+        "mean": 0.6820010533092911,
+        "worst": 1.0571475176602179,
+        "better": 6,
+        "worse": 2,
+        "same": 0
+      },
+      "Superlux:own:500-2000": {
+        "mean": 0.33925177784059957,
+        "worst": 0.614417934697277,
+        "better": 8,
+        "worse": 0,
+        "same": 0
+      },
+      "Superlux:own:2000-8000": {
+        "mean": 2.6214283924217394,
+        "worst": 3.145675316200137,
+        "better": 8,
+        "worse": 0,
+        "same": 0
+      },
+      "Superlux:own:100-8000": {
+        "mean": 1.555011270007093,
+        "worst": 1.8706909052954377,
+        "better": 8,
+        "worse": 0,
+        "same": 0
+      },
+      "Superlux:other:100-500": {
+        "mean": 1.12297758026935,
+        "worst": 1.7740328437973765,
+        "better": 8,
+        "worse": 0,
+        "same": 0
+      },
+      "Superlux:other:500-2000": {
+        "mean": 1.2897675105556892,
+        "worst": 1.5450912371488656,
+        "better": 2,
+        "worse": 6,
+        "same": 0
+      },
+      "Superlux:other:2000-8000": {
+        "mean": 6.179230004243631,
+        "worst": 6.784673066705601,
+        "better": 0,
+        "worse": 8,
+        "same": 0
+      },
+      "Superlux:other:100-8000": {
+        "mean": 3.6380864563618527,
+        "worst": 4.011179329947735,
+        "better": 0,
+        "worse": 8,
+        "same": 0
+      }
+    },
+    "no_test_donor_leak": true
+  }
+}

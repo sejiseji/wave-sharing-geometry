@@ -35,3 +35,8 @@ DSP既存方式との公平な比較では、同一目標・音量整合・最�
 短時間のGear1相当の探索。検索語：headphone measured response preference、room regularized inversion/multiple position、nonindividual HRTF、virtual bass、loudspeaker nonlinearities。媒体 AES/JASA、NASA、EURASIP、DAFx、Aalto、著者サイト。6原典をWebで確認。PDF3件ローカル確認（Klippel、EUSIPCO、Aalto）。AES本文2件は有料のため公式抄録止まり。NASAの原文はWeb読取成功・ローカル直接取得失敗。DAFx直接取得はHTMLを返したため不採用。データ固有ライセンスおよびSOFAサイズ/ハッシュのみ検証。専門レビューの全網羅・最新優位性の評価なし。追加の実装や実機再生は未実施。
 
 追記：既存の /opt/homebrew/bin・/usr/local/bin の h5dump/ncdump、Homebrew opt、研究/Applications/tmp 下の h5py/libhdf5、既存仮想環境候補・uv cache・システムPythonを調べたが利用可能なHDF5解析器なし。追加インストールは禁止条件のため8/4試験は未実施。取得済み資料の実体・ライセンス・同一性だけが検証済み。
+
+## 後続の実測検査
+追加導入なしのCloud既存HDF5 C APIで読取に成功。[8学習・4評価](fabian-hpir/REVIEW.ja.md)は100–8000Hzの平均振幅誤差3.3265→1.0509dB。[独立査読](fabian-hpir-peer/REVIEW.ja.md)で生測定の別計算、held-out混入排除および全495分割を検査。左右共有で低域の3測定悪化、平滑化が無平滑に敗れる例も保存。HD650の装着変動の検査であり、安価な機種・聴感・因果FIR・実出力音圧は未検証。外部原データ非同梱。
+
+別機種[Superlux HD681 EVO保持評価](fabian-superlux/REVIEW.ja.md)と[独立査読](fabian-superlux-peer/REVIEW.ja.md)：自己専用補正2.83→1.56dB、HD650の流用3.64dB（全8悪化）。逆方向の改善も自己専用より劣る。メーカー間の絶対感度/価格/聴感の優劣ではない。各機種の別基準と元SOFA内旧ライセンスを区別し、原データ非同梱。
