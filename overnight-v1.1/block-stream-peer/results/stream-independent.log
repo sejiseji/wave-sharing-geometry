@@ -1,0 +1,26 @@
+     Locking 2 packages to highest compatible versions
+   Compiling wsg-core v1.0.0-rc.1 (~/research/wave-sharing-geometry/release-v1.0-candidate/wsg-core)
+   Compiling wsg-streaming-observation v0.1.0 (~/research/wave-sharing-geometry/overnight-v1.1/streaming-observation)
+   Compiling wsg-block-stream-independent-review v0.1.0 (~/research/wave-sharing-geometry/overnight-v1.1/block-stream-peer)
+    Finished `release` profile [optimized] target(s) in 1.36s
+     Running unittests src/lib.rs (target/release/build/wsg-block-stream-independent-review/93b8d9df616ba2a5/out/wsg_block_stream_independent_review-93b8d9df616ba2a5)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/independent.rs (target/release/build/wsg-block-stream-independent-review/1793d4a4e9e026dd/out/independent-1793d4a4e9e026dd)
+
+running 4 tests
+test independent_dyadic_oracle_and_strict_event_causality ... ok
+test finite_gain_cancellation_accepted_by_direct_rejected_early_by_stream ... ok
+test finite_session_reset_does_not_extend_tail ... ok
+test same_number_of_small_events_burst_cap_vs_distribution ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+   Doc-tests wsg_block_stream_independent_review
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s

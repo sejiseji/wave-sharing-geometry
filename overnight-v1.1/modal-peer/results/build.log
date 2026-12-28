@@ -1,0 +1,5 @@
+     Locking 1 package to highest compatible version
+   Compiling wsg-core v1.0.0-rc.1 (~/research/wave-sharing-geometry/release-v1.0-candidate/wsg-core)
+   Compiling wsg-modal-peer v0.1.0 (~/research/wave-sharing-geometry/overnight-v1.1/modal-peer)
+    Finished `release` profile [optimized] target(s) in 0.74s
+     Running `target/release/wsg-modal-peer`

@@ -1,0 +1,32 @@
+   Compiling wsg-sparse-pair-selection v0.1.0 (~/research/wave-sharing-geometry/overnight-v1.1/sparse-pair-selection)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.17s
+     Running unittests src/lib.rs (target/debug/build/wsg-sparse-pair-selection/22fabfa164363c0d/out/wsg_sparse_pair_selection-22fabfa164363c0d)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs (target/debug/build/wsg-sparse-pair-selection/85bcff3df92dd224/out/wsg_sparse_pair_selection-85bcff3df92dd224)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/pairs.rs (target/debug/build/wsg-sparse-pair-selection/de12d26b7aefb814/out/pairs-de12d26b7aefb814)
+
+running 6 tests
+test contract_budget_and_extreme ... ok
+test finite_support_h_bound ... ok
+test overlap_fallback_self_loop_and_reverse_requests ... ok
+test sparse_two_star_and_dense_negative ... ok
+seed=0x20261229cafe0080 100 bipartite demands, exhaustive endpoint subsets, unit+query observations=7016
+test bipartite_matching_cover_vs_exhaustive ... ok
+test inexpensive_resource_rejections ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+
+   Doc-tests wsg_sparse_pair_selection
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s

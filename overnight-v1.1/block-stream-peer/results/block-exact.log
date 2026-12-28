@@ -1,0 +1,4 @@
+PASS unequal-mass ordinary point swap fails: K0->1= 1/8  K1->0= 1/4 ; mass-weighted relation holds
+PASS real symmetric signed off-diagonal is outside positive-edge graph model
+PASS unequal layer weights invalidate layer swap
+PASS clipping/energy shading after sum differs from sum of separately shaded contributions

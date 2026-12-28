@@ -1,0 +1,11 @@
+56d8cf0140ba4a5060027fe962df87f735aeb008c4ce724c1c0459b4fc9fa0cd  ../block-state/src/main.rs
+0b22e4b874fd6923325f83ecf91a2d3edf9eecca7e648f1bd93abcacd1f1ff98  ../block-state/results/run1.log
+0b22e4b874fd6923325f83ecf91a2d3edf9eecca7e648f1bd93abcacd1f1ff98  ../block-state/results/run2.log
+c96ed680a9ccbf471ef33785752aea9dd9d79a827d6720799af0066feb40ca42  ../streaming-observation/src/lib.rs
+f5a68a35e8915e579b482590968d03e5e9a53104c848d1e21cc74ff5c2362838  ../streaming-observation/src/main.rs
+c86a018885541ee5a9130b2f798906034e516791fe9c744ca09edf6560d99408  ../streaming-observation/results/stream-run1.tsv
+f70aecda23990efc79f2dd75a293db9e2164f02942c2600e9c64adfa1a91f3c3  ../streaming-observation/results/stream-run2.tsv
+1ac309e8fbaa592b58b7df0b48e0823a1c5cd866a4f2a47d7cb41d9d5fed2dd4  tests/independent.rs
+bcff6af6c7cd59b0c500f5511cc7208948343c607bb6c4286a1ccdbb5c7cfd95  check-block.py
+8e92e4f58377bdd88229b11e2a6cfa60c66072cac328c72eccc6977047757373  results/block-exact.log
+a309ea9884a0b1f10b2c78b52ff58c0e0ff5b7cf4962ee632b8f1f4f4a934c76  results/stream-independent.log

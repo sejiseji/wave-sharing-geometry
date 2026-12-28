@@ -1,0 +1,11 @@
+['reference raw', 294912, 294912, 0, 0, 0.0, 'inf'] external fixed dimensions/fps
+['reference zlib raw', 107412, 294912, 0, 0, 0.0, 'inf'] external fixed dimensions/fps
+['reference zlib frame delta', 91914, 294912, 0, 0, 0.0, 'inf'] external fixed dimensions/fps
+['reference event packet only', 95, 294912, 0, 0, 0.0, 'inf'] known model+decoder+events, no raster inference
+['reference event packet + zlib residual', 403, 294912, 0, 0, 0.0, 'inf'] event model plus exact residual, decoder known
+['overlay raw', 294912, 294912, 0, 0, 0.0, 'inf'] external fixed dimensions/fps
+['overlay zlib raw', 106890, 294912, 0, 0, 0.0, 'inf'] external fixed dimensions/fps
+['overlay zlib frame delta', 94812, 294912, 0, 0, 0.0, 'inf'] external fixed dimensions/fps
+['overlay event packet only', 95, 294912, 7680, 215, 212.69112820095486, 24.853309859333365] known model+decoder+events, no raster inference
+['overlay event packet + zlib residual', 6020, 294912, 0, 0, 0.0, 'inf'] event model plus exact residual, decoder known
+reference SHA256 75374ed093f1dfcadb33048d6e84f8569656cc457ff2a08c0cb903e3e77cb449 shared 75374ed093f1dfcadb33048d6e84f8569656cc457ff2a08c0cb903e3e77cb449

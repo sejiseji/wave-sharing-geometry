@@ -1,0 +1,5 @@
+'RenderThreshold.difference_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RenderThreshold.threshold_interval' depends on axioms: [propext, Quot.sound]
+'RenderThreshold.palette_interval' depends on axioms: [propext, Quot.sound]
+'RenderThreshold.threshold_strict_margin' depends on axioms: [propext, Quot.sound]
+'RenderThreshold.equality_margin_counterexample' does not depend on any axioms

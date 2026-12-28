@@ -1,0 +1,9 @@
+Ripple.swift:59:6: warning: 'fastMathEnabled' was deprecated in macOS 15.0: Use mathMode instead [#DeprecatedDeclaration]
+ 57 | let source=try String(contentsOfFile:root+"/ripple.metal",encoding:.utf8)
+ 58 | let opts=MTLCompileOptions()
+ 59 | opts.fastMathEnabled=false
+    |      `- warning: 'fastMathEnabled' was deprecated in macOS 15.0: Use mathMode instead [#DeprecatedDeclaration]
+ 60 | let lib=try device.makeLibrary(source:source,options:opts)
+ 61 | let advance=try device.makeComputePipelineState(function:lib.makeFunction(name:"advance")!)
+
+[#DeprecatedDeclaration]: <https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration>

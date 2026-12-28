@@ -1,0 +1,6 @@
+rank1-small-mode-removed: max |height| err=0.0001; relative Frobenius error 0.7093%; max grad/n/reflect/I errors 0.0083233/0.00832309/0.016646/0.0880876; changed palette 6012/81920=7.339%
+    certified interval 49.463%, strict margin 46.870%, naive universal bound=1, global certified 0; extra transitions 4900, suppressed 5048; fallback mismatches 0
+height-round-2^-12: max |height| err=0.000122057845; relative Frobenius error 0.9786%; max grad/n/reflect/I errors 0.0102568/0.0102258/0.0204207/0.0959652; changed palette 7884/81920=9.624%
+    certified interval 42.732%, strict margin 38.625%, naive universal bound=1, global certified 0; extra transitions 6080, suppressed 6364; fallback mismatches 0
+exact rational threshold, coordinate boundary, and tie counterexamples PASS
+all interval-certified pixels matched reference; fallback comparison exactly matched all palette indices

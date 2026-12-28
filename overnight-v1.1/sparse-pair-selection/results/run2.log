@@ -1,0 +1,7 @@
+    Finished `release` profile [optimized] target(s) in 0.00s
+     Running `target/release/wsg-sparse-pair-selection`
+sparse_double_star_16x16: conventional 16 solves -> Auto 2 solves, max error 9.43689570931383e-16
+full_product_16x16: conventional 16 solves -> Auto 16 solves, max error 3.469446951953614e-16
+sparse_matching_16x16: conventional 16 solves -> Auto 16 solves, max error 2.1163626406917047e-16
+sparse_double_star_24x12: conventional 12 solves -> Auto 2 solves, max error 9.43689570931383e-16
+overlap_triangle_fallback: conventional 4 solves -> Auto 3 solves, max error 9.43689570931383e-16

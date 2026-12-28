@@ -24,4 +24,17 @@
 - [線形基底実験](basis-factor/README.ja.md)、[独立数学](basis-math/README.ja.md)：非対称鎖H64で3355→882係数、環では427→434と逆転。厳密復元≠f64復元。近接基底の破綻反例。
 - [2026 AI数学](ai-math-2026/REVIEW.ja.md)、[ATG原典点検](ai-math-review-of-atg/REVIEW.ja.md)、[局所平滑化](ai-wave-smoothing/REVIEW.ja.md)：理論適用範囲を分離し、既知の被覆への帰着を実験。論文の直接転用・計算速度保証の主張はしない。
 
-映像・シェーダー、生成イベントの符号化、疎ペアの実装は研究中。公開・v1.0変更なし。原文参照はURL/DOI、外部原本は研究用ローカルのみに保管。物理実験への適用、専門家による査読は未実施。
+## 03:17 JST追加
+- [疎ペア](sparse-pair-selection/README.ja.md)：100二部小グラフ全探索、31要求で16→2solve、準備11.646→1.486ms。キャッシュ論理量は同じ。直積/独立matchingでは不利。
+- [結合場・逐次観測の独立査読](block-stream-peer/REVIEW.ja.md)：異質量、有限H再初期化、バーストとoverflow反例。
+- [モード因子](modal-factor/README.ja.md)、[独立数学](modal-math/README.ja.md)、[独立checkpoint比較](modal-peer/README.ja.md)：均一周期格子の既知Fourier対角化。256²・8seek総18.10〜18.76ms vs時刻順直接57.44〜57.61ms。連続再生では逆転。準備済み密checkpointも速い。丸めにより厳密零を非ゼロ化する反例。
+- [生成イベント映像](visual-encoding/REVIEW.ja.md)、[独立査読](visual-encoding-peer/REVIEW.ja.md)：特定合成4秒95B（共通デコーダー・cache別）から294,912画素完全一致。モデル外の移動模様は残差と合わせ6,020B。同じ固定モデル32本で準備込み約30%短縮、1/8本は不利。H264と一般圧縮優位は主張しない。checksum/復号器識別等は要追加。
+- [映像量子化反証](render-quantization/README.ja.md)：高さ相対誤差0.709%でもパレット7.339%変化。強度区間が同一bin内の画素のみ許可、他は精度復帰し81,920サンプル一致。Lean5定理は閾値区間、GPU性能/IEEE全域厳密証明なし。
+- [方式選択の契約](METHOD-SELECTION.ja.md)：厳密支持、精度、準備、保持、最大時間、復号時の費用を別契約に。
+
+[Metal応答アトラス](shader-wave/README.ja.md)：実GPU96フレーム比較、4条件の色差最大13/1,572,864画素、支持圧縮・融合前後では全監査画素一致。持続キャッシュ6.29→3.63MB、8独立seek（4波）wall3.91→2.38ms準備込み、順次多数波では直接優位。比較MP4は直接対全アトラス共有。独立査読中。
+
+公開水槽実験の適合検査、ホログラフィの複素回折試作は仕上げ中。公開・v1.0変更なし。原文参照はURL/DOI、外部原本と原データは研究用ローカルのみに保管。専門家による査読は未実施。
+
+## 再現性スナップショット
+`python3 overnight-v1.1/verify-research.py` により凍結coreのSHA256を確認し、クリーンな一時コピー・空Cargo home・ネットワーク不要で30工程合格（Rustテスト6パッケージ、Lean8ファイル、5厳密oracle、4独立検査、5 Rust実験、映像符号化/独立復号のPython2工程）。[ログ](reproduction/offline-run.log)。GPU/Swift・外部実測・専門家査読は含まない。計測時刻の差は正常で、既存ベンチを正しさのgoldenとは扱わない。

@@ -1,0 +1,5 @@
+24 exact Gaussian-rational DFT grid cases passed
+samples 1996
+positive_endpoints 25
+negative_endpoints 2
+negative witnesses {"endpoint_growth": "24", "negative_endpoint_naive": {"exact": -42, "float": 16.020217441862236, "tick": 41}, "nonuniform_dft_offdiagonal": ["(Fraction(0, 1), Fraction(0, 1))", "(Fraction(-5, 4), Fraction(0, 1))", "(Fraction(-1, 4), Fraction(-1, 4))", "(Fraction(0, 1), Fraction(-1, 4))"], "outside_growth": "545386815516523950870849602346340907034253904601/10000000000000000000000000000000000000000000000", "rounding_q_endpoint": {"lambda": "1/1152921504606846976", "theta_float": 0.0}}

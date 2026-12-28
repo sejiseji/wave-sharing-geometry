@@ -1,0 +1,16 @@
+PASS header 33 bytes, sources 8 bytes, events 54 bytes: 95
+PASS independent persistent-stencil replay 294912 bytes, SHA256 75374ed093f1dfcadb33048d6e84f8569656cc457ff2a08c0cb903e3e77cb449
+PASS exact independent residual restore reference 403 bytes; mismatch before 0
+PASS exact independent residual restore overlay 6020 bytes; mismatch before 7680
+PASS rejecting truncated : length
+PASS rejecting extra appended byte : length
+PASS rejecting unknown magic : magic
+PASS rejecting fps zero : bounds
+PASS rejecting unknown source : event contract
+PASS rejecting delay=H : event contract
+PASS rejecting duplicate source : source ids
+PASS rejecting NaN scale : parameters
+PASS rejecting unstable weight : CFL
+PASS negative: valid first gain mutation silently changes 78560 pixels, SHA256 ac2e8c6b87695a54201a055da093748a6978918b3e86beebb1971890a334a79d
+PASS negative: fps mutation retains raster but changes duration 4.0 -> 3.2 seconds
+PASS negative: model rendering parameter change affects 162517 pixels

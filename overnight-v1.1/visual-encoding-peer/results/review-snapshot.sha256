@@ -1,0 +1,12 @@
+3da70b51441c986e8effd7b9db7c24bbafee9b0a83e805b97f65c49e3b5dfbce  ../visual-encoding/src/main.rs
+7c4433a11804646743422ae113d24ce77df0f9077c68bc1a13edfd19164439b8  ../visual-encoding/compare.py
+b15a38c3de1c8ec580b0726bf91342f60219108ef25c34a9d30d89a355c1bf50  ../visual-encoding/h264.swift
+66d0bd85f44bb73495822648af09f411ef83540992d679da440d6cb3fc9c46d5  ../visual-encoding/results/clip.vws
+75374ed093f1dfcadb33048d6e84f8569656cc457ff2a08c0cb903e3e77cb449  ../visual-encoding/results/reference.gray
+75374ed093f1dfcadb33048d6e84f8569656cc457ff2a08c0cb903e3e77cb449  ../visual-encoding/results/shared.gray
+607d9a3e8ea429a24539c64e424a1da417bc7c0114cced055d216a98a5a247fa  ../visual-encoding/results/overlay.gray
+563deacb39742e870cae9727f2b562d00ce98de3a29fcf89f78b6ce5917c96f1  ../visual-encoding/results/replay-bench.csv
+2ad8b8d16b96c6355a2370eb94805c2694b15769cbb382548609e6c559fc7aa7  ../visual-encoding/results/byte-comparison.csv
+5d33a00e9050aa66560327289196187adff14d821f3536aa864efc8740afe3a4  ../visual-encoding/results/h264.csv
+1e552a394ae53e86e8d767d90c1b5128404b2bc89cd75d6f7acae34fc8299586  check.py
+5cab43cdbd71cb2911bc4a2384ce7e27bed032082c50a6e95e0453bd0152387c  results/check.log

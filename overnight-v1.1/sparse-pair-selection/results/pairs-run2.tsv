@@ -1,0 +1,11 @@
+case	horizon	requested_pairs	active_pairs	active_sources	active_receivers	min_role_count	method	exact_endpoint_optimal	cover_vertices	matching_size	solves	response_rows	logical_B	retained_B	omitted_requested_samples	prepare_us	query_us	max_abs_error
+sparse_double_star_16x16	160	31	31	16	16	16	Sources	false	16	0	16	31	39792	41192	141	11646.209	5.542	9.436895709314e-16
+sparse_double_star_16x16	160	31	31	16	16	16	ExactBipartite	true	2	2	2	31	39792	41576	141	1486.334	5.459	9.436895709314e-16
+full_product_16x16	160	256	256	16	16	16	Sources	false	16	0	16	256	329088	337688	1104	10599.416	39.250	3.469446951954e-16
+full_product_16x16	160	256	256	16	16	16	ExactBipartite	true	16	16	16	256	329088	338072	1104	10844.291	38.791	3.469446951954e-16
+sparse_matching_16x16	160	16	16	16	16	16	Sources	false	16	0	16	16	20560	21480	70	10412.292	3.417	2.116362640692e-16
+sparse_matching_16x16	160	16	16	16	16	16	ExactBipartite	true	16	16	16	16	20560	21864	70	10701.750	3.458	2.116362640692e-16
+sparse_double_star_24x12	160	35	35	24	12	12	Receivers	false	12	0	12	35	45016	46512	148	8749.791	6.958	9.436895709314e-16
+sparse_double_star_24x12	160	35	35	24	12	12	ExactBipartite	true	2	2	2	35	45016	46896	148	1507.375	6.125	9.436895709314e-16
+overlap_triangle_fallback	160	39	39	24	15	15	Receivers	false	15	0	4	39	50272	51920	151	2924.792	6.833	9.436895709314e-16
+overlap_triangle_fallback	160	39	39	24	15	15	Greedy	false	3	0	3	39	50272	52088	151	2256.208	7.500	9.436895709314e-16

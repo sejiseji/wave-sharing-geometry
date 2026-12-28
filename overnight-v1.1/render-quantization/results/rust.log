@@ -1,0 +1,7 @@
+     Locking 1 package to highest compatible version
+   Compiling wsg-core v1.0.0-rc.1 (~/research/wave-sharing-geometry/release-v1.0-candidate/wsg-core)
+   Compiling wsg-render-quantization v0.1.0 (~/research/wave-sharing-geometry/overnight-v1.1/render-quantization)
+    Finished `release` profile [optimized] target(s) in 0.60s
+     Running `target/release/wsg-render-quantization`
+64x32, 40 frames, 81920 field samples, 4096 independent source impulses, max analytic/core |error|=2.949029909160572e-17
+omega_a=7.75274670384444309e-2, omega_b=6.10352067341887183e-1, conservative CFL=1.00000000000000089e0

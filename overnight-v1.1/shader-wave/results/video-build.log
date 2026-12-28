@@ -1,0 +1,48 @@
+Video.swift:66:18: warning: 'tracks(withMediaType:)' was deprecated in macOS 13.0: Use loadTracks(withMediaType:) instead [#DeprecatedDeclaration]
+64 | // The MP4 is lossy and numerical proof remains the raw GPU/PNG comparison.
+65 | let asset=AVURLAsset(url:path)
+66 | let tracks=asset.tracks(withMediaType:.video),audio=asset.tracks(withMediaType:.audio)
+   |                  `- warning: 'tracks(withMediaType:)' was deprecated in macOS 13.0: Use loadTracks(withMediaType:) instead [#DeprecatedDeclaration]
+67 | precondition(tracks.count==1&&audio.isEmpty)
+68 | let track=tracks[0]
+
+Video.swift:66:59: warning: 'tracks(withMediaType:)' was deprecated in macOS 13.0: Use loadTracks(withMediaType:) instead [#DeprecatedDeclaration]
+64 | // The MP4 is lossy and numerical proof remains the raw GPU/PNG comparison.
+65 | let asset=AVURLAsset(url:path)
+66 | let tracks=asset.tracks(withMediaType:.video),audio=asset.tracks(withMediaType:.audio)
+   |                                                           `- warning: 'tracks(withMediaType:)' was deprecated in macOS 13.0: Use loadTracks(withMediaType:) instead [#DeprecatedDeclaration]
+67 | precondition(tracks.count==1&&audio.isEmpty)
+68 | let track=tracks[0]
+
+Video.swift:69:28: warning: 'naturalSize' was deprecated in macOS 13.0: Use load(.naturalSize) instead [#DeprecatedDeclaration]
+67 | precondition(tracks.count==1&&audio.isEmpty)
+68 | let track=tracks[0]
+69 | precondition(Int(abs(track.naturalSize.width))==width&&Int(abs(track.naturalSize.height))==height)
+   |                            `- warning: 'naturalSize' was deprecated in macOS 13.0: Use load(.naturalSize) instead [#DeprecatedDeclaration]
+70 | let reader=try AVAssetReader(asset:asset)
+71 | let output=AVAssetReaderTrackOutput(track:track,outputSettings:[kCVPixelBufferPixelFormatTypeKey as String:kCVPixelFormatType_32BGRA])
+
+Video.swift:69:70: warning: 'naturalSize' was deprecated in macOS 13.0: Use load(.naturalSize) instead [#DeprecatedDeclaration]
+67 | precondition(tracks.count==1&&audio.isEmpty)
+68 | let track=tracks[0]
+69 | precondition(Int(abs(track.naturalSize.width))==width&&Int(abs(track.naturalSize.height))==height)
+   |                                                                      `- warning: 'naturalSize' was deprecated in macOS 13.0: Use load(.naturalSize) instead [#DeprecatedDeclaration]
+70 | let reader=try AVAssetReader(asset:asset)
+71 | let output=AVAssetReaderTrackOutput(track:track,outputSettings:[kCVPixelBufferPixelFormatTypeKey as String:kCVPixelFormatType_32BGRA])
+
+Video.swift:92:24: warning: 'duration' was deprecated in macOS 13.0: Use load(.duration) instead [#DeprecatedDeclaration]
+90 | }
+91 | precondition(reader.status == .completed&&t==frames)
+92 | precondition(abs(asset.duration.seconds-Double(frames)/Double(fps))<0.05)
+   |                        `- warning: 'duration' was deprecated in macOS 13.0: Use load(.duration) instead [#DeprecatedDeclaration]
+93 | let mae=Double(total)/Double(t*width*height*3)
+94 | precondition(mae<8,"video perceptual encoding error unexpectedly high")
+
+Video.swift:95:76: warning: 'duration' was deprecated in macOS 13.0: Use load(.duration) instead [#DeprecatedDeclaration]
+93 | let mae=Double(total)/Double(t*width*height*3)
+94 | precondition(mae<8,"video perceptual encoding error unexpectedly high")
+95 | print("MP4 decoded: \(width)x\(height), videoFrames=\(t), duration=\(asset.duration.seconds)s, fps=\(fps), audioTracks=\(audio.count), decodedRGB_MAE=\(mae), maxChannel=\(maxc)")
+   |                                                                            `- warning: 'duration' was deprecated in macOS 13.0: Use load(.duration) instead [#DeprecatedDeclaration]
+96 |
+
+[#DeprecatedDeclaration]: <https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration>
