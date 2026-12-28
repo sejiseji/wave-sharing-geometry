@@ -110,9 +110,10 @@ fn eq(x:&[f64],y:&[f64])->f64{
 }
 // Streaming fixed-support scatter. Emit block samples and retain exact tail.
 // The benchmark collects emitted values solely for correctness comparison.
-fn stream_scatter(c:Case,x:&[Vec<f64>],k:&[Vec<f64>],block:usize)->(Vec<f64>,usize,usize,f64,f64){
+fn stream_scatter(c:Case,x:&[Vec<f64>],k:&[Vec<f64>],block:usize)->(Vec<f64>,usize,usize,f64,f64,f64,f64){
+ let start_total=Instant::now();
  let len=k[0].len();let mut tail=vec![0.;len-1];let mut emitted=Vec::with_capacity(outlen(c));
- let mut max_active=0;let mut max_terms=0;let mut max_us=0f64;let mut total_us=0.;
+ let mut max_active=0;let mut max_terms=0;let mut max_us=0f64;let setup_us=sec(start_total);
  for start in (0..c.frames).step_by(block){
   let b=block.min(c.frames-start);let at=Instant::now();
   let mut work=vec![0.;b*c.up+len-1];work[..tail.len()].copy_from_slice(&tail);
@@ -124,21 +125,23 @@ fn stream_scatter(c:Case,x:&[Vec<f64>],k:&[Vec<f64>],block:usize)->(Vec<f64>,usi
   let take=(b*c.up).min(outlen(c)-emitted.len());
   emitted.extend_from_slice(&work[..take]);
   tail.copy_from_slice(&work[b*c.up..]);
-  let elapsed=sec(at);max_us=max_us.max(elapsed);total_us+=elapsed;
+  let elapsed=sec(at);max_us=max_us.max(elapsed);
   max_active=max_active.max(active);max_terms=max_terms.max(active*len);
  }
- let left=outlen(c)-emitted.len();
+ let flush_start=Instant::now();let left=outlen(c)-emitted.len();
  emitted.extend_from_slice(&tail[..left]);
- (emitted,max_active,max_terms,max_us,total_us)
+ let flush_us=sec(flush_start);let total_us=sec(start_total);
+ (emitted,max_active,max_terms,max_us,total_us,setup_us,flush_us)
 }
 // Existing causal blocked two-stage interpolation+FIR. Each stage holds
 // its pending tail; output values are emitted sequentially. Not an offline
 // direct-history rerun. Identity first stage delegates to same one-stage path.
-fn stream_stages(c:Case,x:&[Vec<f64>],p:&[Vec<f64>],h:&[Vec<f64>],block:usize)->(Vec<f64>,f64,f64){
- if c.p==1&&p.iter().all(|v|v[0]==1.){let (a,_,_,b,t)=stream_scatter(c,x,h,block);return(a,b,t)}
+fn stream_stages(c:Case,x:&[Vec<f64>],p:&[Vec<f64>],h:&[Vec<f64>],block:usize)->(Vec<f64>,f64,f64,f64,f64){
+ if c.p==1&&p.iter().all(|v|v[0]==1.){let (a,_,_,b,t,s,f)=stream_scatter(c,x,h,block);return(a,b,t,s,f)}
+ let start_total=Instant::now();
  let mut pt=vec![vec![0.;c.p-1];c.ch];
  let mut ht=vec![vec![0.;c.h-1];c.ch];
- let mut emitted=Vec::with_capacity(outlen(c));let mut max_us=0f64;let mut total_us=0.;
+ let mut emitted=Vec::with_capacity(outlen(c));let mut max_us=0f64;let setup_us=sec(start_total);
  for start in (0..c.frames).step_by(block){
    let b=block.min(c.frames-start);let samples=b*c.up;let at=Instant::now();
    let mut out=vec![0.;samples];
@@ -152,23 +155,23 @@ fn stream_stages(c:Case,x:&[Vec<f64>],p:&[Vec<f64>],h:&[Vec<f64>],block:usize)->
      add_scaled(&mut out,&v[..samples],1.);
    }
    let n=samples.min(outlen(c)-emitted.len());emitted.extend_from_slice(&out[..n]);
-   let el=sec(at);max_us=max_us.max(el);total_us+=el;
+   let el=sec(at);max_us=max_us.max(el);
  }
  // Remaining past-stage wave and past FIR tail; flush only declared output.
- let remainder=outlen(c)-emitted.len();
+ let flush_start=Instant::now();let remainder=outlen(c)-emitted.len();
  if remainder>0{
-   let at=Instant::now();let mut fin=vec![0.;c.p+c.h-2];
+   let mut fin=vec![0.;c.p+c.h-2];
    for j in 0..c.ch{
       let v=conv(&pt[j],&h[j]);add_scaled(&mut fin,&v,1.);
       add_scaled(&mut fin,&ht[j],1.);
    }
    emitted.extend_from_slice(&fin[..remainder]);
-   let el=sec(at);total_us+=el;max_us=max_us.max(el);
  }
- (emitted,max_us,total_us)
+ let flush_us=sec(flush_start);let total_us=sec(start_total);
+ (emitted,max_us,total_us,setup_us,flush_us)
 }
 fn main(){
- println!("case,frames,channels,up,p,h,queries,active_first,out_samples,direct_total_us,shared_prep_us,shared_query_total_us,shared_total_us,ola_prep_us,ola_query_total_us,ola_total_us,original_kernels_B,composite_kernels_B,ola_plan_plus_spectra_B,ola_block,ola_fft_len,max_direct_shared_error,max_direct_ola_error,stream_64_work_plus_tail_B,stream_64_max_active,stream_64_max_terms,stream_64_max_observed_us,stream_total_observed_us,stream_error,stage_stream_64_work_plus_tails_B,stage_stream_64_max_observed_us,stage_stream_total_observed_us,stage_stream_error");
+ println!("case,frames,channels,up,p,h,queries,active_first,out_samples,direct_total_us,shared_prep_us,shared_query_total_us,shared_total_us,ola_prep_us,ola_query_total_us,ola_total_us,original_kernels_B,composite_kernels_B,ola_plan_plus_spectra_B,ola_block,ola_fft_len,max_direct_shared_error,max_direct_ola_error,stream_64_work_plus_tail_B,stream_64_max_active,stream_64_max_terms,stream_64_max_observed_us,stream_total_observed_us,stream_error,stream_setup_max_observed_us,stream_flush_max_observed_us,stage_stream_64_work_plus_tails_B,stage_stream_64_max_observed_us,stage_stream_total_observed_us,stage_stream_error,stage_stream_setup_max_observed_us,stage_stream_flush_max_observed_us");
  for c in CASES{
   let p=pulses(c);let h=filters(c);let xs=(0..c.queries).map(|v|controls(c,v)).collect::<Vec<_>>();
   let test=xs.iter().map(|x|direct_stages(c,x,&p,&h)).collect::<Vec<_>>();
@@ -192,18 +195,18 @@ fn main(){
    }
   }
   let k=prepare(&p,&h);let o=prepare_ola(c,&k);let len=k[0].len();
-  let mut sm=0f64;let mut st=0f64;let mut se=0f64;let mut ma=0;let mut mt=0;let mut dm=0f64;let mut dt=0f64;let mut de=0f64;
+  let mut sm=0f64;let mut st=0f64;let mut se=0f64;let mut ma=0;let mut mt=0;let mut dm=0f64;let mut dt=0f64;let mut de=0f64;let mut ss=0f64;let mut sf=0f64;let mut ds=0f64;let mut df=0f64;
   for _ in 0..3{
-   let (z,a,b,m,t)=stream_scatter(c,&xs[0],&k,64);sm=sm.max(m);st=st.max(t);se=se.max(eq(&z,&test[0]));ma=ma.max(a);mt=mt.max(b);
-   let (z,m,t)=stream_stages(c,&xs[0],&p,&h,64);dm=dm.max(m);dt=dt.max(t);de=de.max(eq(&z,&test[0]));
+   let (z,a,b,m,t,s,f)=stream_scatter(c,&xs[0],&k,64);sm=sm.max(m);st=st.max(t);ss=ss.max(s);sf=sf.max(f);se=se.max(eq(&z,&test[0]));ma=ma.max(a);mt=mt.max(b);
+   let (z,m,t,s,f)=stream_stages(c,&xs[0],&p,&h,64);dm=dm.max(m);dt=dt.max(t);ds=ds.max(s);df=df.max(f);de=de.max(eq(&z,&test[0]));
   }
   let active=xs[0].iter().flatten().filter(|&&a|a!=0.).count();
   let stream_work=(64.min(c.frames)*c.up+2*(len-1))*8;
   let stage_stream_work=if c.p==1{stream_work}else{(3*64.min(c.frames)*c.up+(c.ch+1)*(c.p+c.h-2)).max((c.ch+2)*(c.p+c.h-2))*8};
   // Logical requested storage only; actual persistent and transient Vecs can coexist.
-  println!("{},{},{},{},{},{},{},{},{},{:.3},{:.3},{:.3},{:.3},{:.3},{:.3},{:.3},{},{},{},{},{},{:.9e},{:.9e},{},{},{},{:.3},{:.3},{:.9e},{},{:.3},{:.3},{:.9e}",
+  println!("{},{},{},{},{},{},{},{},{},{:.3},{:.3},{:.3},{:.3},{:.3},{:.3},{:.3},{},{},{},{},{},{:.9e},{:.9e},{},{},{},{:.3},{:.3},{:.9e},{:.3},{:.3},{},{:.3},{:.3},{:.9e},{:.3},{:.3}",
    c.label,c.frames,c.ch,c.up,c.p,c.h,c.queries,active,outlen(c),med(durs),med(prep),med(reads),med(totals),med(oprep),med(oreads),med(ototals),
-   c.ch*(c.p+c.h)*8,c.ch*len*8,(c.ch+1)*o.plan.n*16,o.block,o.plan.n,err,ferr,stream_work,ma,mt,sm,st,se,stage_stream_work,dm,dt,de);
+   c.ch*(c.p+c.h)*8,c.ch*len*8,(c.ch+1)*o.plan.n*16,o.block,o.plan.n,err,ferr,stream_work,ma,mt,sm,st,se,ss,sf,stage_stream_work,dm,dt,de,ds,df);
  }
 }
 #[cfg(test)]

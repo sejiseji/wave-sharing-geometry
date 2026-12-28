@@ -38,6 +38,11 @@ print('PASS independent exact 2-channel overlapping stride, 5 blocks, nonlinear 
 for fn in ['bench1.csv','bench2.csv']:
     rows=list(csv.DictReader(open(base/'results'/fn)))
     assert len(rows)==7
+    old=list(csv.DictReader(open(base/'results/before-stream-timing'/fn)))
+    assert len(old)==7
+    stable=[k for k in rows[0] if not k.endswith('_us')]
+    for a,b in zip(rows,old):
+        assert all(a[k]==b[k] for k in stable)
     for r in rows:
         frames,ch,up,p,h=map(int,[r['frames'],r['channels'],r['up'],r['p'],r['h']])
         length=p+h-1;out=(frames-1)*up+length
@@ -60,6 +65,9 @@ for fn in ['bench1.csv','bench2.csv']:
         assert int(r['ola_plan_plus_spectra_B'])==(ch+1)*n*16
         assert all(math.isfinite(float(r[k])) for k in ['max_direct_shared_error','max_direct_ola_error','stream_error','stage_stream_error'])
         assert float(r['max_direct_shared_error'])==float(r['stream_error'])==float(r['stage_stream_error'])==0
+        for prefix in ['stream','stage_stream']:
+            total=float(r[prefix+'_total_observed_us']);parts=[float(r[prefix+k]) for k in ['_64_max_observed_us','_setup_max_observed_us','_flush_max_observed_us']]
+            assert all(math.isfinite(x) and 0<=x<=total for x in parts)
         print(fn,r['case'],'outlen',out,'active',count,'peak',peak,'terms',peak*length,'direct/shared_incl_prep',round(float(r['direct_total_us'])/float(r['shared_total_us']),3),'shared/ola_incl_prep',round(float(r['shared_total_us'])/float(r['ola_total_us']),3))
 print('source_sha256',hashlib.sha256((base/'src/main.rs').read_bytes()).hexdigest())
 print('PASS 14 aggregate rows and independent exact oracle')

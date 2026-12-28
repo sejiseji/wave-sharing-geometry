@@ -1,5 +1,5 @@
    Compiling wsg-tts-acceleration-profile v0.1.0 (~/research/wave-sharing-geometry/overnight-v1.1/tts-acceleration-profile)
-    Finished `release` profile [optimized] target(s) in 0.31s
+    Finished `release` profile [optimized] target(s) in 0.30s
      Running unittests src/main.rs (target/release/build/wsg-tts-acceleration-profile/1426039cc539b2a9/out/wsg_tts_acceleration_profile-1426039cc539b2a9)
 
 running 4 tests

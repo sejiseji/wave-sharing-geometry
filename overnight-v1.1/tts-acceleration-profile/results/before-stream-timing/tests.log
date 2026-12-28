@@ -1,0 +1,11 @@
+   Compiling wsg-tts-acceleration-profile v0.1.0 (~/research/wave-sharing-geometry/overnight-v1.1/tts-acceleration-profile)
+    Finished `release` profile [optimized] target(s) in 0.31s
+     Running unittests src/main.rs (target/release/build/wsg-tts-acceleration-profile/1426039cc539b2a9/out/wsg_tts_acceleration_profile-1426039cc539b2a9)
+
+running 4 tests
+test tests::nonlinear_between_stages_is_not_linear_fusion ... ok
+test tests::hand_calculated_stride_and_tail ... ok
+test tests::concentrated_sparse_block_can_have_dense_work ... ok
+test tests::exact_scatter_ola_stream_all_cases ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.04s

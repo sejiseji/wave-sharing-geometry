@@ -60,7 +60,7 @@
 ## Pyxel・TTSへの接続（03:52 JST）
 - [Pyxel音響](pyxel-audio-profile/README.ja.md)、[独立査読](pyxel-audio-peer/REVIEW.ja.md)：DriftWithMeの既存SEは一度登録済、Pyxel2.9.9のnative音源混合はPython処理でないため現行変更不要。独自ノイズ×固定FIRの64イベントは38.79→0.63ms（準備込みの完全PCM cache）、独立120効果/102,174サンプル一致。短単発・異種seedで利益なし。headless APIやoffline WAV保存の比較は実ゲームFPS・live mixer負荷と別。人工WAVは再生成可能でGit非同梱。
 
-- [TTS線形加速profile](tts-acceleration-profile/README.ja.md)、[独立査読](tts-acceleration-peer/REVIEW.ja.md)：人工固定二段FIRの8回準備込み0.782→0.112ms、dyadic完全一致。効率的な一段・短単発で利益なし、長密なら融合核のFFT-OLA優位、バーストで最大積和1147→8917。stream総時間計測区間が異なるので公平なbatch結果と分離。実Irodori/TTS全体・聴感未計測。
+- [TTS線形加速profile](tts-acceleration-profile/README.ja.md)、[独立査読](tts-acceleration-peer/REVIEW.ja.md)：人工固定二段FIRの8回準備込み0.795→0.108ms（最終再計測。旧0.782→0.112msも保存）、dyadic完全一致。効率的な一段・短単発で利益なし、長密なら融合核のFFT-OLA優位、バーストで最大積和1147→8917。独立指摘後にstream初期化/flushを含む計時区間も揃えた。実Irodori/TTS全体・聴感未計測。Macの既設環境調査では実モデルを確認できなかったため、新規導入せず停止。
 - [別機種Superlux実測](audio-quality-review/fabian-superlux/REVIEW.ja.md)：8学習/4評価において自機補正2.83→1.56dB、HD650の補正流用3.64dBで全8保持悪化。逆方向も自己専用1.05dBに劣る。価格・実音質・現場実装未検証、原データ旧ライセンスCC BY-NC-SA4.0を尊重して非同梱。[独立査読](audio-quality-review/fabian-superlux-peer/REVIEW.ja.md)で同機種56行/異機種24行の全集計・全495重複分割、学習データ分離を照合。
 
-追加のTTS線形試作・独立検査・Pyxel独自合成を加え、クリーンコピーのオフライン再実行51工程すべて合格。[51工程ログ](reproduction/offline-run-audio.log)。Pyxel native、GPU、公開実測音声の検証は別証跡。
+追加のTTS線形試作・独立検査・Pyxel独自合成を加え、クリーンコピーのオフライン再実行51工程すべて合格。[51工程初回ログ](reproduction/offline-run-audio.log)、ストリーム公平計時の最終修正後の[51工程ログ](reproduction/offline-run-audio-final.log)。Pyxel native、GPU、公開実測音声の検証は別証跡。
