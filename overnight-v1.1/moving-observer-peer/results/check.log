@@ -1,0 +1,8 @@
+independent graph 2304 4448 sources 10 receivers 130 omitted 74828 bank logical B 1123040
+independent flux vs stored direct/shared, n 640 max abs 2.1094237467877974e-15 2.4424906541753444e-15 threshold hits [138, 100, 57, 0]
+exact age1 false receiver/source relocation verified
+source sha256 d75bb821556bce844692a5c8e3d7d897ff0cf278dd857a133dae0d41642a8a17
+log aggregate metrics verified; scalar observations counted 76800
+few warm direct/shared 29.802369773563832 optimistic estimated break-even sessions 12
+many warm direct/shared 1.568253970199789 optimistic estimated break-even sessions 31
+PASS

@@ -1,0 +1,19 @@
+common_trunk_single unicast delivered 8 attempts 24 deadline pass 6
+common_trunk_single shared delivered 8 attempts 10 deadline pass 8
+common_trunk_stream unicast delivered 32 attempts 96 deadline pass 6
+common_trunk_stream shared delivered 32 attempts 40 deadline pass 32
+common_trunk_cap4 unicast delivered 32 attempts 96 deadline pass 32
+common_trunk_cap4 shared delivered 32 attempts 40 deadline pass 32
+common_loss_no_retry unicast delivered 7 attempts 22 deadline pass 5
+common_loss_no_retry shared delivered 0 attempts 1 deadline pass 0
+common_loss_retry unicast delivered 8 attempts 25 deadline pass 2
+common_loss_retry shared delivered 8 attempts 11 deadline pass 0
+common_queue_bound unicast delivered 7 attempts 21 deadline pass 7
+common_queue_bound shared delivered 32 attempts 40 deadline pass 32
+disjoint_star unicast delivered 8 attempts 8 deadline pass 8
+disjoint_star shared delivered 8 attempts 8 deadline pass 8
+alternate_plan_detour unicast delivered 8 attempts 16 deadline pass 8
+alternate_plan_detour shared delivered 8 attempts 11 deadline pass 0
+all 18 accounting rows checked; 16 independently derived latency/loss fixtures
+source_sha256 4f2213991a43398a9a076e147ace68dd772b0cfa559c6123749905d169d4c949
+PASS

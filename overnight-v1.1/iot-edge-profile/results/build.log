@@ -1,0 +1,3 @@
+   Compiling wsg-iot-profile v0.1.0 (~/research/wave-sharing-geometry/overnight-v1.1/iot-edge-profile)
+    Finished `release` profile [optimized] target(s) in 0.41s
+     Running `target/release/wsg-iot-profile`

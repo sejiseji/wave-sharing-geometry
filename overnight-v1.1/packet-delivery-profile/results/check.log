@@ -1,0 +1,19 @@
+50 seeded trees, 100 simulations; exact expected receiver/message bytes and union-vs-sum link counts; 3 stale + reconvergence rejected
+common_trunk_single unicast delivered 8/8 on_time 6 frames 24 bytes 25344 p95 10 max 10 maxqueue 8 loss 0 retry 0 drop 0
+common_trunk_single shared delivered 8/8 on_time 8 frames 10 bytes 10560 p95 3 max 3 maxqueue 1 loss 0 retry 0 drop 0
+common_trunk_stream unicast delivered 32/32 on_time 6 frames 96 bytes 101376 p95 30 max 31 maxqueue 29 loss 0 retry 0 drop 0
+common_trunk_stream shared delivered 32/32 on_time 32 frames 40 bytes 42240 p95 3 max 3 maxqueue 1 loss 0 retry 0 drop 0
+common_trunk_cap4 unicast delivered 32/32 on_time 32 frames 96 bytes 101376 p95 7 max 7 maxqueue 20 loss 0 retry 0 drop 0
+common_trunk_cap4 shared delivered 32/32 on_time 32 frames 40 bytes 42240 p95 3 max 3 maxqueue 1 loss 0 retry 0 drop 0
+common_trunk_bg unicast delivered 32/32 on_time 8 frames 96 bytes 101376 p95 18 max 18 maxqueue 32 loss 0 retry 0 drop 0
+common_trunk_bg shared delivered 32/32 on_time 32 frames 40 bytes 42240 p95 5 max 5 maxqueue 6 loss 0 retry 0 drop 0
+common_loss_no_retry unicast delivered 7/8 on_time 5 frames 22 bytes 23232 p95 10 max 10 maxqueue 8 loss 1 retry 0 drop 0
+common_loss_no_retry shared delivered 0/8 on_time 0 frames 1 bytes 1056 p95 None max None maxqueue 1 loss 1 retry 0 drop 0
+common_loss_retry unicast delivered 8/8 on_time 2 frames 25 bytes 26400 p95 11 max 11 maxqueue 8 loss 1 retry 1 drop 0
+common_loss_retry shared delivered 8/8 on_time 0 frames 11 bytes 11616 p95 6 max 6 maxqueue 1 loss 1 retry 1 drop 0
+common_queue_bound unicast delivered 7/32 on_time 7 frames 21 bytes 22176 p95 6 max 6 maxqueue 4 loss 0 retry 0 drop 25
+common_queue_bound shared delivered 32/32 on_time 32 frames 40 bytes 42240 p95 3 max 3 maxqueue 1 loss 0 retry 0 drop 0
+disjoint_star unicast delivered 8/8 on_time 8 frames 8 bytes 8448 p95 1 max 1 maxqueue 1 loss 0 retry 0 drop 0
+disjoint_star shared delivered 8/8 on_time 8 frames 8 bytes 8448 p95 1 max 1 maxqueue 1 loss 0 retry 0 drop 0
+alternate_plan_detour unicast delivered 8/8 on_time 8 frames 16 bytes 16896 p95 2 max 2 maxqueue 1 loss 0 retry 0 drop 0
+alternate_plan_detour shared delivered 8/8 on_time 0 frames 11 bytes 11616 p95 4 max 4 maxqueue 1 loss 0 retry 0 drop 0

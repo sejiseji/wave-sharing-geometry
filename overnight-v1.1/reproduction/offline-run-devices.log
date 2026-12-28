@@ -1,0 +1,209 @@
+PASS frozen core SHA256 366b58c978789fbd77ece816c924aa2b38c085ecba7f8f21c7402e6fccdc6f8e
+PASS overnight-v1.1/temporal-factor: cargo test --release --offline --locked
+  test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+  Doc-tests wsg_temporal_factor
+  running 0 tests
+  test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+PASS overnight-v1.1/temporal-peer: cargo test --release --offline --locked
+  test cache_identity_and_version_separation ... ok
+  test isolated_exact_horizon_prefix_contract ... ok
+  test resource_caps_and_sparse_max_horizon ... ok
+  test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+PASS overnight-v1.1/streaming-observation: cargo test --release --offline --locked
+  test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+  Doc-tests wsg_streaming_observation
+  running 0 tests
+  test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+PASS overnight-v1.1/sparse-pair-selection: cargo test --release --offline --locked
+  test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+  Doc-tests wsg_sparse_pair_selection
+  running 0 tests
+  test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+PASS overnight-v1.1/block-stream-peer: cargo test --release --offline --locked
+  test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+  Doc-tests wsg_block_stream_independent_review
+  running 0 tests
+  test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+PASS overnight-v1.1/dispersion-boundary: cargo test --release --offline --locked
+  running 2 tests
+  test frozen_core_matches_local_exact_cycle_coefficients ... ok
+  test actual_q_cycle_mode_matches_formula ... ok
+  test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+PASS overnight-v1.1/iot-edge-profile/edge: cargo test --release --offline --locked
+  test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+  Doc-tests wsg_edge
+  running 0 tests
+  test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+PASS overnight-v1.1/basis-math: lean Basis.lean
+  'LinearBasisSharing.finite_events_exact' depends on axioms: [propext, Quot.sound]
+  'LinearBasisSharing.certified_support' depends on axioms: [propext]
+  'LinearBasisSharing.independently_masked' depends on axioms: [propext]
+PASS overnight-v1.1/dynamic-math: lean Dynamic.lean
+  'DynamicWSG.reconstruction_exact' depends on axioms: [propext, Quot.sound]
+  'DynamicWSG.patch_reads_endpoints' depends on axioms: [propext, Quot.sound]
+PASS overnight-v1.1/iot-edge-peer: lean Bounds.lean
+  'EdgeBounds.i32_safe' depends on axioms: [propext, Quot.sound]
+  'EdgeBounds.packet_size_bound' depends on axioms: [propext, Quot.sound]
+PASS overnight-v1.1/modal-math: lean Modal.lean
+  'ModalFactorWave.eigen_impulse' depends on axioms: [propext, Quot.sound]
+  'ModalFactorWave.poly_neg_two' depends on axioms: [propext, Quot.sound]
+PASS overnight-v1.1/render-quantization: lean RenderThreshold.lean
+  'RenderThreshold.threshold_interval' depends on axioms: [propext, Quot.sound]
+  'RenderThreshold.palette_interval' depends on axioms: [propext, Quot.sound]
+  'RenderThreshold.threshold_strict_margin' depends on axioms: [propext, Quot.sound]
+  'RenderThreshold.equality_margin_counterexample' does not depend on any axioms
+PASS overnight-v1.1/streaming-observation: lean Streaming.lean
+  'StreamingObservation.future_event_zero' depends on axioms: [propext, Quot.sound]
+  'StreamingObservation.arrived_only' depends on axioms: [propext]
+  'StreamingObservation.append_arrival' depends on axioms: [propext]
+  'StreamingObservation.erase_and_add_future' depends on axioms: [propext, Quot.sound]
+PASS overnight-v1.1/temporal-factor: lean TemporalFactor.lean
+  'TemporalFactor.shifted_atom' depends on axioms: [propext, Quot.sound]
+  'TemporalFactor.template_apply_exact' depends on axioms: [propext, Quot.sound]
+  'TemporalFactor.template_prefix_zero' depends on axioms: [propext, Quot.sound]
+  'TemporalFactor.sum_independent_uses' depends on axioms: [propext, Quot.sound]
+PASS overnight-v1.1/temporal-math: lean Temporal.lean
+  'TemporalWSG.conv_support' depends on axioms: [propext, Quot.sound]
+  'TemporalWSG.cached_exact' depends on axioms: [propext, Quot.sound]
+  'TemporalWSG.representative_template' depends on axioms: [propext, Quot.sound]
+PASS overnight-v1.1/time-varying-support: lean TemporalSupport.lean
+  'TVCausalSupport.zero_outside' depends on axioms: [propext]
+  'TVCausalSupport.temporal_mono' does not depend on any axioms
+PASS overnight-v1.1/timed-delivery: lean Timed.lean
+  'TemporalDelivery.support_exact' does not depend on any axioms
+PASS overnight-v1.1/temporal-math: python3 oracle.py
+  certified_zero_samples 9879
+  cache_entries 1960
+  coefficient_payload 10927
+  36 horizon truncation, waveform key distinction, and multiplicity cases passed
+PASS overnight-v1.1/dynamic-math: python3 oracle.py
+  full_checks 1634
+  cache_coefficients 8171
+  nonzero_corrections 832
+  negative witnesses {"baseline": {"correct": "5/16", "time": 3, "wrong": "11/32"}, "dynamic_reciprocity": {"forward": "1/16", "reverse": "0"}, "early": {"correct": "0", "time": 1, "wrong": "1/16"}, "ignore_dynamic_endpoints": {"correct": "1/16", "time": 2, "wrong": "0"}, "incremental": {"correct": "1/16", "time": 2, "wrong": "0"}, "switched_stability": {"determinant": "1", "trace": "-191/64"}}
+PASS overnight-v1.1/time-varying-support: python3 oracle.py
+  union_zero 702
+  nonzero 2316
+  conservative_but_zero 0
+  negative witnesses {"beta_nonlocal": {"observed": "-1/64", "radius_1_excludes": 2, "t": 1}, "no_actual_arrival_guarantee": {"mask_includes": 0, "observed": "0", "t": 1}, "static_empty_wrong": {"observed": "1/16", "t": 2}, "union_conservative": {"observed": "0", "t": 2, "temporal_excludes": 2, "union_includes": 2}}
+PASS overnight-v1.1/basis-math: python3 oracle.py
+  nonzero_mixing_coefficients 1428
+  basis_plus_coefficients 2999
+  cases coefficient-count win/tie/loss 24 0 0
+  negative witnesses {"cancellation": {"basis_cutoff": 0, "output_cutoff": 1}, "capacity_loss": {"baseline": 3, "basis_plus_coefficients": 5}, "conditioning": {"coefficients": ["-2^60", "2^60"], "epsilon": "1/1152921504606846976", "exact": [0, 1], "float": [0.0, 0.0]}, "horizon": {"H2_rank": 1, "H3_rank": 2}, "nonintegral_coefficient": "1/2"}
+PASS overnight-v1.1/modal-math: python3 oracle.py
+  samples 1996
+  positive_endpoints 25
+  negative_endpoints 2
+  negative witnesses {"endpoint_growth": "24", "negative_endpoint_naive": {"exact": -42, "float": 16.020217441862236, "tick": 41}, "nonuniform_dft_offdiagonal": ["(Fraction(0, 1), Fraction(0, 1))", "(Fraction(-5, 4), Fraction(0, 1))", "(Fraction(-1, 4), Fraction(-1, 4))", "(Fraction(0, 1), Fraction(-1, 4))"], "outside_growth": "545386815516523950870849602346340907034253904601/10000000000000000000000000000000000000000000000", "rounding_q_endpoint": {"lambda": "1/1152921504606846976", "theta_float": 0.0}}
+PASS overnight-v1.1/basis-factor: python3 basis.py
+  ring	12	64	7	7	427	427	7	434	84214	84235	0.0	1.0	0	0
+  grid3x3	9	12	17	6	178	60	34	94	6568	2363	0.0	204.8	0	0
+  grid3x3	9	32	17	6	518	180	34	214	51061	18015	8.881784197001252e-16	204.8	0	0
+  grid3x3	9	64	17	6	1062	372	34	406	207708	73224	1.7763568394002505e-15	204.8	0	0
+PASS overnight-v1.1/dynamic-peer: python3 check.py
+  PASS concurrent adjacent edge changes, exact old state and order-independent matrix assembly
+  PASS dispersion extends support outside changed endpoints: deltaQ[0,2]= -1/512 , deltaQ[3,1]= -1/512
+  PASS individually oscillatory switching unstable: trace -191/64 det 1 spectral_radius 2.599717876629124
+  PASS exact finite dynamic correction during unstable switching; t21 diff mode -1354046435003599/4398046511104
+PASS overnight-v1.1/complex-peer: python3 check.py
+  PASS coherent intensity: 4,2,0 vs naive sum=2; cross term indispensable
+  PASS causal time-prefix does not imply frequency zero: G(i/2) offdiag= C(a=Fraction(-528, 4405), b=Fraction(56, 4405)) ; complex symmetric, not Hermitian
+  PASS Hermitian time kernels need not produce Hermitian complex-frequency resolvent
+  PASS z=1 stationary resolvent singular: no generic finite steady response at resonance
+PASS overnight-v1.1/block-stream-peer: python3 check-block.py
+  PASS unequal-mass ordinary point swap fails: K0->1= 1/8  K1->0= 1/4 ; mass-weighted relation holds
+  PASS real symmetric signed off-diagonal is outside positive-edge graph model
+  PASS unequal layer weights invalidate layer swap
+  PASS clipping/energy shading after sum differs from sum of separately shaded contributions
+PASS overnight-v1.1/complex-response: cargo run --release --offline --locked
+  phase=3.14159,beta=0.125,closed=true,max_complex_abs_error=0.000000000e0,peak_complex_magnitude=0.000000000e0,logical_cache=192
+  intensity: in-phase 4, quadrature 2, opposite phase 0; naive individual-intensity sum 2 for all
+  complex Hermitian counterexample: K(0,1,1)=-i/8, K(1,0,1)=+i/8; raw real-style equality fails
+  PASS 12 paired-real/independent complex wave comparisons, max 3.815356981e-15
+PASS overnight-v1.1/block-state: cargo run --release --offline --locked
+  asymmetric,group=2,representatives=8,solves=2,logical=5888,max_error=2.109423747e-15
+  uncoupled,group=4,representatives=4,solves=1,logical=1640,max_error=9.992007222e-15
+  antisymmetric constant-position mode max_error=9.464651285e-15; cross-component sample at tick1=1.250000000e-1; uncoupled exact zero
+  PASS 36 independent coupled-chain cases, max error=9.992007222e-15
+PASS overnight-v1.1/modal-factor: cargo run --release --offline --locked
+  seek,256,1,512,32.881458,32.960792,3.435875,1.890334,5.378376,5771296,2.643718577e-15
+  seek,256,8,896,479.140541,58.003209,3.738833,15.117500,18.689041,5771296,4.081804339e-15
+  # sequential,64,64,0.278375,4.445625,4.600125,7.771561172e-16
+  # sequential,128,64,1.174875,18.805959,19.695001,5.273559367e-16
+PASS overnight-v1.1/modal-peer: cargo run --release --offline --locked
+  64,256,8,895,3.065958,3.794417,6.867708,196632,0.160416,0.936333,1.090708,361504,1.382227666e-14
+  128,16,8,895,14.821583,0.584416,15.398375,14680512,0.698458,3.664166,4.460750,1443872,6.925016116e-15
+  128,64,8,895,14.586042,1.452416,15.931292,3670128,0.721292,3.762708,4.447750,1443872,6.925016116e-15
+  128,256,8,895,12.492125,15.217625,27.683959,786456,0.718000,3.732625,4.448958,1443872,6.925016116e-15
+PASS overnight-v1.1/visual-encoding: cargo run --release --offline --locked
+  Running `<clean-copy>/target/release/wsg-visual-event-encoding`
+  frame=64x48 length=96 fps=24 raw_bytes=294912 packet_bytes=95 source_events=9 reference_render_ms=3.386042 event_replay_ms=1.744875
+  prepared_ms=3.583250 query_and_pixels_ms=1.475291 max_field_error=1.387778780781e-15 mismatched_pixels=0 max_pixel_diff=0 logical_cache_B=1670144 retained_B=1695072 solves=1 representative_rows=3072 group=4
+  unmodelled_overlay_mismatched_pixels=7680 max_pixel_diff=215
+PASS overnight-v1.1/holography-scalar: cargo run --release --offline --locked
+  64,512,4096,1,105.125,151.416,258.291,206.750,3573.625,3774.834,197632,196608,7.816041059e-16,7.446041336e-14,4.579669977e-16
+  128,800,16384,1,305.166,663.250,971.667,839.000,19576.042,20339.542,788480,786432,1.070030538e-15,3.511237582e-14,5.967448757e-16
+  # focus layer0: own roundtrip max=4.462532766e-16, naive phase-only normalized intensity relative L2=0.802615
+  # focus layer1: own roundtrip max=4.781096048e-16, naive phase-only normalized intensity relative L2=1.101438
+PASS overnight-v1.1/render-quantization: cargo run --release --offline --locked
+  Finished `release` profile [optimized] target(s) in 0.13s
+  Running `<clean-copy>/target/release/wsg-render-quantization`
+  64x32, 40 frames, 81920 field samples, 4096 independent source impulses, max analytic/core |error|=2.949029909160572e-17
+  omega_a=7.75274670384444309e-2, omega_b=6.10352067341887183e-1, conservative CFL=1.00000000000000089e0
+PASS overnight-v1.1/moving-observer-game: cargo run --release --offline --locked
+  few,3,24,8,7244.2090,5645.1670,278.3330,7522.5420,21.2920,13.5000,2.44249065e-15,576
+  many,3,1600,4,7244.2090,2544.9170,1679.0000,8923.2090,34.7080,23.3750,1.24900090e-16,38400
+  few,4,24,8,6834.3750,5427.8750,203.4590,7037.8340,26.0830,0.5830,2.44249065e-15,576
+  many,4,1600,4,6834.3750,2437.2090,1566.7920,8401.1670,14.2500,5.2090,1.24900090e-16,38400
+PASS overnight-v1.1/iot-edge-profile: cargo run --release --offline --locked
+  distributed,4,16,315,48,80,2272,512,64,16,12.708,1.458,2.189667425e-4,3.449793988e-5,1.281738281e-3
+  burst16,4,16,315,48,80,4096,1024,64,24,12.583,2.708,2.057214725e-4,4.994964874e-5,1.281738281e-3
+  full_burst16,256,16,6418,48,80,262144,65536,4096,2032,41.084,235.000,2.136230469e-4,1.173513888e-4,1.281738281e-3
+  max_gain16,4,16,315,48,80,4096,1024,64,16,27.625,4.708,7.810855160e-3,7.568797059e-5,7.812500000e-3
+PASS overnight-v1.1/visual-encoding: python3 compare.py
+  ['overlay zlib frame delta', 94812, 294912, 0, 0, 0.0, 'inf'] external fixed dimensions/fps
+  ['overlay event packet only', 95, 294912, 7680, 215, 212.69112820095486, 24.853309859333365] known model+decoder+events, no raster inference
+  ['overlay event packet + zlib residual', 6020, 294912, 0, 0, 0.0, 'inf'] event model plus exact residual, decoder known
+  reference SHA256 75374ed093f1dfcadb33048d6e84f8569656cc457ff2a08c0cb903e3e77cb449 shared 75374ed093f1dfcadb33048d6e84f8569656cc457ff2a08c0cb903e3e77cb449
+PASS overnight-v1.1/visual-encoding-peer: python3 check.py
+  PASS rejecting unstable weight : CFL
+  PASS negative: valid first gain mutation silently changes 78560 pixels, SHA256 ac2e8c6b87695a54201a055da093748a6978918b3e86beebb1971890a334a79d
+  PASS negative: fps mutation retains raster but changes duration 4.0 -> 3.2 seconds
+  PASS negative: model rendering parameter change affects 162517 pixels
+PASS overnight-v1.1/holography-peer: python3 check.py
+  archived hologram vs independent recursive FFT combined-adjoint max complex difference 0.0
+  layer0 focus/phase FFT max 0/0, own roundtrip 4.463e-16, normalized naive phase-only vs full-complex intensity L2 0.802615, mixed full-complex vs target intensity L2 0.414385
+  layer1 focus/phase FFT max 0/0, own roundtrip 4.781e-16, normalized naive phase-only vs full-complex intensity L2 1.101438, mixed full-complex vs target intensity L2 0.424293
+  both logged runs, FFT/PSF prep-inclusive ratios: [(1, [32, 4, 8, 1], 1.2056), (1, [32, 4, 8, 32], 22.0742), (1, [64, 16, 8, 32], 22.8542), (1, [64, 16, 4096, 1], 0.7764), (1, [64, 512, 4096, 1], 0.0655), (1, [128, 800, 16384, 1], 0.0477), (2, [32, 4, 8, 1], 1.2123), (2, [32, 4, 8, 32], 22.1545), (2, [64, 16, 8, 32], 22.7808), (2, [64, 16, 4096, 1], 0.7794), (2, [64, 512, 4096, 1], 0.0651), (2, [128, 800, 16384, 1], 0.0448)]
+PASS overnight-v1.1/render-quantization: python3 analyze.py
+  height-round-2^-12: max |height| err=0.000122057845; relative Frobenius error 0.9786%; max grad/n/reflect/I errors 0.0102568/0.0102258/0.0204207/0.0959652; changed palette 7884/81920=9.624%
+  certified interval 42.732%, strict margin 38.625%, naive universal bound=1, global certified 0; extra transitions 6080, suppressed 6364; fallback mismatches 0
+  exact rational threshold, coordinate boundary, and tie counterexamples PASS
+  all interval-certified pixels matched reference; fallback comparison exactly matched all palette indices
+PASS overnight-v1.1/moving-observer-peer: python3 check.py
+  log aggregate metrics verified; scalar observations counted 76800
+  few warm direct/shared 29.802369773563832 optimistic estimated break-even sessions 12
+  many warm direct/shared 1.568253970199789 optimistic estimated break-even sessions 31
+  PASS
+PASS overnight-v1.1/iot-edge-peer: python3 audit.py
+  burst16 {'peak_acc': 13334656, 'visits': 4096, 'macs': 1024, 'peak_visits': 64, 'peak_macs': 24, 'max_error': 0.00020572147252551076, 'direct_max_error': 4.9949648750456546e-05, 'quant_bound': 0.00128173828125}
+  full_burst16 {'peak_acc': 13827968, 'visits': 262144, 'macs': 65536, 'peak_visits': 4096, 'peak_macs': 2032, 'max_error': 0.000213623046875, 'direct_max_error': 0.0001173513888043226, 'quant_bound': 0.00128173828125}
+  max_gain16 {'peak_acc': 562036736, 'visits': 4096, 'macs': 1024, 'peak_visits': 64, 'peak_macs': 16, 'max_error': 0.007810855160199741, 'direct_max_error': 7.56879710917669e-05, 'quant_bound': 0.0078125}
+  kernel max 2.09375 direct perturbation counts 2016 amplitude bound 562038752.0
+PASS overnight-v1.1/audio-correction: python3 check.py
+  seeded-band-noise regularized+headroom rawpeak 1.2082 preamp dB -3.581 clip samples 0 linear error 0.372749 ampclip error 0.372749 aligned error 0.108418 intrinsic clip error 0.403564
+  ideal exact 1500Hz notch, inverse undefined, output tone peak 2.733039935165293e-14
+  fixed IR reuse (circular model) versus FFT product max abs 2.7755575615628914e-17
+  PASS; no music, sound file, device measurement or listener experiment
+PASS overnight-v1.1/audio-correction-peer: python3 check.py
+  seeded-band-noise regularized+headroom rawpeak 1.2082 preamp dB -3.581 clip samples 0 linear error 0.372749 ampclip error 0.372749 aligned error 0.108418 intrinsic clip error 0.403564
+  ideal exact 1500Hz notch, inverse undefined, output tone peak 2.733039935165293e-14
+  fixed IR reuse (circular model) versus FFT product max abs 2.7755575615628914e-17
+  PASS; no music, sound file, device measurement or listener experiment
+PASS overnight-v1.1/timed-delivery: python3 verify.py
+  PASS temporal order counterexample: static path A-B-C exists but packet cannot traverse it by H4
+  PASS capacity: both packets individually reachable at t2; no joint capacity-1 schedule
+  PASS relaxed deadline and second bottleneck contact: jointly deliverable
+  No claim of actual latency, congestion control, link reliability, throughput or multicast coding superiority.
+PASS 44 offline steps; no GPU, Swift, actual physical observations or third-party peer certification included.

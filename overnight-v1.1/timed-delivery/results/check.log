@@ -1,0 +1,5 @@
+100 schedules, 5400 vertex-time pairs, 2958 unreachable, static union false-possible terminal vertices 69
+PASS temporal order counterexample: static path A-B-C exists but packet cannot traverse it by H4
+PASS capacity: both packets individually reachable at t2; no joint capacity-1 schedule
+PASS relaxed deadline and second bottleneck contact: jointly deliverable
+No claim of actual latency, congestion control, link reliability, throughput or multicast coding superiority.

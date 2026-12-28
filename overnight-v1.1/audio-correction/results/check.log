@@ -1,0 +1,17 @@
+artificial notch at 1500.0 Hz, plant magnitude dB -38.75221320937885
+uncorrected passband complex RMS / excluding <-20dB bins RMS / mag dB RMS / clear mag dB RMS / max phase clear rad / max boost dB / notch transfer dB: [0.535891, 0.530986, 5.496705, 4.905488, 1.387353, 0.0, -38.752213]
+unlimited-inverse passband complex RMS / excluding <-20dB bins RMS / mag dB RMS / clear mag dB RMS / max phase clear rad / max boost dB / notch transfer dB: [0.0, 0.0, 0.0, 0.0, 0.0, 38.752213, 0.0]
+regularized+10dB-boost-cap passband complex RMS / excluding <-20dB bins RMS / mag dB RMS / clear mag dB RMS / max phase clear rad / max boost dB / notch transfer dB: [0.099956, 0.066214, 2.07978, 0.800078, 0.0, 10.0, -37.619431]
+periodic-multitone uncorrected rawpeak 0.65 preamp dB 0.0 clip samples 0 linear error 0.58207 ampclip error 0.58207 aligned error 0.559036 intrinsic clip error 0.593616
+periodic-multitone unlimited-inverse rawpeak 8.8982 preamp dB 0.0 clip samples 3678 linear error 0.0 ampclip error 1.551295 aligned error 0.998619 intrinsic clip error 1.399611
+periodic-multitone unlimited-inverse+headroom rawpeak 8.8982 preamp dB -20.924 clip samples 0 linear error 0.910094 ampclip error 0.910094 aligned error 0.0 intrinsic clip error 0.910094
+periodic-multitone regularized-no-preamp-adjust rawpeak 0.8404 preamp dB 0.0 clip samples 0 linear error 0.37372 ampclip error 0.37372 aligned error 0.373022 intrinsic clip error 0.430762
+periodic-multitone regularized+headroom rawpeak 0.8404 preamp dB -0.428 clip samples 0 linear error 0.378874 ampclip error 0.378874 aligned error 0.373022 intrinsic clip error 0.432931
+seeded-band-noise uncorrected rawpeak 0.65 preamp dB 0.0 clip samples 0 linear error 0.541247 ampclip error 0.541247 aligned error 0.491236 intrinsic clip error 0.55848
+seeded-band-noise unlimited-inverse rawpeak 3.3783 preamp dB 0.0 clip samples 2656 linear error 0.0 ampclip error 0.900385 aligned error 0.859443 intrinsic clip error 0.900711
+seeded-band-noise unlimited-inverse+headroom rawpeak 3.3783 preamp dB -12.512 clip samples 0 linear error 0.763194 ampclip error 0.763194 aligned error 0.0 intrinsic clip error 0.763194
+seeded-band-noise regularized-no-preamp-adjust rawpeak 1.2082 preamp dB 0.0 clip samples 7 linear error 0.112872 ampclip error 0.113534 aligned error 0.108793 intrinsic clip error 0.301891
+seeded-band-noise regularized+headroom rawpeak 1.2082 preamp dB -3.581 clip samples 0 linear error 0.372749 ampclip error 0.372749 aligned error 0.108418 intrinsic clip error 0.403564
+ideal exact 1500Hz notch, inverse undefined, output tone peak 2.733039935165293e-14
+fixed IR reuse (circular model) versus FFT product max abs 2.7755575615628914e-17
+PASS; no music, sound file, device measurement or listener experiment

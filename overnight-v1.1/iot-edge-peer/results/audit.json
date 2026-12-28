@@ -1,0 +1,89 @@
+{
+  "packets": [
+    {
+      "R": 4,
+      "bytes": 315,
+      "sha256": "a60bfdde8a031254d3ef363b47a99e579a77663186399c48e885eaa9a413627a",
+      "rows": 3,
+      "coefficients": 128,
+      "observations": 2048,
+      "omitted": 1536,
+      "max_error": "340210724043442405690230925774892843207/5575186299632655785383929568162090376495104",
+      "max_error_float": 6.1022305939060475e-05,
+      "exact_round_mismatches": 0,
+      "truncations_rejected": 315,
+      "valid_shape_corruption_accepted": 2
+    },
+    {
+      "R": 256,
+      "bytes": 6418,
+      "sha256": "a527725b9b78215943f3208f7463f24c588bf69a0997891c1ec58dacc96361df",
+      "rows": 64,
+      "coefficients": 2080,
+      "observations": 131072,
+      "omitted": 98304,
+      "max_error": "1/16384",
+      "max_error_float": 6.103515625e-05,
+      "exact_round_mismatches": 0,
+      "truncations_rejected": 6418,
+      "valid_shape_corruption_accepted": 2
+    }
+  ],
+  "cases": {
+    "distributed4": {
+      "peak_acc": 6586368,
+      "visits": 856,
+      "macs": 199,
+      "peak_visits": 16,
+      "peak_macs": 5,
+      "max_error": 0.00014593061182095765,
+      "direct_max_error": 2.490059549487385e-05,
+      "quant_bound": 0.00030517578125
+    },
+    "distributed16": {
+      "peak_acc": 15282560,
+      "visits": 2272,
+      "macs": 512,
+      "peak_visits": 64,
+      "peak_macs": 16,
+      "max_error": 0.00021896674249391343,
+      "direct_max_error": 3.44979398903493e-05,
+      "quant_bound": 0.00128173828125
+    },
+    "burst16": {
+      "peak_acc": 13334656,
+      "visits": 4096,
+      "macs": 1024,
+      "peak_visits": 64,
+      "peak_macs": 24,
+      "max_error": 0.00020572147252551076,
+      "direct_max_error": 4.9949648750456546e-05,
+      "quant_bound": 0.00128173828125
+    },
+    "full_burst16": {
+      "peak_acc": 13827968,
+      "visits": 262144,
+      "macs": 65536,
+      "peak_visits": 4096,
+      "peak_macs": 2032,
+      "max_error": 0.000213623046875,
+      "direct_max_error": 0.0001173513888043226,
+      "quant_bound": 0.00128173828125
+    },
+    "max_gain16": {
+      "peak_acc": 562036736,
+      "visits": 4096,
+      "macs": 1024,
+      "peak_visits": 64,
+      "peak_macs": 16,
+      "max_error": 0.007810855160199741,
+      "direct_max_error": 7.56879710917669e-05,
+      "quant_bound": 0.0078125
+    }
+  },
+  "max_kernel": "67/32",
+  "max_kernel_float": 2.09375,
+  "direct_fixedpoint_error_bound_count": "2016",
+  "direct_fixedpoint_error_bound": 0.0009613037109375,
+  "max_direct_amplitude_count_bound": 562038752.0
+}

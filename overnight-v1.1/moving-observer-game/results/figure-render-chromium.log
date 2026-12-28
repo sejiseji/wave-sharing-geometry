@@ -1,0 +1,6 @@
+[27998:17364303:1229/033041.111432:ERROR:ui/display/mac/cv_display_link_mac.mm:221] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[27998:17364303:1229/033041.115040:ERROR:ui/display/mac/cv_display_link_mac.mm:221] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[27998:17364303:1229/033041.115433:ERROR:ui/display/mac/cv_display_link_mac.mm:221] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[27998:17364303:1229/033041.120704:ERROR:ui/display/mac/cv_display_link_mac.mm:221] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+Trying to load the allocator multiple times. This is *not* supported.
+65438 bytes written to file ~/research/wave-sharing-geometry/overnight-v1.1/moving-observer-game/results/map-observations.png

@@ -16,6 +16,11 @@
 |RAWS-A01|応答アトラス波共有 / Response-Atlas Wave Sharing|映像適用プロファイル。Metal波紋アトラスで因果支持・平行移動共有|
 |GEWS-A02|生成イベント波共有 / Generative-Event Wave Sharing|映像適用プロファイル。固定生成モデル/イベントpacketと残差で再生|
 |HDWS-A03|ホログラム回折波共有 / Holographic Diffraction Wave Sharing|映像・光学適用プロファイル。固定複素回折のPSF共有・FFT比較、非局所支持反例。|
+|CEWS-A04|制約端末波共有 / Constrained-Edge Wave Sharing|IoT適用プロファイル。上位応答準備、固定小数点の有限session復号、通信・資源条件。|
+|MOWS-A05|移動観測波共有 / Moving-Observer Wave Sharing|ゲーム適用プロファイル。固定媒質、既知候補点を移る受信者、発生点・時刻の履歴を保持。|
+|ARWS-A06|音響応答波共有 / Acoustic-Response Wave Sharing|音響適用プロファイル。固定測定IRの再利用と既知の正則化補正、実音質とは区別。|
+|TDPS-A07|時刻付き配送支持 / Temporal Delivery Path Support|通信適用プロファイル。有限時刻の既知有向接続、単一packetのBoolean到達。容量/同時配送は別契約。|
+|PDWS-A08|固定パケット配送共有 / Packet Distribution Sharing|通信適用プロファイル。既知の配信木で同一payload共通辺送信を共有。容量/損失/再送/期限の別契約。|
 |TVCS-OP06|時変因果支持 / Time-Varying Causal Support|補助演算。β=0の既知時変辺順序で安全な時刻依存支持。見かけの到達/実振幅と区別|
 
 CQWS以外の候補はv1.0未統合・未承認。実装統合、適用契約、反証、数学、独立参照、時間・容量実測、先行資料・再現の整備を個別に判断。既知技術の組合せを新しい物理原理とは表現しない。

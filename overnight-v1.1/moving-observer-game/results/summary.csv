@@ -1,0 +1,17 @@
+case,n,metric,median,min,max
+few,10,prep_us,7102.813,6736.625,11690.5
+few,10,direct_total_us,5230.3755,4929.042,8260.875
+few,10,shared_total_us,175.502,163.625,263.333
+few,10,shared_including_prep_us,7277.209,6909.711,11953.833
+few,10,direct_peak_tick_us,15.208,5.167,22.667
+few,10,shared_peak_tick_us,0.3745,0.25,4.291
+few,10,max_error,2.44249065e-15,2.44249065e-15,2.44249065e-15
+few,10,history_B,576.0,576.0,576.0
+many,10,prep_us,7102.813,6736.625,11690.5
+many,10,direct_total_us,2558.6040000000003,2439.125,3603.667
+many,10,shared_total_us,1631.4985,1545.208,2285.417
+many,10,shared_including_prep_us,8687.7085,8318.71,13975.917
+many,10,direct_peak_tick_us,7.3335,4.167,46.167
+many,10,shared_peak_tick_us,6.604,5.125,15.584
+many,10,max_error,1.2490009e-16,1.2490009e-16,1.2490009e-16
+many,10,history_B,38400.0,38400.0,38400.0

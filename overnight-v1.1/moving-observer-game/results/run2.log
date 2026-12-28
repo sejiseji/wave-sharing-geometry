@@ -1,0 +1,17 @@
+CONTRACT,bad_tick=reject,bad_event_tick=reject,nonfinite_gain=reject,nonadjacent_jump=reject,both_paths=true
+NEGATIVE,historical_receiver_attached,correct_current=0e0,wrong_previous=1.25e-1
+NEGATIVE,historical_source_relocated,correct=1.25e-1,wrong_current_source=0e0
+CONTRACT,unknown_source=reject,outside_receiver_envelope=reject,stale_model=reject,inside_route_change=accept
+CONTRACT,reroute_full_history_max_error=2.4424906541753444e-15
+model,N=2304,edges=4448,sources=10,receivers=130,NPCs=4,H=160,bank_logical_B=1123040,core_temporary_logical_B=1117376,omitted=74828,dense_values_B=1664000,direct_state_B=55296
+case,rep,events,sessions,prep_us,direct_total_us,shared_total_us,shared_including_prep_us,direct_peak_tick_us,shared_peak_tick_us,max_error,history_B
+few,0,24,8,7266.6670,5362.6260,177.9180,7444.5850,15.3750,4.2910,2.44249065e-15,576
+many,0,1600,4,7266.6670,2500.8760,1719.4590,8986.1260,8.9590,15.5840,1.24900090e-16,38400
+few,1,24,8,6744.9590,4929.0420,165.3730,6910.3320,15.0410,0.3330,2.44249065e-15,576
+many,1,1600,4,6744.9590,2608.4170,1573.7510,8318.7100,46.1670,7.3750,1.24900090e-16,38400
+few,2,24,8,6812.3340,5051.5840,163.6250,6975.9590,14.1250,0.3330,2.44249065e-15,576
+many,2,1600,4,6812.3340,2626.7510,1621.1660,8433.5000,18.5000,6.5830,1.24900090e-16,38400
+few,3,24,8,6736.6250,5060.8350,173.0860,6909.7110,14.4580,0.4160,2.44249065e-15,576
+many,3,1600,4,6736.6250,2439.1250,1641.8310,8378.4560,4.1670,6.6250,1.24900090e-16,38400
+few,4,24,8,6938.9590,4956.6660,170.8740,7109.8330,5.1670,0.5000,2.44249065e-15,576
+many,4,1600,4,6938.9590,2508.7910,1545.2080,8484.1670,4.7500,5.1250,1.24900090e-16,38400

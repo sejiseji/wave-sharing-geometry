@@ -1,0 +1,9 @@
+{
+  "single_cases": 1636,
+  "vertex_time_pairs": 27540,
+  "joint_schedules": 512,
+  "deadline_alone_insufficient": true,
+  "second_departure_relaxed_deadline_success": true,
+  "overlapping_physical_resource_not_covered": true,
+  "zero_duration_invalid_counterexample": true
+}

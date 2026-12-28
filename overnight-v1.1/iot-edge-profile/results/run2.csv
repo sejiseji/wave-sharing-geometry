@@ -1,0 +1,10 @@
+# upper-device prep us: 4rx=21.334, full=32.208
+# contract packet parse us: 4rx=0.000, full=0.542; direct state=2048 bytes, output4=16, outputfull=1024
+# unit R=4 2048 samples omitted=1536 max quantization 6.102230594e-5
+# unit R=256 131072 samples omitted=98304 max quantization 6.103515625e-5
+case,receivers,events,packet_B,bank_struct_B,session_struct_B,pair_visits,macs,peak_visits,peak_macs,direct_us,cached_us,cached_error,direct_error,quant_bound
+distributed,4,4,315,48,80,856,199,16,5,12.375,0.667,1.459306118e-4,2.490059550e-5,3.051757812e-4
+distributed,4,16,315,48,80,2272,512,64,16,12.458,1.458,2.189667425e-4,3.449793988e-5,1.281738281e-3
+burst16,4,16,315,48,80,4096,1024,64,24,12.292,2.583,2.057214725e-4,4.994964874e-5,1.281738281e-3
+full_burst16,256,16,6418,48,80,262144,65536,4096,2032,35.375,359.208,2.136230469e-4,1.173513888e-4,1.281738281e-3
+max_gain16,4,16,315,48,80,4096,1024,64,16,23.833,4.041,7.810855160e-3,7.568797059e-5,7.812500000e-3

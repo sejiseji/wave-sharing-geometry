@@ -1,0 +1,2 @@
+'EdgeBounds.i32_safe' depends on axioms: [propext, Quot.sound]
+'EdgeBounds.packet_size_bound' depends on axioms: [propext, Quot.sound]
