@@ -1,8 +1,8 @@
-# Wave-Sharing Geometry (WSG), v1.0 private release candidate
+# Wave-Sharing Geometry (WSG), v1.0 research release candidate
 
 [CQWS](docs/METHOD-CATALOG.md) · [日本語](README.ja.md) · [API](docs/API.en.md) · [Reproduce](#8-reproduce) · [Research applications](docs/APPLICATIONS.ja.md)
 
-**Causal-Quotient Wave Sharing (CQWS-001), Rust 1.0.0-rc.1. Verified private research candidate — not a public release, license grant, or validated physical forecasting system.**
+**Causal-Quotient Wave Sharing (CQWS-001), Rust 1.0.0-rc.1. Publicly released research candidate under [MIT](../LICENSE); not a validated physical forecasting system.**
 
 ## 1. Purpose
 Wave-Sharing Geometry is a framework for repeated observation of finite, fixed, linear discrete wave models. CQWS combines verified response equivalences and exact causal support restriction to reduce forward solves and stored coefficients. The aim is a practical, reproducible calculation aid, grounded in existing wave theory and graph signal processing. It does not claim a new physical law, mathematical novelty, or patentability. Sage (sejiseji) originated the concept and directed the AI-assisted research; [provenance](docs/ORIGIN.ja.md) records the development and independent reviews.
@@ -47,4 +47,4 @@ Install Rust and Lean tools from their official sources. Tested Rust 1.101.0 on 
 The script copies sources to a fresh temporary directory and runs offline, locked tests; it does not overwrite the archived evidence. For exact tool versions, use the environment record in qa-repro/. See [API usage](docs/API.en.md) and [review gate](docs/RELEASE-GATE.en.md). The option --skip-lean is explicitly partial validation.
 
 ## 9. Release status
-Private review candidate, not licensed for public distribution. No public release, external posting, patent filing, institutional endorsement or formal deployment approval. Source is not a substitute for domain-expert review. Prior v0.5 evidence is retained separately in the private repository. News/post drafts are private and require the later public release decision.
+Public research candidate under [MIT](../LICENSE), with unchanged frozen core and historical validation evidence. No external announcement, patent filing, institutional endorsement or formal deployment approval is implied. Source is not a substitute for human domain-expert review. Prior v0.5 evidence and private-era tags are retained as historical records. External sources retain their own terms (see [NOTICE](../NOTICE.md)).
