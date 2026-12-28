@@ -1,0 +1,6 @@
+g4_rows 600 incident_sample_count 140 peak_m 0.00823 peak_to_depth 0.03775229357798165 fft_length 1024 window rectangular, zero padded, DC excluded
+threshold_kh,threshold_freq_Hz,non_dc_spectrum_square_fraction
+0.2,0.212123024,0.664305652
+0.3,0.315621558,0.870856838
+0.5,0.513200933,0.981664440
+1.0,0.931725947,0.998671896

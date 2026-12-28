@@ -32,9 +32,13 @@
 - [映像量子化反証](render-quantization/README.ja.md)：高さ相対誤差0.709%でもパレット7.339%変化。強度区間が同一bin内の画素のみ許可、他は精度復帰し81,920サンプル一致。Lean5定理は閾値区間、GPU性能/IEEE全域厳密証明なし。
 - [方式選択の契約](METHOD-SELECTION.ja.md)：厳密支持、精度、準備、保持、最大時間、復号時の費用を別契約に。
 
-[Metal応答アトラス](shader-wave/README.ja.md)：実GPU96フレーム比較、4条件の色差最大13/1,572,864画素、支持圧縮・融合前後では全監査画素一致。持続キャッシュ6.29→3.63MB、8独立seek（4波）wall3.91→2.38ms準備込み、順次多数波では直接優位。比較MP4は直接対全アトラス共有。独立査読中。
+[Metal応答アトラス](shader-wave/README.ja.md)：実GPU96フレーム比較、4条件の色差最大13/1,572,864画素、支持圧縮・融合前後では全監査画素一致。持続キャッシュ6.29→3.63MB、8独立seek（4波）wall3.91→2.38ms準備込み、順次多数波では直接優位。比較MP4は直接対全アトラス共有。[独立査読](shader-wave-peer/README.ja.md)済（生画像、支援省略とMP4読込）。
 
-公開水槽実験の適合検査、ホログラフィの複素回折試作は仕上げ中。公開・v1.0変更なし。原文参照はURL/DOI、外部原本と原データは研究用ローカルのみに保管。専門家による査読は未実施。
+## 実測・光学への接続（03:25 JST）
+- [公開NTHMP BP5水槽](disaster-benchmark-next/REVIEW.ja.md)：固定小振幅の第一波に限定、g4既知入射でg5/6独立評価。最細の実測波形誤差16.59%/18.92%、ピーク時刻差各0.05s。WSGと独立離散法差5.42e−16m、単発前計算は不利。公式全問題とは別。[独立査読](disaster-benchmark-peer/REVIEW.ja.md)で指標再現。固定水深の[追加分散比較](disaster-benchmark-next/bp05-dispersive/REVIEW.ja.md)は波形誤差17.88→19.09%と悪化、ピーク振幅は改善。
+- [公開実測ホールRIR](measured-acoustic-next/README.ja.md)：2地点PCM各192kサンプルを固定測定応答として使用。48合成イベントの直接FIR106ms→共有準備込み4.2ms、整数完全一致。[実数FFT追加比較](measured-acoustic-next/fft-comparison/README.ja.md)で同形48イベントは実数FFT10.74–10.79→共有4.16–4.17ms、異種48イベントは逆に約10.4倍FFT優位。[独立査読](audio-peer/REVIEW.ja.md)で整数1,128点と諸条件を照合。実音圧Pa・相反性・室内音響予測未確認。原データはCC BY-NC-SAのため再配布しない。
+- [スカラーホログラム](holography-scalar/README.ja.md)：複素角スペクトルで二深度の数値合焦とクロストーク。疎観測反復でFFT4.78→PSF0.21ms、全場多数源ではFFT優位。2×2周期で非局所応答反例、単純位相抽出は劣化。既知技術であり実光学装置の検証ではない。[独立査読](holography-peer/README.ja.md)済。
+- [物理検証の段階](VALIDATION-LEVELS.ja.md)：数理、離散実装、連続モデル、実測、現場妥当性を分ける。公開・v1.0変更なし。原文参照はURL/DOI、外部原本と原データは研究用ローカルのみに保管。専門家による査読は未実施。
 
 ## 再現性スナップショット
-`python3 overnight-v1.1/verify-research.py` により凍結coreのSHA256を確認し、クリーンな一時コピー・空Cargo home・ネットワーク不要で30工程合格（Rustテスト6パッケージ、Lean8ファイル、5厳密oracle、4独立検査、5 Rust実験、映像符号化/独立復号のPython2工程）。[ログ](reproduction/offline-run.log)。GPU/Swift・外部実測・専門家査読は含まない。計測時刻の差は正常で、既存ベンチを正しさのgoldenとは扱わない。
+`python3 overnight-v1.1/verify-research.py` により凍結coreのSHA256を確認し、クリーンな一時コピー・空Cargo home・ネットワーク不要で30工程合格（Rustテスト6パッケージ、Lean8ファイル、5厳密oracle、4独立検査、5 Rust実験、映像符号化/独立復号のPython2工程）。[ログ](reproduction/offline-run.log)。GPU/Swift・外部実測・専門家査読は含まない。計測時刻の差は正常で、既存ベンチを正しさのgoldenとは扱わない。ホログラムのRustと独立DFT/FFT復元、量子化の実coreとPython検査を追加した拡張版はさらに34工程合格。[拡張ログ](reproduction/offline-run-extended.log)。

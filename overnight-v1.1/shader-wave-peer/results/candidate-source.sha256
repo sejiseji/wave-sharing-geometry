@@ -1,0 +1,6 @@
+14b18c68ba19f3117aec3fef713c023522390ad5a7f671c00b16e55205a620b3  ../shader-wave/Ripple.swift
+0af1f92170ac68cac869487a0b214b3f86396beb9d80f4509952fd886a6917a3  ../shader-wave/ripple.metal
+714bc0971b9b4eebd528723883a2954205ce532f587cdaf06ae8c0a1f69c6a60  ../shader-wave/Video.swift
+1cdede7517830b6706e0d0febddd77d1305833591a7ecf5ab6e510779f51371f  ../shader-wave/results/run1.log
+ad297bd9790e4791e178866cecf181ce7d644f183bf3882e961427c755819a0b  ../shader-wave/results/run2.log
+115d19816c339612f0647764c38f864f4480c55abb2c73bb05e43c2a490f5883  ../shader-wave/results/ripple-direct-vs-shared.mp4

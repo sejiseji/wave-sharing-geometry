@@ -1,0 +1,9 @@
+   Compiling wsg-bp05-offshore-research v0.1.0 (~/research/wave-sharing-geometry/overnight-v1.1/disaster-benchmark-next/bp05-offshore)
+    Finished `release` profile [optimized] target(s) in 0.26s
+     Running `/tmp/wsg-bp05-target.WToRiD/release/wsg-bp05-offshore-research`
+n=232 source_vertices=58 events=112 values=2640 direct_vs_stencil=0.000000000000e0 CQWS_vs_direct=9.020562075079e-17 direct_ms=0.311084 prepare_ms=2.283083 query_ms=0.110875 prepared_solves=6 logical_bytes=1014272 retained_bytes=1015968
+n=232 geometric g4→g5 uniform travel = 1.641150809s, unmodified time-delay baseline RMS=6.811236472e-4m L2rel=1.783302319e-1, 121 samples, model h_min=0.050822874m
+n=465 source_vertices=112 events=220 values=5280 direct_vs_stencil=0.000000000000e0 CQWS_vs_direct=3.009745230820e-16 direct_ms=0.392833 prepare_ms=5.721500 query_ms=0.337667 prepared_solves=6 logical_bytes=3891328 retained_bytes=3894320
+n=465 geometric g4→g5 uniform travel = 1.641150809s, unmodified time-delay baseline RMS=6.811236472e-4m L2rel=1.783302319e-1, 121 samples, model h_min=0.048893169m
+n=929 source_vertices=216 events=428 values=10536 direct_vs_stencil=0.000000000000e0 CQWS_vs_direct=5.421552963514e-16 direct_ms=2.706833 prepare_ms=19.684000 query_ms=0.998583 prepared_solves=6 logical_bytes=14952960 retained_bytes=14958448
+n=929 geometric g4→g5 uniform travel = 1.641150809s, unmodified time-delay baseline RMS=6.811236472e-4m L2rel=1.783302319e-1, 121 samples, model h_min=0.047933492m

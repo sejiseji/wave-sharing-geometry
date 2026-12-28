@@ -1,0 +1,19 @@
+run1: 20 timing lines and preparation sums verified
+run2: 20 timing lines and preparation sums verified
+median direct vs full/packed/fused (wall incl prep):
+1 seq1 4.66 5.368 5.468 5.318 0.868 0.852 0.876
+1 seq8 4.734 6.716 6.95 10.65 0.705 0.681 0.445
+1 seq32 5.497 11.244 13.455 26.071 0.489 0.409 0.211
+1 seek4 3.918 2.384 2.648 2.565 1.643 1.479 1.527
+1 seek32 4.251 2.372 2.733 2.971 1.792 1.555 1.431
+2 seq1 3.917 4.605 5.685 4.507 0.851 0.689 0.869
+2 seq8 4.369 6.516 6.485 9.717 0.67 0.674 0.45
+2 seq32 3.95 9.806 11.64 22.529 0.403 0.339 0.175
+2 seek4 3.776 2.348 2.534 2.645 1.608 1.49 1.427
+2 seek32 3.563 2.205 2.486 2.877 1.616 1.433 1.238
+raw direct vs shared: 6/1572864 pixels, maxchannel 9, channel mean 1.0384453667534723e-05, alpha 255 everywhere
+source visual hashes from both logged GPU runs match presently stored raw/PNG
+MP4 independently parsed: one video-only track avc1, 256x128, samples=96, timescale=600, duration=4s, fps=24, stts=[(96, 25)]
+MP4 SHA256 115d19816c339612f0647764c38f864f4480c55abb2c73bb05e43c2a490f5883
+exact independent Fraction support/compose/fused slope checks: 7280 samples, 1045 omitted zeros, 5 grids; wall negative all cases
+actual atlas geometry: full=6291456 packed=3626200 metadata=1536 pair total=9919192 omitted=666314, compact saving (atlas only, incl metadata)=42.33869%

@@ -1,0 +1,23 @@
+PASS official tree file SHA1, archive and gA numeric equality, Case A locations and amplitude ratios
+pre-wave sample count 59 input normalized max eta/d 0.03775229357798165
+reference depth speed 1.4623884572848624 g4 to g5 travel 1.6411508091741576 approx wall-reflection earliest g6 time 279.3512930967879 left-wall-reflection earliest g4 time 278.28678852330114
+PASS independent stencil n 232 gage 4 n_samples 121 RMSE_mm 0.13849522009551626 relL2% 4.18858929195622 peak_error% 1.927078521539215 peak_time_error 0.0
+PASS independent stencil n 232 gage 5 n_samples 121 RMSE_mm 0.5585871507975799 relL2% 14.624800727116142 peak_error% -7.425413074124244 peak_time_error -0.05000000000001137
+PASS independent stencil n 232 gage 6 n_samples 101 RMSE_mm 0.7441740845331436 relL2% 17.318602946056803 peak_error% 1.525643986493899 peak_time_error 0.10000000000002274
+PASS independent stencil n 465 gage 4 n_samples 121 RMSE_mm 0.1502762442450928 relL2% 4.544889470165703 peak_error% -1.3127790571408937 peak_time_error 0.05000000000001137
+PASS independent stencil n 465 gage 5 n_samples 121 RMSE_mm 0.6061190892351306 relL2% 15.86927104267955 peak_error% -10.816295861554897 peak_time_error 0.05000000000001137
+PASS independent stencil n 465 gage 6 n_samples 101 RMSE_mm 0.787041258348562 relL2% 18.316218394053184 peak_error% -2.373107079082189 peak_time_error 0.0
+PASS independent stencil n 929 gage 4 n_samples 121 RMSE_mm 0.07798008883398422 relL2% 2.3583959421166734 peak_error% -1.0453488129611732 peak_time_error 0.05000000000001137
+PASS independent stencil n 929 gage 5 n_samples 121 RMSE_mm 0.6336821677045215 relL2% 16.59092124438063 peak_error% -10.126869418256366 peak_time_error 0.05000000000001137
+PASS independent stencil n 929 gage 6 n_samples 101 RMSE_mm 0.8131791039894198 relL2% 18.924504788228443 peak_error% -2.610950186106467 peak_time_error 0.05000000000001137
+PASS independent solver vs stored nine-place CSV max absolute prediction difference 4.999162064400851e-10 summary all numeric metric delta max 4.380631968281534e-11
+grid-grid relative-to-observation norm (%) gage 4 232->465 4.463530217738061 465->929 4.442223970882801
+grid-grid relative-to-observation norm (%) gage 5 232->465 3.702984598053473 465->929 3.608529042374695
+grid-grid relative-to-observation norm (%) gage 6 232->465 3.8100023452262106 465->929 3.4419035433341674
+uniform-delay baseline g5 RMSE_mm 0.6811236472330656 relL2% 17.833023185525974
+cutoff sample near 275 magnitude mm 0.0 T0 sample magnitude mm 0.0
+PASS finite input spectrum square fraction kh< 0.2 0.6643056515425622
+PASS finite input spectrum square fraction kh< 0.3 0.8708568377578264
+PASS finite input spectrum square fraction kh< 0.5 0.9816644400466498
+PASS finite input spectrum square fraction kh< 1.0 0.9986718956045515
+PASS separate Rust same-discrete-model compared values 18456 max CQWS vs direct 5.421552963514e-16

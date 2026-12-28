@@ -1,0 +1,49 @@
+ReadVideo.swift:13:15: warning: 'tracks(withMediaType:)' was deprecated in macOS 13.0: Use loadTracks(withMediaType:) instead [#DeprecatedDeclaration]
+11 | precondition(raw.allSatisfy{$0.count==size*nf})
+12 | let av=AVURLAsset(url:video)
+13 | let tracks=av.tracks(withMediaType:.video)
+   |               `- warning: 'tracks(withMediaType:)' was deprecated in macOS 13.0: Use loadTracks(withMediaType:) instead [#DeprecatedDeclaration]
+14 | precondition(tracks.count==1 && av.tracks(withMediaType:.audio).isEmpty)
+15 | let tr=tracks[0]
+
+ReadVideo.swift:14:36: warning: 'tracks(withMediaType:)' was deprecated in macOS 13.0: Use loadTracks(withMediaType:) instead [#DeprecatedDeclaration]
+12 | let av=AVURLAsset(url:video)
+13 | let tracks=av.tracks(withMediaType:.video)
+14 | precondition(tracks.count==1 && av.tracks(withMediaType:.audio).isEmpty)
+   |                                    `- warning: 'tracks(withMediaType:)' was deprecated in macOS 13.0: Use loadTracks(withMediaType:) instead [#DeprecatedDeclaration]
+15 | let tr=tracks[0]
+16 | precondition(Int(abs(tr.naturalSize.width))==w && Int(abs(tr.naturalSize.height))==h)
+
+ReadVideo.swift:16:25: warning: 'naturalSize' was deprecated in macOS 13.0: Use load(.naturalSize) instead [#DeprecatedDeclaration]
+14 | precondition(tracks.count==1 && av.tracks(withMediaType:.audio).isEmpty)
+15 | let tr=tracks[0]
+16 | precondition(Int(abs(tr.naturalSize.width))==w && Int(abs(tr.naturalSize.height))==h)
+   |                         `- warning: 'naturalSize' was deprecated in macOS 13.0: Use load(.naturalSize) instead [#DeprecatedDeclaration]
+17 | let rd=try AVAssetReader(asset:av)
+18 | let ro=AVAssetReaderTrackOutput(track:tr,outputSettings:[kCVPixelBufferPixelFormatTypeKey as String:kCVPixelFormatType_32BGRA])
+
+ReadVideo.swift:16:62: warning: 'naturalSize' was deprecated in macOS 13.0: Use load(.naturalSize) instead [#DeprecatedDeclaration]
+14 | precondition(tracks.count==1 && av.tracks(withMediaType:.audio).isEmpty)
+15 | let tr=tracks[0]
+16 | precondition(Int(abs(tr.naturalSize.width))==w && Int(abs(tr.naturalSize.height))==h)
+   |                                                              `- warning: 'naturalSize' was deprecated in macOS 13.0: Use load(.naturalSize) instead [#DeprecatedDeclaration]
+17 | let rd=try AVAssetReader(asset:av)
+18 | let ro=AVAssetReaderTrackOutput(track:tr,outputSettings:[kCVPixelBufferPixelFormatTypeKey as String:kCVPixelFormatType_32BGRA])
+
+ReadVideo.swift:52:21: warning: 'duration' was deprecated in macOS 13.0: Use load(.duration) instead [#DeprecatedDeclaration]
+50 | }
+51 | precondition(rd.status == .completed && t==nf)
+52 | precondition(abs(av.duration.seconds-4.0)<0.05)
+   |                     `- warning: 'duration' was deprecated in macOS 13.0: Use load(.duration) instead [#DeprecatedDeclaration]
+53 | let sideDen=Double(n*n*3*nf)
+54 | let ma=Double(sum[0])/sideDen,mb=Double(sum[1])/sideDen
+
+ReadVideo.swift:56:54: warning: 'duration' was deprecated in macOS 13.0: Use load(.duration) instead [#DeprecatedDeclaration]
+54 | let ma=Double(sum[0])/sideDen,mb=Double(sum[1])/sideDen
+55 | precondition((ma+mb)/2<8)
+56 | print("Read-only decoded frames: \(t), duration \(av.duration.seconds)s, PTS grid 24fps, audio tracks 0")
+   |                                                      `- warning: 'duration' was deprecated in macOS 13.0: Use load(.duration) instead [#DeprecatedDeclaration]
+57 | print("Left source RGB MAE \(ma), right source RGB MAE \(mb), combined \((ma+mb)/2), maxchannels \(mx), worst-frame-MAE \(maxFrameMAE)")
+58 |
+
+[#DeprecatedDeclaration]: <https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration>

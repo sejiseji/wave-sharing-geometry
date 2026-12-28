@@ -46,10 +46,12 @@ def main():
             run(root/d,['python3','oracle.py'],env)
         for d,script in [('basis-factor','basis.py'),('dynamic-peer','check.py'),('complex-peer','check.py'),('block-stream-peer','check-block.py')]:
             run(root/d,['python3',script],env)
-        for d in ['complex-response','block-state','modal-factor','modal-peer','visual-encoding']:
+        for d in ['complex-response','block-state','modal-factor','modal-peer','visual-encoding','holography-scalar','render-quantization']:
             run(root/d,['cargo','run','--release','--offline','--locked'],env)
         run(root/'visual-encoding',['python3','compare.py'],env)
         run(root/'visual-encoding-peer',['python3','check.py'],env)
+        run(root/'holography-peer',['python3','check.py'],env)
+        run(root/'render-quantization',['python3','analyze.py'],env)
         print(f'PASS {CHECKS} offline steps; no GPU, Swift, actual physical observations or third-party peer certification included.')
 if __name__=='__main__':
     main()

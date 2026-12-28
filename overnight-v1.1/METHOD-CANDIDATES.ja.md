@@ -15,8 +15,9 @@
 |MFWS-010|モード因子波共有 / Modal-Factor Wave Sharing|固定均一周期、DFT対角化で任意時刻復号。独立数学・端点・checkpoint比較|
 |RAWS-A01|応答アトラス波共有 / Response-Atlas Wave Sharing|映像適用プロファイル。Metal波紋アトラスで因果支持・平行移動共有|
 |GEWS-A02|生成イベント波共有 / Generative-Event Wave Sharing|映像適用プロファイル。固定生成モデル/イベントpacketと残差で再生|
+|HDWS-A03|ホログラム回折波共有 / Holographic Diffraction Wave Sharing|映像・光学適用プロファイル。固定複素回折のPSF共有・FFT比較、非局所支持反例。|
 |TVCS-OP06|時変因果支持 / Time-Varying Causal Support|補助演算。β=0の既知時変辺順序で安全な時刻依存支持。見かけの到達/実振幅と区別|
 
 CQWS以外の候補はv1.0未統合・未承認。実装統合、適用契約、反証、数学、独立参照、時間・容量実測、先行資料・再現の整備を個別に判断。既知技術の組合せを新しい物理原理とは表現しない。
 
-RAWS/GEWSは応答共有の映像向け適用プロファイルであり、新しい数理演算を独立に発明したと主張する識別子ではない。[採否プロトコル](METHOD-SELECTION.ja.md)。
+RAWS/GEWS/HDWSは応答共有の映像向け適用プロファイルであり、新しい数理演算を独立に発明したと主張する識別子ではない。[採否プロトコル](METHOD-SELECTION.ja.md)。
