@@ -1,0 +1,7 @@
+PASS 64 distance/closed-component certificates; 3 weighted automorphisms, noncommuting generators
+PASS {'H': 2, 'beta': '0', 'rho': 1, 'pairs': 64, 'unique_classes': 8, 'direct_coefficients': 128, 'saved_coefficients': 7, 'exact_zero_prefix_entries': 98, 'all_pair_time_checks': 128, 'all_event_observation_checks': 16, 'stability_margin': '17/5'}
+PASS {'H': 10, 'beta': '0', 'rho': 1, 'pairs': 64, 'unique_classes': 8, 'direct_coefficients': 640, 'saved_coefficients': 62, 'exact_zero_prefix_entries': 296, 'all_pair_time_checks': 640, 'all_event_observation_checks': 80, 'stability_margin': '17/5'}
+PASS {'H': 2, 'beta': '1/4', 'rho': 2, 'pairs': 64, 'unique_classes': 8, 'direct_coefficients': 128, 'saved_coefficients': 8, 'exact_zero_prefix_entries': 86, 'all_pair_time_checks': 128, 'all_event_observation_checks': 16, 'stability_margin': '331/100'}
+PASS {'H': 10, 'beta': '1/4', 'rho': 2, 'pairs': 64, 'unique_classes': 8, 'direct_coefficients': 640, 'saved_coefficients': 64, 'exact_zero_prefix_entries': 278, 'all_pair_time_checks': 640, 'all_event_observation_checks': 80, 'stability_margin': '331/100'}
+PASS exact uniform conversion A=4/25, beta_old=1/40, beta_new=125/128
+PASS broken weight rejects rotation/reflection; untouched component swap and reciprocity remain valid

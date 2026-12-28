@@ -1,0 +1,28 @@
+    Finished `release` profile [optimized] target(s) in 0.00s
+     Running `target/release/wave-sharing-weighted-review`
+fixture,mirror,CFL_upper,full_solves,shared_solves,full_wave_B,shared_wave_B,zero_samples,pair_err,output_err,output_peak,direct_ms,dense_ms,shared_ms,query_ms
+layered,true,1.760000,8,2,46080,15552,1872,8.326672685e-17,1.162264729e-16,5.449082694e-2,3.6294,22.1528,4.6706,0.0284
+layered,true,1.760000,8,2,46080,15552,1872,8.326672685e-17,1.162264729e-16,5.449082694e-2,2.2084,16.1783,3.7708,0.0240
+layered,true,1.760000,8,2,46080,15552,1872,8.326672685e-17,1.162264729e-16,5.449082694e-2,1.8303,14.0992,3.4505,0.0203
+energy layered relative_drift=3.658e-14
+layered_dispersive,true,2.844160,8,2,46080,19264,944,6.938893904e-17,1.179611964e-16,7.490332568e-2,3.0135,22.4580,5.4814,0.0209
+layered_dispersive,true,2.844160,8,2,46080,19264,944,6.938893904e-17,1.179611964e-16,7.490332568e-2,2.6424,21.3373,5.3788,0.0220
+layered_dispersive,true,2.844160,8,2,46080,19264,944,6.938893904e-17,1.179611964e-16,7.490332568e-2,2.6488,21.5449,5.3950,0.0214
+energy layered_dispersive relative_drift=3.486e-14
+asymmetric,false,1.760000,8,4,46080,31104,1872,8.673617380e-17,1.387778781e-16,5.812527054e-2,1.5709,11.7233,6.0288,0.0191
+asymmetric,false,1.760000,8,4,46080,31104,1872,8.673617380e-17,1.387778781e-16,5.812527054e-2,1.4350,11.5279,5.9882,0.0189
+asymmetric,false,1.760000,8,4,46080,31104,1872,8.673617380e-17,1.387778781e-16,5.812527054e-2,1.4451,11.8596,5.9341,0.0199
+energy asymmetric relative_drift=3.152e-14
+closed,true,2.844160,8,0,46080,0,5760,0.000000000e0,0.000000000e0,0.000000000e0,2.5850,21.1604,0.0198,0.0033
+closed,true,2.844160,8,0,46080,0,5760,0.000000000e0,0.000000000e0,0.000000000e0,2.6198,21.2761,0.0200,0.0027
+closed,true,2.844160,8,0,46080,0,5760,0.000000000e0,0.000000000e0,0.000000000e0,2.6735,21.4331,0.0297,0.0037
+energy closed relative_drift=3.475e-14
+mode gamma=0 k=2 omega=0.033061485 maxerror=4.668e-14
+mode gamma=0 k=19 omega=0.307355108 maxerror=1.152e-14
+mode gamma=0 k=37 omega=0.561209549 maxerror=3.064e-14
+mode gamma=0.35 k=2 omega=0.033067809 maxerror=4.097e-14
+mode gamma=0.35 k=19 omega=0.312396405 maxerror=1.676e-14
+mode gamma=0.35 k=37 omega=0.591433145 maxerror=2.592e-14
+interface early_difference=0.000e0 later_scattering_difference=3.442e-2 transmitted_peak=2.167e-1
+slit off_axis_peak=6.269e-2 closed_wall_peak=0.000e0
+negative asymmetric_edge and failed_CFL correctly rejected

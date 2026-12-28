@@ -1,0 +1,29 @@
+   Compiling wsg-policy-stress v0.5.0 ($HOME/research/wave-sharing-geometry/review-v0.5-policy-stress)
+    Finished `release` profile [optimized] target(s) in 0.78s
+     Running unittests src/main.rs (target/release/build/wsg-policy-stress/3a90e0baf919df0f/out/wsg_policy_stress-3a90e0baf919df0f)
+
+running 14 tests
+test tests::radius ... ok
+test v05_tests::checked_sizes ... ok
+test policy_tests::zero_contract ... ok
+test independent_stress::h1_overlaps_and_extreme_events ... ok
+test tests::blocked ... ok
+test tests::gates ... ok
+test v05_tests::finite_gain_overflow_is_rejected ... ok
+test independent_stress::gate_and_zero_boundaries ... ok
+budget=0, retained_logical=0, strategy=Direct
+budget=1, retained_logical=0, strategy=Direct
+test policy_tests::budget_and_contract ... ok
+test tests::unsorted ... ok
+budget=8007, retained_logical=0, strategy=Direct
+budget=8008, retained_logical=8008, strategy=Cache(Both, Suffix)
+test v05_tests::plan_reuse_equivalence ... ok
+budget=8009, retained_logical=8008, strategy=Cache(Both, Suffix)
+budget=18446744073709551615, retained_logical=8008, strategy=Cache(Both, Suffix)
+test independent_stress::exact_budget_bound_and_input ... ok
+test tests::invariance ... ok
+seed=0xc2b7841129122026 cases=40 comparisons=184 allowed_representation_counts=[80, 12, 44, 8] selected_cache_cases=18 negative_contract_or_gate=536 nonzero_reference_samples=935 max_abs_diff=2.220446049250313e-15
+test independent_stress::randomized_finite_contract ... ok
+
+test result: ok. 14 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.21s
+

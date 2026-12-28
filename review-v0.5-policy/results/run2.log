@@ -1,0 +1,3 @@
+    Finished `release` profile [optimized] target(s) in 0.00s
+     Running `target/release/wsg-policy-review`
+PASS v0.4/v0.5 same decisions, budget and numeric outputs (8 cases × 5 repetitions)

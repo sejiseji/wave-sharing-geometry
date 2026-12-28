@@ -1,15 +1,82 @@
-# Wave-Sharing Geometry (WSG) / 波共有幾何
+# Wave-Sharing Geometry (WSG)
+**Causal-Quotient Wave Sharing (CQWS), v0.5 research review. Private, not yet publicly licensed.**  
+[日本語](README.ja.md)
 
-**Private research record. Not yet licensed for public distribution.**
+## 1. Purpose
+WSG is a research framework for repeated observations of finite, fixed, linear discrete wave models. CQWS combines known principles: impulse-response equivalence under verified symmetries and reciprocity, and removal of provably zero time samples based on causal support. We investigate whether fewer forward solves and fewer stored coefficients can retain the same discrete-model output. This is not a new physical law, a claim of mathematical novelty, universal acceleration, patentability, or operational disaster forecasting.
 
-A finite, linear discrete-wave computational framework exploring equivalence of impulse responses and exact causal support restriction. The implementation under study is named **Causal-Quotient Wave Sharing (CQWS)**.
+The originating concept and project direction are credited to Sage (sejiseji). AI-assisted formulation, implementation and verification are documented in [ORIGIN.ja.md](ORIGIN.ja.md). We respect and cite prior research.
 
-This repository preserves successive verified experimental snapshots and their raw measurement evidence. It is not a disaster prediction system, a claim of general novelty, or an assertion of patentability.
-- [v0.1 foundations](prototype-v0.1/README.ja.md)
-- [v0.2 diffraction](prototype-v0.2-diffraction/README.ja.md)
-- [v0.3 response equivalence](prototype-v0.3-sharing-optimization/README.ja.md)
-- [v0.3b causal support](prototype-v0.3b-causal-support/README.ja.md)
-- [v0.4 CQWS composition and conditional selection](prototype-v0.4-composed-support/README.ja.md)
-- [Private release and IP review](prototype-v0.4-composed-support/PRIVATE-REVIEW.ja.md)
+## 2. Common foundations and observation contract
+Let G=(V,E,w) be a finite undirected graph with nonnegative symmetric edge weights w(x,y)=w(y,x), zero on absent edges. Define the weighted graph Laplacian Lf(x)=Σ_y w(x,y)(f(y)−f(x)). Let β≥0, B=−L+βL², Q=2I−B. The fully discrete recurrence is u[t+1]=Qu[t]−u[t−1]+f[t+1]. A unit impulse is injected at t=0 with zero earlier states. Set R₀=I, R₁=Q, Rₜ₊₂=QRₜ₊₁−Rₜ and K(s,r,t)=⟨e_r,Rₜe_s⟩ for t≥0 (zero for t<0). Sources, receivers, horizon H>0, operator, boundary, excitation and readout are fixed.
 
-The first Git commit archives work completed in the preceding research session. It does not represent a retroactively dated invention, and Git timestamps alone do not establish patent priority. Public release and licensing require a separate decision.
+A weighted graph automorphism M preserves edges and weights, so Q commutes with M and K(Ms,Mr,t)=K(s,r,t). Reciprocity K(s,r,t)=K(r,s,t) holds under self-adjointness and matching excitation/readout; it is not assumed for arbitrary discretizations. Use only equivalences whose prerequisites are verified.
+
+Let d_G(s,r) be the shortest hop distance over positive-weight edges (∞ if disconnected), the stencil-radius upper bound ρ=1 for β=0 and ρ=2 for β>0, and a_H(s,r)=min(H,ceil(d_G(s,r)/ρ)); set a_H=H for disconnected pairs. Locality guarantees K(s,r,t)=0 for 0≤t<a_H. This is a lower bound on discrete support, **not** physical arrival time or an amplitude threshold.
+
+Let q(p) represent pair p=(s,r) under verified symmetries/reciprocity. These preserve response and distance. Store each representative's a_H and coefficients for a_H≤t<H; decode missing samples as zero. Quotient and support restriction commute in the ideal mathematical model. For independent events with source s_e, nonnegative integer delay d_e and gain g_e, Y(r,t)=Σ_e g_e K(s_e,r,t−d_e). Shared responses do not synchronize independent physical sources. Floating-point calculations may differ by rounding.
+
+With Λ=2 max_x Σ_y w(x,y), Λ+βΛ²<4 is a sufficient spectral condition for oscillatory nonzero homogeneous modes. It does not guarantee bounded amplitudes for arbitrary excitation or indefinite duration. A nonuniform diagonal multiplier of an unweighted Laplacian is a different model; reciprocity must be verified.
+
+## 3. Common operation system
+At the mathematical-contract level (not all operations are implemented):
+- Restrict fixed contracts to subsets of observation pairs or a shorter horizon.
+- Refine (split) response classes; merge only under valid equivalence and support conditions.
+- Remove strict initial zeros; skip disconnected or horizon-inactive representatives; decode delayed, scaled responses by linear superposition.
+
+## 4. Method catalog
+[CQWS-001](METHOD-CATALOG.md) is the first registered method. Other operations or algorithms can be appended as separate records without changing the common contract; no additional method is claimed as verified.
+
+- Estimate total time P+Nq×Qtime (precomputation plus expected query count times query cost) to select direct simulation, dense cache, support restriction, quotient, or their composition under a logical cache-byte budget. This is heuristic, not an optimality guarantee.
+
+Logical bytes count stored coefficients and indices, not peak RAM, shared medium, allocator, scratch arrays or output. A cache contract is process-local and invalidated by changes to model, points or horizon. Nonfinite observations are invalid; the v0.5 policy prototype rejects them (v0.4 does not). Extreme finite input can produce different success/error outcomes between floating-point algorithms because intermediate arithmetic differs; equivalence claims are limited to the tested normal ranges. Persistent caches and arbitrary time-varying media are not implemented.
+
+## 5. Verified scope and evidence
+Separate research experiments, not one production solver. v0.4: 104×80 grid, 32 sources × 8 receivers, H=180; two processes × five measurements. Symmetric case: 32→4 forward solves, median precomputation 78.16→9.94 ms, stored waveform 368.640→112.128 kB plus indices. H=60: 122.880→1.832 kB plus 6.176 kB indices. All-disconnected cases require no solve. Full-field output favored direct calculation. Maximum observed absolute error across these cases was below 1.70×10⁻¹⁵.
+
+v0.5 independent reviews:
+- Lean 4: 44 general theorem declarations, 14 finite-example declarations and 3 decided examples, no sorryAx. Exact integer/algebraic conditions, not formal verification of Rust or IEEE-754.
+- Weighted 76×48 graph, 8 sources × 4 receivers, 180 steps. Symmetric heterogeneous case: 8→2 solves, 46,080→15,552 waveform bytes; asymmetric: 8→4 solves with reciprocity only. Maximum observation error ≤1.39×10⁻¹⁶ in tested cases. Reflection, transmission, off-axis diffraction and discrete dispersion were tested in the model, not against real-world data.
+- Independent dense rational-matrix reference: 2,688 Rust values, 770 strict zero prefixes/disconnected samples, maximum absolute error ≈1.15×10⁻¹⁵.
+- Policy review: 10 Rust tests; 8 conditions × 5 repetitions × 2 processes. In run 2 (median of five repetitions), for 20 queries at H=60, end-to-end time 5.671→5.009 ms. A single direct query slowed (2.411→2.548 ms). Run 1 was 5.610→5.274 ms and 2.433→2.505 ms, respectively. Logical cache 8,008 B corresponded to 12,176 B of owned reserved storage, excluding allocator, scratch, shared model and outputs.
+
+- Additional 1D homogeneous wave convergence test (β=0 only): at fixed physical time, Neumann boundary L2 error 9.225×10⁻⁴→1.423×10⁻⁵ and periodic boundary 2.268×10⁻³→2.826×10⁻⁵ from N=32→256, with near-second-order convergence on fine grids. This is not validation of heterogeneous/dispersive/hazard models.
+
+- Further independent rational audit: 8-vertex weighted graph, 3 automorphisms, 64 distance/component certificates, 1,536 coefficients and 192 event observations matched exactly; 758 provable zero prefix entries. Randomized/boundary stress: 15 Rust tests, fixed-seed 40 cases, 184 valid comparisons, 536 gate/contract rejections, maximum absolute error 2.22×10⁻¹⁵. Extreme finite gains can cause method-dependent rejection; no universal IEEE-754 equivalence is claimed.
+
+Measurements on Apple M4 Pro; no universal speedup or hardware RAM bound.
+
+## 6. Research applications and limits
+See [research directions](APPLICATIONS.ja.md) (Japanese).
+Public-benefit research, especially disaster risk reduction, is a priority. These are research questions, not authorizations for safety-critical use.
+- **Seismic waves:** repeated source scenarios or inversion at fixed stations. Compare with established Green-function databases; validate vector/elastic models, heterogeneous media, boundaries and real observations.
+- **Tsunamis and water waves:** repeated far-field linear scenarios at fixed offshore/tide-gauge points. Compare with existing tsunami response databases. Nonlinear inundation, breaking waves, bottom friction, moving shorelines and real bathymetry need separate validation. **Not for earthquake prediction, tsunami warning, evacuation or emergency decisions.**
+- **Acoustics/VR:** fixed room impulse responses and sparse listener observations. Compare existing reciprocal acoustic propagation; validate 3D, absorption, directionality, dynamic geometry and psychoacoustics.
+- **Optics:** fixed optical systems, diffraction, repeated complex-amplitude responses and microscopy. Green-dyadic and transmission-matrix reuse already exists. Vector Maxwell equations, polarization, boundaries and dispersion require distinct validation. Superpose complex fields before obtaining intensity. Steady frequency-domain Green functions have no direct time-prefix removal without a time-domain model.
+
+## 7. Related work
+Examples of primary research, not an exhaustive novelty/patent search:
+- [Hammond et al. (2011)](https://arxiv.org/abs/0912.3848): locality of powers of graph Laplacians.
+- [Raghuvanshi et al. (2010)](https://doi.org/10.1145/1778765.1778805) and [Raghuvanshi & Snyder (2014)](https://www.microsoft.com/en-us/research/publication/parametric-wave-field-coding-precomputed-sound-propagation/): acoustic precomputation, reciprocity and compression.
+- [Source location (2016)](https://doi.org/10.1002/2016JB012814), [OpenSWPC (2017)](https://doi.org/10.1186/s40623-017-0687-2), [Instaseis (2015)](https://doi.org/10.5194/se-6-701-2015), [Pyrocko GF (2019)](https://doi.org/10.5194/se-10-1921-2019): reciprocal/reusable seismic wave responses.
+- NOAA [Propagation Database](https://nctr.pmel.noaa.gov/propagation-database.html), [Shimozono (2021)](https://doi.org/10.5194/nhess-21-2093-2021), [Androsov et al. (2024)](https://doi.org/10.5194/nhess-24-1635-2024): tsunami response methods, nonlinear limitations.
+- [pyGDM (2018)](https://arxiv.org/abs/1802.04071), [Popoff et al. (2010)](https://arxiv.org/abs/0910.5436): optical propagator and transmission-matrix reuse.
+
+The contribution under investigation is the engineering composition of checked equivalences, causal support and conditional resource selection, with reproducible counterexamples and benchmarks. Prior techniques themselves are not claimed as inventions of WSG.
+
+## 8. Reproduce
+Rust 1.101.0, Lean 4.19.0, Python 3, standard library only. Run within each subdirectory:
+- prototype-v0.4-composed-support: cargo test --offline; cargo run --release --offline; cargo run --release --offline -- --policy.
+- review-v0.5-math: lean -o GraphFoundations.olean GraphFoundations.lean; LEAN_PATH=. lean FiniteExample.lean.
+- review-v0.5-physics: cargo run --release --offline.
+- review-v0.5-policy: cargo test --offline; cargo run --release --offline.
+- review-v0.5-oracle: cargo run --release --offline > results/rust.tsv; python3 oracle.py.
+
+- review-v0.5-convergence: cargo run --release --offline.
+- review-v0.5-definition-audit: python3 audit_weighted.py.
+- review-v0.5-policy-stress: cargo test --offline.
+
+See [full definition](review-v0.5-definition/DEFINITION.ja.md), [physics review](review-v0.5-physics/README.ja.md), [mathematics review](review-v0.5-math/README.ja.md), [policy audit](review-v0.5-policy/AUDIT.ja.md).
+
+## 9. Release status
+Private research record. No public license has been granted. No disaster-management authorization, endorsement, validation on real hazard data, or patentability claim. Language selection is informed by international research cooperation, not by any partnership or endorsement of WSG by the cited institutions.

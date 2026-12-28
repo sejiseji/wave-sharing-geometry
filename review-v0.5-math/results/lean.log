@@ -1,0 +1,27 @@
+Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+'GraphWave.walk_auto_iff' does not depend on any axioms
+'GraphWave.shortest_auto_iff' does not depend on any axioms
+'GraphWave.stencil_local' depends on axioms: [propext]
+'GraphWave.spatialOp_local2' depends on axioms: [propext]
+'GraphWave.impulse_zero_unreachable' depends on axioms: [propext, Quot.sound]
+'GraphWave.lower_bound_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphWave.response_auto' depends on axioms: [propext, Quot.sound]
+'GraphWave.equiv_response' depends on axioms: [propext, Quot.sound]
+'GraphWave.cutoff_unique' depends on axioms: [propext, Quot.sound]
+'GraphWave.cutoff_transport' depends on axioms: [propext]
+'GraphWave.representative_suffix_exact' depends on axioms: [propext, Quot.sound]
+'GraphWave.cutoff_orbit_equal' depends on axioms: [propext, Quot.sound]
+'GraphWave.shifted_representative_exact' depends on axioms: [propext, Quot.sound]
+'GraphWave.zero_events_disconnected' depends on axioms: [propext, Quot.sound]
+'GraphWave.rowRead_perm' depends on axioms: [propext, Quot.sound]
+'GraphWave.certify_rows' depends on axioms: [propext, Quot.sound]
+'GraphWave.certify_spatialOp' depends on axioms: [Quot.sound]
+'GraphWave.shortest_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphWave.cutoff_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphWave.shortest_from_label' depends on axioms: [propext, Quot.sound]
+'GraphWave.disconnected_from_closed' does not depend on any axioms
+'Cycle4.all_time_same' depends on axioms: [propext, Quot.sound]
+'Cycle4.example_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS: GraphFoundations and FiniteExample
+44 generic theorem declarations; 14 finite example theorem declarations; 3 decided examples
+PASS: no sorryAx
