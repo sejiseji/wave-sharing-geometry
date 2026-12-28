@@ -1,0 +1,4 @@
+PASS seed=20261229 graphs=24 {'all_pair_time_checks': 4283, 'requested_pair_time_checks': 1590, 'event_observation_checks': 380, 'zero_prefix_checks': 1882, 'distance_certificates': 1020, 'representatives': 195}
+PASS malformed distance certificate, duplicate permutation, split/merge and horizon counts: 24 each
+PASS exact integer/rational arithmetic; no claim of Rust execution, Float64 bitwise identity, or physical fidelity
+fixtures=fixtures.json

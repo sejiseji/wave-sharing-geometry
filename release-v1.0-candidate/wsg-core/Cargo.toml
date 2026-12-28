@@ -1,0 +1,12 @@
+[package]
+name = "wsg-core"
+version = "1.0.0-rc.1"
+publish = false
+edition = "2021"
+rust-version = "1.86"
+description = "Fixed finite scalar wave response sharing and certified causal support"
+[lib]
+name = "wsg_core"
+path = "src/lib.rs"
+[profile.release]
+opt-level = 3

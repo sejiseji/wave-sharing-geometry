@@ -1,0 +1,23 @@
+   Compiling wsg-core v1.0.0-rc.1 ($HOME/research/wave-sharing-geometry/release-v1.0-candidate/wsg-core)
+   Compiling wsg-qa-security v1.0.0 ($HOME/research/wave-sharing-geometry/release-v1.0-candidate/qa-security)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.24s
+     Running tests/boundary.rs (target/debug/build/wsg-qa-security/8c4945666633477a/out/boundary-8c4945666633477a)
+
+running 8 tests
+Direct selected Direct extreme result Err(NonFiniteResponse)
+Dense selected Dense extreme result Ok([0.0, 2.2471164185778946e307, 8.426686569667105e307])
+Support selected Support extreme result Ok([0.0, 2.2471164185778946e307, 8.426686569667105e307])
+Quotient selected Quotient extreme result Ok([0.0, 2.2471164185778946e307, 8.426686569667105e307])
+Composed selected Composed extreme result Ok([0.0, 2.2471164185778946e307, 8.426686569667105e307])
+test rejects_graph_boundaries ... ok
+test contract_and_stale_identity_across_modes ... ok
+Auto selected Direct extreme result Err(NonFiniteResponse)
+test extreme_gain_contract_and_recovery ... ok
+test exact_budget_and_workspace ... ok
+test checked_configuration_without_large_allocations ... ok
+test generator_validation_applies_all_modes ... ok
+test combinatorial_work_limits_without_large_calculation ... ok
+test suffix_row_scan_limit_and_auto_query_model ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.07s
+

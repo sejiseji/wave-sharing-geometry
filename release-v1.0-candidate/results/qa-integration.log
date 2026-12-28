@@ -1,0 +1,31 @@
+   Compiling wsg-core v1.0.0-rc.1 ($HOME/research/wave-sharing-geometry/release-v1.0-candidate/wsg-core)
+   Compiling wsg-release-qa v1.0.0 ($HOME/research/wave-sharing-geometry/release-v1.0-candidate/qa)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.34s
+     Running unittests src/lib.rs (target/debug/build/wsg-release-qa/0586dd13250abdea/out/wsg_release_qa-0586dd13250abdea)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/acceptance.rs (target/debug/build/wsg-release-qa/c6c1bbbe672e53aa/out/acceptance-c6c1bbbe672e53aa)
+
+running 9 tests
+test invalid_graph_and_automorphism ... ok
+test zero_strategy_and_exact_support ... ok
+test logical_budget_boundary ... ok
+test extreme_finite_gains_are_rejected ... ok
+test invalid_inputs_and_stale_contract ... ok
+test cyclic_generator_closure ... ok
+test resource_contract_and_group_limits ... ok
+test exact_rational_multi_strategy ... ok
+7680 seeded differential observations
+test seeded_small_graph_differential ... ok
+
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+   Doc-tests wsg_release_qa
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

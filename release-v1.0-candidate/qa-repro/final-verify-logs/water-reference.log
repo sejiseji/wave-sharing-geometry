@@ -1,0 +1,8 @@
+   Compiling wsg-water-benchmark v0.7.0 ($SOURCE/wsg-water-benchmark)
+    Finished `release` profile [optimized] target(s) in 0.27s
+     Running `$TARGET/release/wsg-water-benchmark`
+terrain,cfl_bound,mirror,sources,receivers,scenarios,peak_synthetic_height_m
+Flat,0.769104000,true,16,4,8,6.157235123599e-4
+Bay,0.769104000,true,16,4,8,7.454802411690e-5
+Asymmetric,0.769104000,false,16,4,8,7.474238615517e-5
+Closed,0.769104000,true,16,4,8,0.000000000000e0

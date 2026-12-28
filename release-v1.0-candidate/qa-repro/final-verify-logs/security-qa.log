@@ -1,0 +1,16 @@
+   Compiling wsg-qa-security v1.0.0 ($SOURCE/qa-security)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.13s
+     Running tests/boundary.rs ($TARGET/debug/build/wsg-qa-security/00d63288a1fcb3d5/out/boundary-00d63288a1fcb3d5)
+
+running 8 tests
+test rejects_graph_boundaries ... ok
+test extreme_gain_contract_and_recovery ... ok
+test contract_and_stale_identity_across_modes ... ok
+test exact_budget_and_workspace ... ok
+test checked_configuration_without_large_allocations ... ok
+test generator_validation_applies_all_modes ... ok
+test combinatorial_work_limits_without_large_calculation ... ok
+test suffix_row_scan_limit_and_auto_query_model ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.07s
+

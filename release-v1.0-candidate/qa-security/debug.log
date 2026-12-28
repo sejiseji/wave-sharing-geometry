@@ -1,0 +1,22 @@
+     Locking 1 package to highest compatible version
+   Compiling wsg-core v1.0.0-rc.1 ($HOME/research/wave-sharing-geometry/release-v1.0-candidate/wsg-core)
+   Compiling wsg-qa-security v1.0.0 ($HOME/research/wave-sharing-geometry/release-v1.0-candidate/qa-security)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.32s
+     Running tests/boundary.rs (target/debug/build/wsg-qa-security/8c4945666633477a/out/boundary-8c4945666633477a)
+
+running 6 tests
+Direct selected Direct extreme result Err(NonFiniteResponse)
+Dense selected Dense extreme result Ok([0.0, 2.2471164185778946e307, 8.426686569667105e307])
+test rejects_graph_boundaries ... ok
+Support selected Support extreme result Ok([0.0, 2.2471164185778946e307, 8.426686569667105e307])
+test contract_and_stale_identity_across_modes ... ok
+Quotient selected Quotient extreme result Ok([0.0, 2.2471164185778946e307, 8.426686569667105e307])
+Composed selected Composed extreme result Ok([0.0, 2.2471164185778946e307, 8.426686569667105e307])
+Auto selected Support extreme result Ok([0.0, 2.2471164185778946e307, 8.426686569667105e307])
+test checked_configuration_without_large_allocations ... ok
+test exact_budget_and_workspace ... ok
+test extreme_gain_contract_and_recovery ... ok
+test generator_validation_applies_all_modes ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

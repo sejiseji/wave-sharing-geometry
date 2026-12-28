@@ -1,4 +1,6 @@
 # Wave-Sharing Geometry (WSG)
+
+**Latest: [WSG v1.0 private release candidate](release-v1.0-candidate/README.md)** — integrated Rust core, artificial water-wave benchmark, independent 55-test/15-step verification, 78 Lean theorem declarations, bilingual documentation. The original v0.5 review follows. Private; publication/license undecided.
 **Causal-Quotient Wave Sharing (CQWS), v0.5 research review. Private, not yet publicly licensed.**  
 [日本語](README.ja.md)
 

@@ -1,0 +1,30 @@
+   Compiling wsg-core v1.0.0-rc.1 ($SOURCE/wsg-core)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.37s
+     Running unittests src/lib.rs ($TARGET/debug/build/wsg-core/e3144dc005991865/out/wsg_core-e3144dc005991865)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/core.rs ($TARGET/debug/build/wsg-core/220d3983bbc57299/out/core-220d3983bbc57299)
+
+running 10 tests
+test invalid_graph_and_stability ... ok
+test stale_and_input_rejections ... ok
+test finite_gain_overflow_and_strategy_limit ... ok
+test time_major_contract ... ok
+test invalid_automorphism_and_weighted_mirror ... ok
+test support_and_zero_boundary ... ok
+test budget_boundary_and_retained_stats ... ok
+test group_closure_orbits_and_unequal_sets ... ok
+test seeded_independent_dense_matrix_reference ... ok
+test combinatorial_limits_without_large_execution ... ok
+
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.08s
+
+   Doc-tests wsg_core
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

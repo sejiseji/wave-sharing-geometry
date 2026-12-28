@@ -1,0 +1,13 @@
+'WaveSharingRelease.generated_equivalence' does not depend on any axioms
+'WaveSharingRelease.representative_bounds_equal' depends on axioms: [propext, Quot.sound]
+'WaveSharingRelease.representative_equal_only_if_same' does not depend on any axioms
+'WaveSharingRelease.decode_exact' depends on axioms: [propext, Quot.sound]
+'WaveSharingRelease.decodeEvent_exact' depends on axioms: [propext, Quot.sound]
+'WaveSharingRelease.split_does_not_reduce_coefficients' depends on axioms: [propext, Quot.sound]
+'WaveSharingRelease.temporal_restriction_coefficients' depends on axioms: [propext, Quot.sound]
+'WaveSharingRelease.class_restriction_coefficients' depends on axioms: [propext, Quot.sound]
+'WaveSharingRelease.coefficient_bytes_split' depends on axioms: [propext, Quot.sound]
+'WaveSharingRelease.decode_unallowed' depends on axioms: [propext]
+'WaveSharingRelease.sumDecoded_exact' depends on axioms: [propext, Quot.sound]
+'WaveSharingRelease.decodeObservation_outside' depends on axioms: [propext, Quot.sound]
+'WaveSharingRelease.decodeObservation_exact' depends on axioms: [propext, Quot.sound]

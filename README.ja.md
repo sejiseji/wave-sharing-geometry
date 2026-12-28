@@ -1,4 +1,6 @@
 # 波共有幾何 (Wave-Sharing Geometry, WSG)
+
+**最新版：[WSG v1.0 非公開配布候補](release-v1.0-candidate/README.ja.md)** — 統合Rust API、人工水波比較、独立55テスト・15工程、Lean78定理、日英資料を収録。以下はv0.5の検証記録。公開・ライセンス未決定。
 **因果商波共有 (Causal-Quotient Wave Sharing, CQWS) v0.5 研究査読版。非公開・公開ライセンス未設定。**  
 [English](README.md)
 

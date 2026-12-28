@@ -1,0 +1,9 @@
+   Compiling wsg-quickstart v1.0.0-rc.1 ($SOURCE/quickstart)
+    Finished `release` profile [optimized] target(s) in 0.16s
+     Running `$TARGET/release/hide_and_seek open`
+Fictional signal puzzle — open passage; sparse listener points
+listener	peak_signal	first_game_detection_tick
+(12, 4)	0.42576587	24
+(12, 2)	0.48745326	26
+(3, 5)	0.93518096	2
+verified direct comparison and stale-door rejection; max_error=1.5543e-15

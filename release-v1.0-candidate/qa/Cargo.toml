@@ -1,0 +1,8 @@
+[package]
+name = "wsg-release-qa"
+version = "1.0.0"
+edition = "2021"
+publish = false
+
+[dev-dependencies]
+wsg-core = { path = "../wsg-core" }

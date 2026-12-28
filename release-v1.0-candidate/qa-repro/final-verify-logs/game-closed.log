@@ -1,0 +1,8 @@
+    Finished `release` profile [optimized] target(s) in 0.00s
+     Running `$TARGET/release/hide_and_seek closed`
+Fictional signal puzzle — closed passage; sparse listener points
+listener	peak_signal	first_game_detection_tick
+(12, 4)	0.00000000	none
+(12, 2)	0.00000000	none
+(3, 5)	1.22342067	2
+verified direct comparison and stale-door rejection; max_error=8.8818e-16
