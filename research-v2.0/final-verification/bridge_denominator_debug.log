@@ -1,0 +1,10 @@
+   Compiling wsg_dynamic_observation v0.6.0 (<STAGING>/runtime)
+   Compiling wsg_exact_bounded_bridge v0.1.0 (<STAGING>/bridge-copy)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.51s
+     Running tests/bridge_denominator.rs (target/debug/build/wsg_exact_bounded_bridge/43f4cedb607c6161/out/bridge_denominator-43f4cedb607c6161)
+
+running 1 test
+test hidden_denominator_growth_refuses_native_restoration_atomically ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

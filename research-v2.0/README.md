@@ -1,0 +1,5 @@
+# Wave Sharing Geometry v2.0 — finite-model research edition
+
+WSG studies when computations for specified observations of a fixed discrete linear model can be shared, retained, reconstructed, or approximated with certified error. It is not a new physical wave law. This research package includes Rust prototypes, Lean 4.19 abstract proofs, independent oracles, counterexamples, and reproducible limited synthetic benchmarks.
+
+Read [Japanese specification](README.ja.md), [semantic contracts](docs/SEMANTIC-CONTRACTS.ja.md), individual crate READMEs, and independent review reports. Offline verification: run `./verify-v2.sh` with Rust/Cargo, Lean 4.19 and Python 3 in PATH. Published as an additive research edition on December 29, 2026; the v1 research candidate is preserved. Original code, documentation and synthetic examples are [MIT licensed](../LICENSE), subject to [the project notice](../NOTICE.md). Independent reviews are AI-assisted checks, not external expert peer review or institutional endorsement. This candidate does not establish real-time deadlines, peak memory caps, empirical physical fidelity, arbitrary future dynamics, or universal speedup.

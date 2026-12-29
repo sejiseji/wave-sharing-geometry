@@ -1,0 +1,29 @@
+   Compiling wsg_dynamic_observation v0.6.0 (<STAGING>/runtime)
+   Compiling wsg_recovery_coordinator v0.1.0 (<STAGING>/coordinator)
+    Finished `release` profile [optimized] target(s) in 1.20s
+     Running unittests src/lib.rs (target/release/build/wsg_recovery_coordinator/9cbb887b707c6e6f/out/wsg_recovery_coordinator-9cbb887b707c6e6f)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/resource.rs (target/release/build/wsg_recovery_coordinator/3833638591211d7a/out/resource-3833638591211d7a)
+
+running 7 tests
+test zero_dim_and_empty_horizon ... ok
+test numeric_recovery_failure_preserves_actual_source_and_state ... ok
+test invalid_input_epoch_foreign_contract_and_direct_reserve ... ok
+test refuse_last_source_drop_and_no_rank_loss_on_advance ... ok
+test rebind_vs_replay_projects_and_source_epoch ... ok
+test budget_boundary_and_atomic_synchronous_recovery ... ok
+180 independent variable-dimension exact recoveries
+test variable_dimensions_independent_replay_and_bounds ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests wsg_recovery_coordinator
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

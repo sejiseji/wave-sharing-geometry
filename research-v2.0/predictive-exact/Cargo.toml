@@ -1,0 +1,8 @@
+[package]
+name="wsg_predictive_exact"
+version="0.1.0"
+edition="2021"
+publish=false
+[dependencies]
+wsg_guarded_rolling={path="../guarded-rolling"}
+pmws022-cost-gate={path="../prediction-cost"}

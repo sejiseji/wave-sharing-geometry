@@ -1,0 +1,9 @@
+Python Fraction arbitrary-precision oracle: 1960 scalar interval checks, 1186 exact-route values, 756 genuinely nonexact, 403 distinct truth denominators
+129 complete sessions; 7 atomic arithmetic-limit refusals; ordinary 128/128 complete
+  refusal den-limit-hidden, native-replay-1: Hybrid(Computation(DenominatorLimit))
+  refusal numerator-limit-hidden, native-replay-1: Hybrid(Computation(NumeratorLimit))
+  refusal near-den-boundary-coprime, advance-0: Hybrid(Computation(DenominatorLimit))
+  refusal near-num-boundary-cancel, replace-approx: Bounded(UncertifiedTolerance)
+  refusal intermediate-cross-product, advance-0: Hybrid(Computation(Overflow))
+  refusal hidden-overflow-after-entry, advance-native-1: Hybrid(Computation(NumeratorLimit))
+  refusal hidden-den-after-entry, advance-native-1: Hybrid(Computation(DenominatorLimit))

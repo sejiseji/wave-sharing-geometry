@@ -1,0 +1,4 @@
+[workspace]
+resolver="2"
+members=["runtime","coordinator","guarded-rolling","bridge","predictive-exact","safety","prediction-cost","integration-v07","demo","peer-v07/peer-crate","peer-v08/peer-crate","peer-v09/peer-crate"]
+exclude=["comparison-v07","comparison-v08/crate","prior-acws"]

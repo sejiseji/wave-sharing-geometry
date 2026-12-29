@@ -1,0 +1,11 @@
+independent exact integer cases: 2249856
+m: worst observed, correct-forecast worst observed
+1 29/15 29/15
+2 23/8 22/15
+3 19/5 17/13
+4 19/4 16/13
+5 17/3 13/11
+6 13/2 15/13
+example 2 early wrong 2 late wrong 599/200 early correct 299/200
+example 3 early wrong 3 late wrong 1199/300 early correct 133/100
+example 6 early wrong 6 late wrong 4199/600 early correct 233/200

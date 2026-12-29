@@ -1,0 +1,11 @@
+   Compiling wsg_dynamic_observation v0.6.0 (<STAGING>/resource-clone/runtime)
+   Compiling wsg_recovery_coordinator v0.1.0 (<STAGING>/resource-clone/coordinator)
+    Finished `release` profile [optimized] target(s) in 1.11s
+     Running tests/peer_resource.rs (target/release/build/wsg_recovery_coordinator/fc62f296b098b657/out/peer_resource-fc62f296b098b657)
+
+running 1 test
+300 coordinator cases: 620 admitted, 277 atomic budget refusals, 345 exact reduced steps and direct recovery
+test randomized_independent_budget_oracle_and_actual_recovery ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

@@ -1,0 +1,6 @@
+[package]
+name="rolling_holdout"
+version="0.1.0"
+edition="2021"
+[dependencies]
+wsg_rolling_safety={path="safety"}

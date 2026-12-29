@@ -1,0 +1,278 @@
+{
+  "deterministic": {
+    "nominal_cost_unit": "arbitrary exact integer units; not measured time",
+    "greedy_no_path": {
+      "path": [
+        {
+          "time": 0,
+          "representation": "Q",
+          "checkpoint": null,
+          "log_end": null,
+          "route": "initial",
+          "action": "drop",
+          "edge_cost": 9
+        },
+        {
+          "time": 1,
+          "representation": "Q",
+          "checkpoint": null,
+          "log_end": null,
+          "route": "factor",
+          "action": "drop",
+          "edge_cost": 7
+        },
+        {
+          "time": 2,
+          "representation": "Q",
+          "checkpoint": null,
+          "log_end": null,
+          "route": "factor",
+          "action": "drop",
+          "edge_cost": 7
+        }
+      ],
+      "reason": "lost hidden coordinate, no valid replay source"
+    },
+    "offline_optimum": {
+      "path": [
+        {
+          "time": 0,
+          "representation": "Q",
+          "checkpoint": 0,
+          "log_end": 0,
+          "route": "initial",
+          "action": "capture",
+          "edge_cost": 15
+        },
+        {
+          "time": 1,
+          "representation": "Q",
+          "checkpoint": 0,
+          "log_end": 1,
+          "route": "factor",
+          "action": "retain_append",
+          "edge_cost": 11
+        },
+        {
+          "time": 2,
+          "representation": "Q",
+          "checkpoint": 0,
+          "log_end": 2,
+          "route": "factor",
+          "action": "retain_append",
+          "edge_cost": 12
+        },
+        {
+          "time": 3,
+          "representation": "Direct",
+          "checkpoint": null,
+          "log_end": null,
+          "route": "replay",
+          "action": "drop",
+          "edge_cost": 42
+        },
+        {
+          "time": "exit",
+          "representation": null,
+          "checkpoint": null,
+          "log_end": null,
+          "route": "exit",
+          "action": "release",
+          "edge_cost": 1
+        }
+      ],
+      "charges": {
+        "prepare": 7,
+        "evolve": 2,
+        "query": 30,
+        "capture": 4,
+        "log": 2,
+        "storage": 14,
+        "switch": 1,
+        "replay": 12,
+        "projection": 3,
+        "exit": 6,
+        "total": 81
+      },
+      "complete_paths": 545,
+      "exact_observations_verified": 5,
+      "vertices": 35,
+      "edges": 135
+    },
+    "always_direct": {
+      "cost": 292,
+      "path": [
+        {
+          "time": 0,
+          "representation": "Direct",
+          "checkpoint": null,
+          "log_end": null,
+          "route": "initial",
+          "action": "drop",
+          "edge_cost": 84
+        },
+        {
+          "time": 1,
+          "representation": "Direct",
+          "checkpoint": null,
+          "log_end": null,
+          "route": "factor",
+          "action": "drop",
+          "edge_cost": 89
+        },
+        {
+          "time": 2,
+          "representation": "Direct",
+          "checkpoint": null,
+          "log_end": null,
+          "route": "factor",
+          "action": "drop",
+          "edge_cost": 89
+        },
+        {
+          "time": 3,
+          "representation": "Direct",
+          "checkpoint": null,
+          "log_end": null,
+          "route": "factor",
+          "action": "drop",
+          "edge_cost": 29
+        },
+        {
+          "time": "exit",
+          "representation": null,
+          "checkpoint": null,
+          "log_end": null,
+          "route": "exit",
+          "action": "release",
+          "edge_cost": 1
+        }
+      ]
+    },
+    "retention_premium_worth_paying": {
+      "saving_vs_always_direct": 211
+    },
+    "same_prefix_no_later_full_state_request": {
+      "optimal_cost": 24,
+      "path": [
+        {
+          "time": 0,
+          "representation": "Q",
+          "checkpoint": null,
+          "log_end": null,
+          "route": "initial",
+          "action": "drop",
+          "edge_cost": 9
+        },
+        {
+          "time": 1,
+          "representation": "Q",
+          "checkpoint": null,
+          "log_end": null,
+          "route": "factor",
+          "action": "drop",
+          "edge_cost": 7
+        },
+        {
+          "time": 2,
+          "representation": "Q",
+          "checkpoint": null,
+          "log_end": null,
+          "route": "factor",
+          "action": "drop",
+          "edge_cost": 7
+        },
+        {
+          "time": "exit",
+          "representation": null,
+          "checkpoint": null,
+          "log_end": null,
+          "route": "exit",
+          "action": "release",
+          "edge_cost": 1
+        }
+      ],
+      "retention_not_selected": true
+    },
+    "no_safe_path": {
+      "vertices": 3,
+      "edges": 3,
+      "complete_paths": 0,
+      "initial": "Q, no retained exact source"
+    },
+    "same_label_different_information": {
+      "at": 2,
+      "representation": "Q",
+      "live_successors": 4,
+      "lost_successors": 0,
+      "stale_successors": 0,
+      "foreign_run_epoch_and_future_log_rejected": true
+    },
+    "information_recovery_via_model_collapse": {
+      "path": [
+        {
+          "time": 0,
+          "representation": "Q",
+          "checkpoint": null,
+          "log_end": null,
+          "route": "initial",
+          "action": "drop",
+          "edge_cost": 9
+        },
+        {
+          "time": 1,
+          "representation": "Q",
+          "checkpoint": null,
+          "log_end": null,
+          "route": "factor",
+          "action": "drop",
+          "edge_cost": 7
+        },
+        {
+          "time": 2,
+          "representation": "Q",
+          "checkpoint": null,
+          "log_end": null,
+          "route": "factor",
+          "action": "drop",
+          "edge_cost": 7
+        },
+        {
+          "time": 3,
+          "representation": "Direct",
+          "checkpoint": null,
+          "log_end": null,
+          "route": "factor",
+          "action": "drop",
+          "edge_cost": 36
+        },
+        {
+          "time": "exit",
+          "representation": null,
+          "checkpoint": null,
+          "log_end": null,
+          "route": "exit",
+          "action": "release",
+          "edge_cost": 1
+        }
+      ],
+      "exact_observations_verified": 5
+    },
+    "big_integer_cost_checked": {
+      "optimal": 9444732965739290427676
+    },
+    "negative_cost_rejected": true
+  },
+  "random": {
+    "seed": 615,
+    "graphs": 96,
+    "vertices": 1339,
+    "edges": 4583,
+    "complete_paths": 13862,
+    "no_path": 30,
+    "exact_observations_verified": 139,
+    "greedy_no_path": 21,
+    "greedy_suboptimal": 3,
+    "local_factor_edges_checked": 1226
+  }
+}

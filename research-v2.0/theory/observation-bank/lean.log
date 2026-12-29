@@ -1,0 +1,18 @@
+Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+'ObservationBank.evaluate_stacked' depends on axioms: [propext]
+'ObservationBank.declared_has_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ObservationBank.projection_exact' depends on axioms: [propext]
+'ObservationBank.projection_preserves_cap' does not depend on any axioms
+'ObservationBank.projection_uniform_tol' does not depend on any axioms
+'ObservationBank.additive_error_observation' does not depend on any axioms
+'ObservationBank.bank_equiv_iff_all_declared' depends on axioms: [propext, Quot.sound]
+'ObservationBank.every_future_choice_exact' depends on axioms: [propext, Quot.sound]
+'ObservationBank.every_future_choice_within_tol' depends on axioms: [propext, Quot.sound]
+'ObservationBank.past_unchanged' depends on axioms: [propext]
+'ObservationBank.replacement_spec' depends on axioms: [propext]
+'ObservationBank.replacement_preserves_coordinate_safe' depends on axioms: [propext, Quot.sound]
+'ObservationBank.replacement_new_bank_safe' depends on axioms: [propext]
+'ObservationBank.replacement_projection_within_tol' depends on axioms: [propext]
+'ObservationBank.refusal_atomic' depends on axioms: [propext]
+'ObservationBank.reusing_retired_generation_refuses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ObservationBank.no_fabricated_small_cap' depends on axioms: [propext, Quot.sound]

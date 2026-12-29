@@ -1,0 +1,11 @@
+   Compiling wsg_dynamic_observation v0.6.0 (<STAGING>/exact-clone)
+    Finished `release` profile [optimized] target(s) in 1.80s
+     Running tests/peer_rolling.rs (target/release/build/wsg_dynamic_observation/0d66ac2094ec09a5/out/peer_rolling-0d66ac2094ec09a5)
+
+running 2 tests
+test shape_scope_limits_and_union_overflow_leave_state ... ok
+100 exact systems, 1217 scalar oracles, 74 zero state epochs, 200 direct and 400 reduced selections
+test randomized_unknown_reveal_and_mode_switch_reference ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+

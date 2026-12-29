@@ -1,0 +1,16 @@
+   Compiling wsg_predictive_exact_peer v0.1.0 (<STAGING>)
+    Finished `release` profile [optimized] target(s) in 0.25s
+     Running tests/peer.rs (target/release/build/wsg_predictive_exact_peer/322beeab3bd93424/out/peer-322beeab3bd93424)
+
+running 8 tests
+test scope_leak_budget_and_failed_recovery ... ok
+test actual_reveal_refusal_and_accounting_overflow ... ok
+test scope_leak_negative_saving_fallback_budget ... ok
+test wrong_epoch_duplicate_and_recovery_admission_history ... ok
+test scope_leak_failed_purchase_then_unaffordable_direct ... ok
+test scope_leak_actual_recovery_arithmetic ... ok
+test negative_saving_successful_reversal_and_retry_scope_monotone ... ok
+test exhaustive_actual_admission_and_offline_oracle ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.16s
+

@@ -1,0 +1,265 @@
+   Compiling wsg_dynamic_observation v0.6.0 (<STAGING>)
+    Finished `release` profile [optimized] target(s) in 2.51s
+     Running unittests src/lib.rs (target/release/build/wsg_dynamic_observation/c200d9837fc65f64/out/wsg_dynamic_observation-c200d9837fc65f64)
+
+running 18 tests
+test runtime::dispatch::tests::checked_cost_not_fixed_mode_preference ... ok
+test runtime::dispatch::tests::budget_and_route_safety_ties ... ok
+test dynamic_internal_checks::reject_visible_corruption_and_future_checkpoint ... ok
+test runtime::dispatch::tests::identical_route_tie_preserves_first_payload ... ok
+test runtime::dispatch::tests::missing_routes_are_not_invented ... ok
+test runtime::dispatch::tests::checks_overflow_on_product_and_addition ... ok
+test runtime::dispatch::tests::stale_scope_cannot_beat_current_candidate ... ok
+test runtime::runtime_approx::tests::state_bound_common_input_cancellation ... ok
+test runtime::dynamic_bound_internal_tests::generation_overflow_rejects_real_mode_change_without_mutation ... ok
+test runtime::runtime_approx::tests::old_error_and_unknown_coordinate_transport ... ok
+test runtime::runtime_partial::tests::omitted_state_is_not_zero ... ok
+test runtime::runtime_partial::tests::empty_dimensions_and_history_validation ... ok
+test runtime::runtime_partial::tests::nonlocal_nonzero_pattern_preserved_and_metrics ... ok
+test runtime::runtime_approx::tests::tolerance_and_model_shape_fail ... ok
+test runtime::runtime_approx::tests::incompatible_same_rank_and_future_gain ... ok
+test runtime::runtime_partial::tests::selected_overflow_rejected_unselected_overflow_not_computed ... ok
+test runtime::runtime_approx::tests::zero_rank_and_checked_fraction_comparison ... ok
+test runtime::runtime_partial::tests::exact_variable_shape_all_checkpoint_windows ... ok
+
+test result: ok. 18 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/fast_selector_bench.rs (target/release/build/wsg_dynamic_observation/edcd64774c05dfd9/out/fast_selector_bench-edcd64774c05dfd9)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/switch_bench.rs (target/release/build/wsg_dynamic_observation/db0d3f00c3e195d0/out/switch_bench-db0d3f00c3e195d0)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/adaptive_runtime.rs (target/release/build/wsg_dynamic_observation/a31e3a3061e90f74/out/adaptive_runtime-a31e3a3061e90f74)
+
+running 7 tests
+test numerical_rowspace_compile_rejected_coordinate_fallback ... ok
+test rare_bound_mode_reconstruction_and_no_cache_authority ... ok
+test explicit_approx_permission_and_no_silent_error_reset ... ok
+test dense_unknown_churn_full_and_repeated_mixed_rowspace ... ok
+test unavailable_fallback_budget_bad_tolerance_and_input_are_atomic ... ok
+test sparse_online_coordinate_cache_exact_keys ... ok
+test logical_payload_budget_rejects_and_falls_back_without_claiming_rss ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/dynamic.rs (target/release/build/wsg_dynamic_observation/80dbdb34b728d617/out/dynamic-80dbdb34b728d617)
+
+running 8 tests
+test out_of_contract_overflow_is_transactional ... ok
+test invalid_shape_and_observation_bounds ... ok
+test future_observations_matter_at_same_current_sensor ... ok
+test rank_zero_and_terminal_time ... ok
+test exact_variable_dimension_and_fractional_inputs ... ok
+test wrong_timeline_and_no_replay ... ok
+test same_rowspace_noncoordinate_and_replay ... ok
+test randomized_switches_against_integer_dense_reference ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/estimate_suffix.rs (target/release/build/wsg_dynamic_observation/404817041a49c792/out/estimate_suffix-404817041a49c792)
+
+running 4 tests
+test cache_peek_has_no_lru_or_counter_side_effect ... ok
+test exact_duplicate_and_nonlocal_bit63_independent_timelines ... ok
+test malformed_rejected_before_index_and_payload_guard ... ok
+test exact_estimate_matches_compiled_counts_and_independent_supports ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/fast_selector.rs (target/release/build/wsg_dynamic_observation/e78592d37bb21bc5/out/fast_selector-e78592d37bb21bc5)
+
+running 5 tests
+test identity_same_arc_and_distinct_equal_basis ... ok
+test zero_rank_budget_preflight_and_foreign_timeline ... ok
+test exact_factor_preference_is_non_optimal_and_bounded_budget_fallback ... ok
+test incompatible_replays_only_when_real_source_available ... ok
+test nonzero_error_cannot_be_certified_as_exact_identity ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/hybrid_runtime.rs (target/release/build/wsg_dynamic_observation/f3d279ad63261b62/out/hybrid_runtime-f3d279ad63261b62)
+
+running 9 tests
+test zero_dimensions_and_terminal_contract ... ok
+test cross_timeline_early_and_invalid_shapes_atomic ... ok
+test arithmetic_errors_atomic_during_projection_direct_and_reduced ... ok
+test direct_observation_is_current_arbitrary_and_no_history ... ok
+test replay_numeric_failure_atomic_hidden_divergence ... ok
+test full_rank_to_replay_reduction_preserves_source ... ok
+test full_rank_recovery_without_source_and_explicit_drop ... ok
+test current_epoch_checkpoint_actual_segment_and_recovery_compaction ... ok
+test no_source_refusal_then_exact_rebind_cannot_invent_source ... ok
+
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/online_fixture.rs (target/release/build/wsg_dynamic_observation/7c7677c923b68968/out/online_fixture-7c7677c923b68968)
+
+running 1 test
+test online_ring_fraction_oracle ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.05s
+
+     Running tests/peer_hybrid.rs (target/release/build/wsg_dynamic_observation/2c4d74bc92d47f15/out/peer_hybrid-2c4d74bc92d47f15)
+
+running 6 tests
+test direct_mode_noop_generation_and_zero_dim_recovery ... ok
+test arbitrary_observation_reduced_replay_then_direct_at_nonzero_epoch ... ok
+test invalid_shape_and_hidden_overflow_are_atomic ... ok
+test full_rank_recovery_without_replay_and_foreign_and_future_rejection ... ok
+test no_source_rank_deficient_cannot_regain_lost_state ... ok
+test randomized_multimode_integer_truth ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/peer_runtime.rs (target/release/build/wsg_dynamic_observation/d75edfae4390c248/out/peer_runtime-d75edfae4390c248)
+
+running 8 tests
+test malformed_input_cross_model_and_overflow_are_atomic ... ok
+test future_tolerance_is_not_current_observation_tolerance ... ok
+test forced_partial_replay_and_checkpoint_refresh_match_full_state ... ok
+test inherited_approximation_is_never_laundered_by_exact_factor ... ok
+test unavailable_checkpoints_cannot_be_invented_and_errors_are_atomic ... ok
+test exact_replay_wins_equal_proxy_against_bounded_rebind ... ok
+test independent_timevarying_bounded_route_oracle ... ok
+test independent_timevarying_oracle_random_exact_routes ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/peer_v04.rs (target/release/build/wsg_dynamic_observation/ac35850ecd1a5804/out/peer_v04-ac35850ecd1a5804)
+
+running 7 tests
+test fast_identity_preserves_prior_error_and_preflights_current_output ... ok
+test exact_hidden_magnitude_overflow_not_licensed_for_approximation ... ok
+test lazy_and_eager_approximation_refresh_then_exact_recovery ... ok
+test suffix_epochs_and_foreign_are_atomic ... ok
+test no_bound_and_no_replay_refuse_only_the_unavailable_routes ... ok
+test cache_key_order_epoch_strategy_and_eviction ... ok
+test independent_variable_dims_online_suffix_and_lazy_oracle ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/peer_v05.rs (target/release/build/wsg_dynamic_observation/1bd76e98960556ed/out/peer_v05-1bd76e98960556ed)
+
+running 9 tests
+test promotion_rejects_missing_or_overflowing_provenance_atomically ... ok
+test adaptive_mode_intent_demotion_keeps_prior_error_and_exact_requires_recovery ... ok
+test mode_switch_preserves_existing_error_and_generation ... ok
+test estimator_bit63_bad_epoch_and_cache_probe_do_not_mutate_recency ... ok
+test adaptive_payload_limit_and_checked_arithmetic_are_atomic ... ok
+test adaptive_hint_is_not_a_recovery_source_or_approximation_permission ... ok
+test estimator_integer_support_matches_independent_mask_and_counts ... ok
+test adaptive_randomized_integer_oracle_and_intent_changes ... ok
+test adaptive_no_replay_dyadic_oracle_proves_nontrivial_error_bound ... ok
+
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/regression_static.rs (target/release/build/wsg_dynamic_observation/88b5dd1cff370914/out/regression_static-88b5dd1cff370914)
+
+running 4 tests
+test checked_bounds_provenance ... ok
+test noncoordinate_sum_and_future ... ok
+test zero_rank_and_changing_dim ... ok
+test random_exact_general ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/rolling_exact.rs (target/release/build/wsg_dynamic_observation/4f4b21989b340266/out/rolling_exact-4f4b21989b340266)
+
+running 10 tests
+test malformed_bank_and_explicit_timeline_identity ... ok
+test unrevealed_future_numeric_failure_is_conservative ... ok
+test variable_dimensions_zero_rows_and_terminal ... ok
+test failed_reveal_advance_enter_and_recovery_atomic ... ok
+test future_union_preserves_unrevealed_choice ... ok
+test full_rank_basis_recovers_without_replay ... ok
+test direct_reveal_once_epoch_and_recovery ... ok
+test no_source_cannot_recover_or_enable_replay_by_claim ... ok
+test model_entry_cap_enforced ... ok
+test independent_online_oracle_for_all_strategies ... ok
+
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/runtime_bound_switch.rs (target/release/build/wsg_dynamic_observation/65042783a7335019/out/runtime_bound_switch-65042783a7335019)
+
+running 7 tests
+test empty_state_envelope_mode_is_distinct_from_absence ... ok
+test present_source_does_not_promise_reconstruction_arithmetic ... ok
+test checkpoint_only_can_promote_at_checkpoint_but_not_after_unrecorded_input ... ok
+test discarded_envelope_without_source_cannot_be_promoted ... ok
+test promotion_uses_current_checkpoint_and_signed_actual_input_not_stale_bound ... ok
+test all_six_transitions_preserve_inherited_coordinate_error_and_provenance ... ok
+test intent_recommendation_merely_selects_maintenance_policy ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/runtime_bounds.rs (target/release/build/wsg_dynamic_observation/2121bd06243f583c/out/runtime_bounds-2121bd06243f583c)
+
+running 6 tests
+test zero_error_optimization_preserves_observation_preflight ... ok
+test refreshed_checkpoint_bound_is_current_not_stale ... ok
+test unobserved_overflow_does_not_block_exact_only_and_later_approx_fails_atomic ... ok
+test lazy_checkpoint_only_approx_at_origin_and_nonzero_error_transport_after_loss ... ok
+test disabled_and_missing_sources_never_assume_zero ... ok
+test eager_and_lazy_approximation_same_unrefreshed_trajectory ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/runtime_smoke.rs (target/release/build/wsg_dynamic_observation/3aac52c1ff597020/out/runtime_smoke-3aac52c1ff597020)
+
+running 6 tests
+test observation_arithmetic_unrepresentable_is_transactional ... ok
+test checkpoint_only_has_no_unrecorded_input_fallback ... ok
+test unsupported_routes_and_budget_and_context_are_atomic ... ok
+test approximate_future_and_transport_then_exact_replay ... ok
+test forced_partial_and_direct_agree_on_moving_receiver ... ok
+test refresh_and_error_envelope_overflow_are_conservative ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/suffix_cache.rs (target/release/build/wsg_dynamic_observation/538d50dd17e42df4/out/suffix_cache-538d50dd17e42df4)
+
+running 4 tests
+test suffix_validity_and_timeline_atomicity ... ok
+test cache_exact_keys_lru_and_payload ... ok
+test coordinate_solves_recorded_rref_denominator_limit ... ok
+test varying_dimensions_all_suffix_strategies_with_direct_reference ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/v04_online.rs (target/release/build/wsg_dynamic_observation/0649a7df2f426732/out/v04_online-0649a7df2f426732)
+
+running 2 tests
+test eager_lazy_online_approximate_match_fraction ... ok
+test all_strategies_all_bound_modes_online_exact_fraction ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.10s
+
+     Running tests/v05_online.rs (target/release/build/wsg_dynamic_observation/f89651979cd85f4e/out/v05_online-f89651979cd85f4e)
+
+running 2 tests
+test no_source_bounded_switch_and_mode_refusal_preserve_error ... ok
+test adaptive_online_fraction_and_bound_intent ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+     Running tests/v06_online.rs (target/release/build/wsg_dynamic_observation/a45246bce497562e/out/v06_online-a45246bce497562e)
+
+running 2 tests
+test no_retention_cannot_restore_unseen_state ... ok
+test hybrid_fraction_online_direct_reduced_return ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+   Doc-tests wsg_dynamic_observation
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

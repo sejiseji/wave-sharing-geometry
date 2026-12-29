@@ -1,0 +1,16 @@
+59b7705252edd7adbe3cacc5d4c3abca0c853a05bd54d05c49db05ccf2c59327  <WSG-PACKAGE>/bridge/src/lib.rs
+1b3debd84cbc6376aa9258444448b4279385fc9087bb0073bf6cbc9c343135d9  <WSG-PACKAGE>/runtime/src/adaptive.rs
+109d0fad6676a7d0c431b30e2c23814e622ca216866c1e1c99ed8cb86cdfd1b6  <WSG-PACKAGE>/runtime/src/bounded_rolling.rs
+f81dd2a5f8d0755686912bc1a40d3400392e108d692a2e23210a2d09def503df  <WSG-PACKAGE>/runtime/src/hybrid.rs
+0c4a3a6d8ab633544a4245f8b06d658fd819573fe24d7b0c93fdd57f22968960  <WSG-PACKAGE>/runtime/src/lib.rs
+62b5ce545ebf7f36cb4b4c08f23f2bcbef9f431b5a5a460d5d4c5b673aada00c  <WSG-PACKAGE>/runtime/src/rolling.rs
+1b85ce8029063fd3405efa12563aec2622fbbd642a4ca8be4f3db1ac9ec49aa0  <WSG-PACKAGE>/runtime/src/runtime.rs
+dddda2058905b18fb4537cb7ae92db84f2ed7f5727c34b6d5c5dac19becfa7ad  <WSG-PACKAGE>/runtime/src/structural_features.rs
+06249b40c5dfd961c6bdd84ae68272ea97da35874919f1bc502ca01df947d1f8  <WSG-PACKAGE>/runtime/src/runtime/dispatch.rs
+06a0534df165b7eb61469307660de125be12bd216c01bb71e735e5b49c0fa4ad  <WSG-PACKAGE>/runtime/src/runtime/runtime_approx.rs
+86dd23b62216b8738f0c5f3fd48166343c5af48deb35ac9b1e53b4cb9f573f1c  <WSG-PACKAGE>/runtime/src/runtime/runtime_partial.rs
+0c404136ae883b3bc7384de021849a0dfe3f3c672c597fba696b0357eb9d69d0  <STAGING>/fixtures.txt
+08964cd58065cf99f8699e19ccc90cf0c5db8816268cfb0a8252b1b134cf2a53  <STAGING>/truth.json
+9f8bfaf55f52750a52734a8fdb71c2a97516fc1bd2615463b7ce4998745477a8  <STAGING>/peer_fraction.rs
+2dc57d054a0374829df47999825f2002c3aa14d85dfbef01664ff6c5504296b5  <STAGING>/make_fixture.py
+4481018b1059c6d8c36abce42a4dff18ecc1f7fdbb53b4bf523bb4465dd1a197  <STAGING>/check_fraction.py

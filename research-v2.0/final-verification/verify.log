@@ -1,0 +1,57 @@
+PASS Lean Bridge
+PASS Lean AdaptiveSafety
+PASS Lean ApproxSwitch
+PASS Lean ComposeContract
+PASS Lean DecisionMargin
+PASS Lean DynamicObservation
+PASS Lean LightweightContracts
+PASS Lean ObservationQuotient
+PASS Lean PlannerChoice
+PASS Lean RuntimeSafety
+PASS Lean ObservationBank
+PASS Lean PMWS022
+PASS Lean RCWS020
+PASS Lean AmortizedCostWaveSharing
+PASS Lean PredictionCostWaveSharing
+PASS Lean BellmanPrefix
+136 independent arbitrary-precision fraction cases
+PASS Rust workspace debug
+PASS Rust workspace release
+PASS independent arbitrary-precision Fraction interval oracle
+PASS predictive cost exhaustive
+PASS prior cost exhaustive
+PASS finite minimax
+PASS prior retention planner
+PASS independent robust envelope oracle
+Deterministic traces verified between two processes 200 sessions each
+PASS recorded comparison-v07 aggregate
+Total 882 accepted 742 exact scalar comparisons 11270
+PASS recorded comparison-v08 aggregate
+PASS recorded latency quantiles
+PASS actual hearing demo and SVG regeneration
+theory/bridge/Bridge.lean: theorem declarations 19, example declarations 22
+theory/historical/AdaptiveSafety.lean: theorem declarations 27, example declarations 23
+theory/historical/ApproxSwitch.lean: theorem declarations 10, example declarations 2
+theory/historical/ComposeContract.lean: theorem declarations 9, example declarations 2
+theory/historical/DecisionMargin.lean: theorem declarations 3, example declarations 1
+theory/historical/DynamicObservation.lean: theorem declarations 33, example declarations 0
+theory/historical/LightweightContracts.lean: theorem declarations 40, example declarations 16
+theory/historical/ObservationQuotient.lean: theorem declarations 8, example declarations 0
+theory/historical/PlannerChoice.lean: theorem declarations 3, example declarations 2
+theory/historical/RuntimeSafety.lean: theorem declarations 35, example declarations 21
+theory/observation-bank/ObservationBank.lean: theorem declarations 28, example declarations 16
+theory/pmws/PMWS022.lean: theorem declarations 31, example declarations 28
+theory/retention/RCWS020.lean: theorem declarations 44, example declarations 12
+prior-acws/AmortizedCostWaveSharing.lean: theorem declarations 12, example declarations 2
+prediction-cost/PredictionCostWaveSharing.lean: theorem declarations 14, example declarations 0
+prior-retention-planner/BellmanPrefix.lean: theorem declarations 6, example declarations 2
+TOTAL Lean theorem declarations: 322
+TOTAL Rust debug tests passed: 201
+TOTAL Rust release tests passed: 201
+bridge/src/lib.rs: OK
+guarded-rolling/src/lib.rs: OK
+runtime/src/bounded_rolling.rs: OK
+predictive-exact/src/lib.rs: OK
+theory/bridge/Bridge.lean: OK
+PASS final audit identity
+Logs: <TEMP>

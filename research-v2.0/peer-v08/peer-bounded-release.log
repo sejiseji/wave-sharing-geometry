@@ -1,0 +1,11 @@
+   Compiling wsg_dynamic_observation v0.6.0 (<STAGING>/bounded-clone)
+    Finished `release` profile [optimized] target(s) in 1.15s
+     Running tests/peer_bounded.rs (target/release/build/wsg_dynamic_observation/20340663ceaf1ebe/out/peer_bounded-20340663ceaf1ebe)
+
+running 2 tests
+test hidden_candidate_union_tolerance_and_work_bound ... ok
+80 no-replay bounded sessions 382 scalar checks, 235 actually nonexact, 400 exact/replay refusals
+test randomized_missing_source_bounded_replaces_and_preserves_caps ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

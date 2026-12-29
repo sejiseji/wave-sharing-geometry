@@ -1,0 +1,11 @@
+   Compiling wsg_predictive_exact v0.1.0 (<STAGING>/auto-clone/wsg-v09-auto)
+    Finished `release` profile [optimized] target(s) in 0.27s
+     Running tests/peer_auto.rs (target/release/build/wsg_predictive_exact/abfc01b7ad0da9ae/out/peer_auto-abfc01b7ad0da9ae)
+
+running 2 tests
+test reversal_and_budget_and_recovery_refusal_are_separate ... ok
+480 cost+actual family epochs, 82 genuine purchases
+test all_small_cost_thresholds_match_real_family_values ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

@@ -1,0 +1,3 @@
+'WSGCompose.exact_restricted_compose' does not depend on any axioms
+'WSGCompose.column_error_sum' depends on axioms: [propext, Quot.sound]
+'WSGCompose.serial_error' depends on axioms: [propext, Quot.sound]

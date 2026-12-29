@@ -1,5 +1,7 @@
 # 波共有幾何 (Wave-Sharing Geometry, WSG)
 
+**追加研究（2026-12-29）：[WSG v2.0 有限モデル研究版](research-v2.0/README.ja.md) · [English](research-v2.0/README.md)。** 動的観測契約、真正復元、誤差保証、予測余裕と限定費用選択を扱う研究版。Lean 322定理宣言、Rust Debug/Release各201テスト、任意精度分数による独立検査、人工ゲーム聴覚デモを収録。有限離散モデルの範囲であり、外部専門家の査読・実時間・実物理の保証はない。[公開記録](research-v2.0/PUBLICATION.md)。
+
 **追加研究（2026-12-29）：[WSG午前研究 v0.2](morning-v1.2/README.ja.md)・[English](morning-v1.2/README.md)。** ECWS-011～TECWS-015の定義・厳密検査・誤差保証付き試作、時変差分・随伴・条件選択、適用限界と反例、ゲーム観測の人工例。v1.0本体を更新するものではなく、外部の人間による査読や実環境の物理的妥当性検証は未実施です。
 
 **最新版：[WSG v1.0 研究公開候補](release-v1.0-candidate/README.ja.md)** — 統合Rust API、独立55テスト・15工程、Lean78定理・有限例3件、日英資料を収録。[追加研究・反例](https://github.com/sejiseji/wave-sharing-geometry/tree/research/overnight-v1.1/overnight-v1.1) は別の研究枝に保存し、v1.0基盤には未統合です。

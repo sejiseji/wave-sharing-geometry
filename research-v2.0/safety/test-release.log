@@ -1,0 +1,27 @@
+   Compiling wsg_rolling_safety v0.1.0 (<STAGING>)
+    Finished `release` profile [optimized] target(s) in 0.32s
+     Running unittests src/lib.rs (target/release/build/wsg_rolling_safety/fe45c72dc60c5fb1/out/wsg_rolling_safety-fe45c72dc60c5fb1)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/rolling.rs (target/release/build/wsg_rolling_safety/7ec765b35837865d/out/rolling-7ec765b35837865d)
+
+running 7 tests
+test joint_family_max_not_separate_extrema ... ok
+test checked_rounding_zero_and_overflow ... ok
+test postpone_only_if_recovery_window_remains ... ok
+test malformed_schedule_and_lead ... ok
+test per_epoch_tolerance_including_completion ... ok
+test zero_lead_and_terminal ... ok
+test independently_enumerated_oracle ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+   Doc-tests wsg_rolling_safety
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

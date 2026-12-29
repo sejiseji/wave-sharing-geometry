@@ -1,0 +1,130 @@
+{
+  "no_path_absent": {
+    "checked_observations": 0,
+    "greedy": null,
+    "optimal": null,
+    "policies": 0
+  },
+  "no_path_latency": {
+    "checked_observations": 0,
+    "greedy": null,
+    "optimal": null,
+    "policies": 0
+  },
+  "no_path_stale": {
+    "checked_observations": 0,
+    "greedy": null,
+    "optimal": null,
+    "policies": 0
+  },
+  "only_q": {
+    "checked_observations": 3,
+    "greedy": [
+      15,
+      "Q/drop",
+      [
+        [
+          7,
+          "Q/drop",
+          [
+            [
+              3,
+              "Q/exit",
+              []
+            ]
+          ]
+        ]
+      ]
+    ],
+    "optimal": [
+      15,
+      "Q/drop",
+      [
+        [
+          7,
+          "Q/drop",
+          [
+            [
+              3,
+              "Q/exit",
+              []
+            ]
+          ]
+        ]
+      ]
+    ],
+    "policies": 22
+  },
+  "random": {
+    "cases": 100,
+    "checked_observations": 209,
+    "feasible": 68,
+    "greedy_stall": 4,
+    "greedy_suboptimal": 3,
+    "no_path": 32,
+    "policies": 2078
+  },
+  "retention": {
+    "checked_observations": 5,
+    "greedy": null,
+    "optimal": [
+      91,
+      "Q/capture",
+      [
+        [
+          75,
+          "Q/append",
+          [
+            [
+              9,
+              "Q/exit",
+              []
+            ],
+            [
+              63,
+              "D/exit",
+              []
+            ]
+          ]
+        ]
+      ]
+    ],
+    "policies": 16
+  },
+  "tight": {
+    "checked_observations": 4,
+    "greedy": null,
+    "optimal": [
+      142,
+      "D/drop",
+      [
+        [
+          92,
+          "D/drop",
+          [
+            [
+              42,
+              "D/exit",
+              []
+            ]
+          ]
+        ]
+      ]
+    ],
+    "policies": 6
+  },
+  "zero_latency": {
+    "checked_observations": 2,
+    "greedy": [
+      31,
+      "D/exit",
+      []
+    ],
+    "optimal": [
+      31,
+      "D/exit",
+      []
+    ],
+    "policies": 1
+  }
+}

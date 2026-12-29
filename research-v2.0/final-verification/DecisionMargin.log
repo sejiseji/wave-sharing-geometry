@@ -1,0 +1,3 @@
+'WSGDecision.hear_if_lower_above' depends on axioms: [propext, Quot.sound]
+'WSGDecision.not_hear_if_upper_below' depends on axioms: [propext, Quot.sound]
+'WSGDecision.ambiguous_interval' depends on axioms: [propext, Quot.sound]

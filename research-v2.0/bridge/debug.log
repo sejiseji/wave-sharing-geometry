@@ -1,0 +1,27 @@
+   Compiling wsg_exact_bounded_bridge v0.1.0 (<STAGING>/bridge)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.18s
+     Running unittests src/lib.rs (target/debug/build/wsg_exact_bounded_bridge/954db20154a96178/out/wsg_exact_bounded_bridge-954db20154a96178)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/bridge.rs (target/debug/build/wsg_exact_bounded_bridge/edd071c156a1d6d5/out/bridge-edd071c156a1d6d5)
+
+running 6 tests
+test actual_replay_failure_preserves_bounded_state_and_log ... ok
+test cap_and_bad_input_do_not_commit_history ... ok
+test native_and_bounded_projection_failures_leave_source ... ok
+test refuse_foreign_early_and_bad_tolerance ... ok
+test genuine_interconversion_nonzero_inherited_error_at_t_positive ... ok
+480 independent integer oracle epochs with repeated actual branch switches
+test independent_integer_oracle_across_repeated_switches ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+   Doc-tests wsg_exact_bounded_bridge
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

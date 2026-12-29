@@ -1,0 +1,5 @@
+'RetentionDP.best_is_member' depends on axioms: [propext, Quot.sound]
+'RetentionDP.best_le_every' depends on axioms: [propext]
+'RetentionDP.best_extend' depends on axioms: [propext]
+'RetentionDP.prefix_pruning_sound' does not depend on any axioms
+PASS: exact finite DAG, exhaustive enumeration, exact constructive factor/trajectory oracle, Lean prefix lemmas

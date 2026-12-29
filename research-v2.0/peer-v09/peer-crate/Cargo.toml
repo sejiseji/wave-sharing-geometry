@@ -1,0 +1,10 @@
+[package]
+name="wsg-v09-peer"
+version="0.1.0"
+edition="2021"
+publish=false
+[dev-dependencies]
+wsg_dynamic_observation={path="../../runtime"}
+wsg_exact_bounded_bridge={path="../../bridge"}
+wsg_guarded_rolling={path="../../guarded-rolling"}
+wsg_predictive_exact={path="../../predictive-exact"}

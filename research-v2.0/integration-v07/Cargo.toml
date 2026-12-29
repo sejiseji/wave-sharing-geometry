@@ -1,0 +1,9 @@
+[package]
+name="wsg-v07-integration-fixture"
+version="0.1.0"
+edition="2021"
+publish=false
+[dev-dependencies]
+wsg_dynamic_observation={path="../runtime"}
+wsg_rolling_safety={path="../safety"}
+pmws022-cost-gate={path="../prediction-cost"}

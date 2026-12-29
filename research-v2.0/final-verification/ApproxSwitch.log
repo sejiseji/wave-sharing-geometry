@@ -1,0 +1,5 @@
+'WSGApproxSwitch.row_bound' depends on axioms: [propext]
+'WSGApproxSwitch.residual_identity' depends on axioms: [propext, Quot.sound]
+'WSGApproxSwitch.switch_row_bound' depends on axioms: [propext]
+'WSGApproxSwitch.finite_chain_bound' depends on axioms: [propext, Quot.sound]
+'WSGApproxSwitch.no_uniform_residual_bound' does not depend on any axioms

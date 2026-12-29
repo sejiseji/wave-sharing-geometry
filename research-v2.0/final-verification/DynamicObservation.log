@@ -1,0 +1,13 @@
+'DynamicObservation.reuse_iff_image_decoder' depends on axioms: [Classical.choice]
+'DynamicObservation.reuse_iff_optional_decoder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DynamicObservation.collision_refutes_reuse' does not depend on any axioms
+'DynamicObservation.dynamic_contract_iff' does not depend on any axioms
+'DynamicObservation.kernel_inclusion_iff' depends on axioms: [propext, Quot.sound]
+'DynamicObservation.exact_checkpoint_replay' does not depend on any axioms
+'DynamicObservation.compressed_checkpoint_iff' depends on axioms: [Classical.choice]
+'DynamicObservation.replay_loss_example' does not depend on any axioms
+'DynamicObservation.horizon_extension_example' does not depend on any axioms
+'DynamicObservation.restricted_move_example' does not depend on any axioms
+'DynamicObservation.bank_iff' depends on axioms: [Quot.sound]
+'DynamicObservation.affine_replay' depends on axioms: [propext, Quot.sound]
+'DynamicObservation.replay_kernel_inclusion_iff' depends on axioms: [propext, Quot.sound]

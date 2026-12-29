@@ -1,0 +1,22 @@
+Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+'PMWS022.actual_step_covered' does not depend on any axioms
+'PMWS022.completeAt_sound' depends on axioms: [propext]
+'PMWS022.bound_mono' does not depend on any axioms
+'PMWS022.envelope_length' depends on axioms: [propext]
+'PMWS022.envelope_trace' depends on axioms: [propext]
+'PMWS022.trace_safe_of_bound' depends on axioms: [propext]
+'PMWS022.robust_iff_envelope' depends on axioms: [propext]
+'PMWS022.required_le_horizon' depends on axioms: [propext]
+'PMWS022.guard_robust_prefix' depends on axioms: [propext]
+'PMWS022.guard_iff_robust_prefix' depends on axioms: [propext]
+'PMWS022.guard_checks_current' depends on axioms: [propext]
+'PMWS022.guard_zero_horizon' depends on axioms: [propext, Quot.sound]
+'PMWS022.guard_zero_lead' depends on axioms: [propext, Quot.sound]
+'PMWS022.reset_valid' depends on axioms: [propext]
+'PMWS022.reset_scope' depends on axioms: [propext]
+'PMWS022.reset_safe' depends on axioms: [propext]
+'PMWS022.planning_preserves_error' does not depend on any axioms
+'PMWS022.completion_requires_cert' depends on axioms: [propext]
+'PMWS022.guard_has_full_required_prefix' depends on axioms: [propext]
+'PMWS022.guard_refuses_short_envelope' does not depend on any axioms
+'PMWS022.completed_prefix_and_exact_tail_safe' depends on axioms: [propext]

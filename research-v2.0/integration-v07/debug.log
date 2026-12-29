@@ -1,0 +1,23 @@
+     Locking 1 package to highest compatible version
+      Adding pmws022-cost-gate v0.1.0 (<STAGING>)
+   Compiling pmws022-cost-gate v0.1.0 (<STAGING>)
+   Compiling wsg-v07-integration-fixture v0.1.0 (<STAGING>)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.21s
+     Running unittests src/lib.rs (<STAGING>/debug/build/wsg-v07-integration-fixture/68a64a6ba9d1d798/out/wsg_v07_integration_fixture-68a64a6ba9d1d798)
+
+running 4 tests
+test tests::planner_cannot_authenticate_recovery_or_reset_inherited_error ... ok
+test cost_gate_tests::cost_proposal_does_not_authorize_wrong_timeline ... ok
+gate actual hybrid oracle 648 observations, 62 shared sessions, 82 direct-only sessions
+test cost_gate_tests::restricted_gate_executes_exact_hybrid_and_matches_modeled_cost ... ok
+actual bounded runtime: 3072 observations; 384 reservations, 384 authentic replays; 384 logical delay steps; 224 early triggers while one-step-safe
+test tests::advance_guard_then_actual_authenticated_replay_matches_exact_oracle ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.06s
+
+   Doc-tests wsg_v07_integration_fixture
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

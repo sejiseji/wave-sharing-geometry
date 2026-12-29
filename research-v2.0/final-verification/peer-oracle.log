@@ -1,0 +1,4 @@
+8288 scalar robust envelope cases matched exhaustive reachable-error oracle
+54648 initially feasible fixed-latency guards: 0 protective failures, 10050 reactive failures
+counterexamples: too-late reactive recovery; latency upper bound invalidated after waiting
+counterexamples: lost-state indistinguishability; early purchase under wrong forecast

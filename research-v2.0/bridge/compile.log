@@ -1,0 +1,16 @@
+     Locking 1 package to highest compatible version
+   Compiling wsg_dynamic_observation v0.6.0 (<STAGING>/runtime)
+   Compiling wsg_exact_bounded_bridge v0.1.0 (<STAGING>/bridge)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.58s
+     Running unittests src/lib.rs (target/debug/build/wsg_exact_bounded_bridge/954db20154a96178/out/wsg_exact_bounded_bridge-954db20154a96178)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests wsg_exact_bounded_bridge
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

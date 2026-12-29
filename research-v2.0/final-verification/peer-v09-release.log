@@ -1,0 +1,68 @@
+   Compiling wsg_dynamic_observation v0.6.0 (<WSG-PACKAGE>/runtime)
+   Compiling pmws022-cost-gate v0.1.0 (<WSG-PACKAGE>/prediction-cost)
+   Compiling wsg-v09-peer v0.1.0 (<WSG-PACKAGE>/peer-v09/peer-crate)
+   Compiling wsg_recovery_coordinator v0.1.0 (<WSG-PACKAGE>/coordinator)
+   Compiling wsg_guarded_rolling v0.1.0 (<WSG-PACKAGE>/guarded-rolling)
+   Compiling wsg_predictive_exact v0.1.0 (<WSG-PACKAGE>/predictive-exact)
+   Compiling wsg_exact_bounded_bridge v0.1.0 (<WSG-PACKAGE>/bridge)
+    Finished `release` profile [optimized] target(s) in 2.08s
+     Running unittests src/lib.rs (<STAGING>/release/build/wsg-v09-peer/a77ceb37e99c2cb6/out/wsg_v09_peer-a77ceb37e99c2cb6)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/auto_exhaustive_peer.rs (<STAGING>/release/build/wsg-v09-peer/f8b2bb20716ae8ae/out/auto_exhaustive_peer-f8b2bb20716ae8ae)
+
+running 8 tests
+test scope_leak_actual_recovery_arithmetic ... ok
+test negative_saving_successful_reversal_and_retry_scope_monotone ... ok
+test actual_reveal_refusal_and_accounting_overflow ... ok
+test scope_leak_budget_and_failed_recovery ... ok
+test scope_leak_failed_purchase_then_unaffordable_direct ... ok
+test wrong_epoch_duplicate_and_recovery_admission_history ... ok
+test scope_leak_negative_saving_fallback_budget ... ok
+test exhaustive_actual_admission_and_offline_oracle ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.16s
+
+     Running tests/peer_auto.rs (<STAGING>/release/build/wsg-v09-peer/ac9f3fecedca9da8/out/peer_auto-ac9f3fecedca9da8)
+
+running 2 tests
+test reversal_and_budget_and_recovery_refusal_are_separate ... ok
+480 cost+actual family epochs, 82 genuine purchases
+test all_small_cost_thresholds_match_real_family_values ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/peer_bridge.rs (<STAGING>/release/build/wsg-v09-peer/907a07e2a79f0b02/out/peer_bridge-907a07e2a79f0b02)
+
+running 2 tests
+test source_cap_and_hidden_overflow_fail_atomically ... ok
+128 bridge sessions, 1408 scalar oracles, 468 actually nonexact; 256 authentic native returns
+test independent_actual_midrun_replay_bounded_to_native_twice ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/peer_guarded_bounded.rs (<STAGING>/release/build/wsg-v09-peer/0b6c1e6c1a3c54bb/out/peer_guarded_bounded-0b6c1e6c1a3c54bb)
+
+running 1 test
+75 independent margin boundary cases, 73 actual nonzero errors within exact cap
+test independent_integer_margin_and_hidden_candidate_bound ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/peer_guarded_exact.rs (<STAGING>/release/build/wsg-v09-peer/9f0d8c267a59af48/out/peer_guarded_exact-9f0d8c267a59af48)
+
+running 1 test
+120 independent guarded runs, 394 scalar exact values, 245 reduced admissions, 108 atomic resource refusals
+test independent_resource_limits_with_online_candidate_reveal ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests wsg_v09_peer
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

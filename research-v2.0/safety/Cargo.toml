@@ -1,0 +1,7 @@
+[package]
+name = "wsg_rolling_safety"
+version = "0.1.0"
+edition = "2021"
+description = "Conditional checked finite-family rolling envelope (WSG PMWS prototype)"
+[lib]
+path = "src/lib.rs"

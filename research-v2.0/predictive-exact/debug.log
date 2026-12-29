@@ -1,0 +1,18 @@
+   Compiling wsg_predictive_exact v0.1.0 (<STAGING>)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.12s
+     Running unittests src/lib.rs (<STAGING>/debug/build/wsg_predictive_exact/66e2372c98a3a697/out/wsg_predictive_exact-66e2372c98a3a697)
+
+running 4 tests
+test tests::refused_purchase_and_unaffordable_fallback_close_scope_without_charge ... ok
+test tests::admission_failure_keeps_direct_and_does_not_charge_failed_purchase ... ok
+test tests::actual_online_purchase_ledger_and_recovery ... ok
+test tests::budget_and_advance_refusal_are_separate_transactions ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests wsg_predictive_exact
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

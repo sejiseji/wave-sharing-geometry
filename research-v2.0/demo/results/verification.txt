@@ -1,0 +1,16 @@
+scenario=0 entry=Project rank 50 -> 50
+scenario=0 epoch=3: conflicting/future/out-of-family reveals refused; state and chosen observations unchanged
+scenario=0 epoch=8 return=FullRankRecovery replay_steps=0
+scenario=0 epoch=10 re-entry=Project rank 50 -> 50
+scenario=0 final return=ReplayRecovery replay_steps=4 rank 9 -> 50
+scenario=1 entry=Project rank 50 -> 50
+scenario=1 epoch=3: conflicting/future/out-of-family reveals refused; state and chosen observations unchanged
+scenario=1 epoch=8 return=FullRankRecovery replay_steps=0
+scenario=1 epoch=10 re-entry=Project rank 50 -> 50
+scenario=1 final return=ReplayRecovery replay_steps=4 rank 9 -> 50
+scenario=2 entry=Project rank 50 -> 50
+scenario=2 epoch=3: conflicting/future/out-of-family reveals refused; state and chosen observations unchanged
+scenario=2 epoch=8 return=FullRankRecovery replay_steps=0
+scenario=2 epoch=10 re-entry=Project rank 50 -> 50
+scenario=2 final return=ReplayRecovery replay_steps=4 rank 9 -> 50
+exact scalar comparisons=135; rejected invalid reveals=9; quantization hears=61 not_heard=55 uncertain=19; all non-uncertain quantized classifications agree with exact

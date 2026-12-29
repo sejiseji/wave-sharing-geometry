@@ -1,0 +1,18 @@
+   Compiling pmws022-cost-gate v0.1.0 (<STAGING>)
+    Finished `release` profile [optimized] target(s) in 0.18s
+     Running unittests src/lib.rs (target/release/build/pmws022-cost-gate/29dfdee01bf59d42/out/pmws022_cost_gate-29dfdee01bf59d42)
+
+running 3 tests
+test tests::malformed_and_overflow_guard ... ok
+test tests::explicit_forecast_and_overshoot ... ok
+202150 variable-offer decisions against explicit offline positions
+test tests::enumerate_variable_costs_and_forecasts ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests pmws022_cost_gate
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

@@ -1,0 +1,21 @@
+   Compiling wsg_dynamic_observation v0.6.0 (<STAGING>/runtime)
+   Compiling pmws022-cost-gate v0.1.0 (<STAGING>)
+   Compiling wsg_recovery_coordinator v0.1.0 (<STAGING>/coordinator)
+   Compiling wsg_guarded_rolling v0.1.0 (<STAGING>)
+   Compiling wsg_predictive_exact v0.1.0 (<STAGING>)
+   Compiling wsg_predictive_exact_peer v0.1.0 (<STAGING>)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.50s
+     Running tests/peer.rs (target/debug/build/wsg_predictive_exact_peer/63b02878193f34d0/out/peer-63b02878193f34d0)
+
+running 8 tests
+test scope_leak_budget_and_failed_recovery ... ok
+test scope_leak_negative_saving_fallback_budget ... ok
+test scope_leak_actual_recovery_arithmetic ... ok
+test scope_leak_failed_purchase_then_unaffordable_direct ... ok
+test wrong_epoch_duplicate_and_recovery_admission_history ... ok
+test negative_saving_successful_reversal_and_retry_scope_monotone ... ok
+test actual_reveal_refusal_and_accounting_overflow ... ok
+test exhaustive_actual_admission_and_offline_oracle ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.87s
+

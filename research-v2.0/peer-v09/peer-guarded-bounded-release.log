@@ -1,0 +1,10 @@
+   Compiling wsg_dynamic_observation v0.6.0 (<STAGING>/bounded-clone)
+    Finished `release` profile [optimized] target(s) in 1.09s
+     Running tests/peer_guarded_bounded.rs (target/release/build/wsg_dynamic_observation/115fdd9a3cead9af/out/peer_guarded_bounded-115fdd9a3cead9af)
+
+running 1 test
+75 independent margin boundary cases, 73 actual nonzero errors within exact cap
+test independent_integer_margin_and_hidden_candidate_bound ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

@@ -1,0 +1,2728 @@
+   Compiling wsg_dynamic_observation v0.6.0 (<WSG-PACKAGE>/runtime)
+   Compiling pmws022-cost-gate v0.1.0 (<WSG-PACKAGE>/prediction-cost)
+   Compiling wsg_rolling_safety v0.1.0 (<WSG-PACKAGE>/safety)
+   Compiling wsg-v09-peer v0.1.0 (<WSG-PACKAGE>/peer-v09/peer-crate)
+   Compiling wsg-v08-peer v0.1.0 (<WSG-PACKAGE>/peer-v08/peer-crate)
+   Compiling wsg-v07-peer v0.1.0 (<WSG-PACKAGE>/peer-v07/peer-crate)
+   Compiling wsg-v07-integration-fixture v0.1.0 (<WSG-PACKAGE>/integration-v07)
+   Compiling wsg_recovery_coordinator v0.1.0 (<WSG-PACKAGE>/coordinator)
+   Compiling wsg_guarded_rolling v0.1.0 (<WSG-PACKAGE>/guarded-rolling)
+   Compiling wsg_exact_bounded_bridge v0.1.0 (<WSG-PACKAGE>/bridge)
+   Compiling wsg_predictive_exact v0.1.0 (<WSG-PACKAGE>/predictive-exact)
+   Compiling wsg_room_hearing_demo v0.1.0 (<WSG-PACKAGE>/demo)
+    Finished `release` profile [optimized] target(s) in 10.76s
+     Running unittests src/lib.rs (<TEMP>)
+
+running 3 tests
+test tests::explicit_forecast_and_overshoot ... ok
+test tests::malformed_and_overflow_guard ... ok
+202150 variable-offer decisions against explicit offline positions
+test tests::enumerate_variable_costs_and_forecasts ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (<TEMP>)
+
+running 4 tests
+test cost_gate_tests::cost_proposal_does_not_authorize_wrong_timeline ... ok
+test tests::planner_cannot_authenticate_recovery_or_reset_inherited_error ... ok
+gate actual hybrid oracle 648 observations, 62 shared sessions, 82 direct-only sessions
+test cost_gate_tests::restricted_gate_executes_exact_hybrid_and_matches_modeled_cost ... ok
+actual bounded runtime: 3072 observations; 384 reservations, 384 authentic replays; 384 logical delay steps; 224 early triggers while one-step-safe
+test tests::advance_guard_then_actual_authenticated_replay_matches_exact_oracle ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+     Running unittests src/lib.rs (<TEMP>)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/peer_cost.rs (<TEMP>)
+
+running 2 tests
+test rejection_preserves_old_ledger ... ok
+10000 variable cost/prediction cases, max sampled ratio 76/11
+test randomized_variable_cost_predictions_explicit_offline_reference ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/peer_safety.rs (<TEMP>)
+
+running 2 tests
+test edge_overflow_and_horizon_and_pair_correlations ... ok
+26420 rational-family, variable-tolerance, suffix/lead cases: continue/start/fail=[4431, 5950, 16039]
+test paired_rational_envelope_matches_exhaustive_branch_oracle ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running unittests src/lib.rs (<TEMP>)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/peer_bounded.rs (<TEMP>)
+
+running 2 tests
+test hidden_candidate_union_tolerance_and_work_bound ... ok
+80 no-replay bounded sessions 382 scalar checks, 235 actually nonexact, 400 exact/replay refusals
+test randomized_missing_source_bounded_replaces_and_preserves_caps ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/peer_resource.rs (<TEMP>)
+
+running 1 test
+300 coordinator cases: 620 admitted, 277 atomic budget refusals, 345 exact reduced steps and direct recovery
+test randomized_independent_budget_oracle_and_actual_recovery ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/peer_rolling.rs (<TEMP>)
+
+running 2 tests
+test shape_scope_limits_and_union_overflow_leave_state ... ok
+100 exact systems, 1217 scalar oracles, 74 zero state epochs, 200 direct and 400 reduced selections
+test randomized_unknown_reveal_and_mode_switch_reference ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running unittests src/lib.rs (<TEMP>)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/auto_exhaustive_peer.rs (<TEMP>)
+
+running 8 tests
+test scope_leak_budget_and_failed_recovery ... ok
+test scope_leak_actual_recovery_arithmetic ... ok
+test scope_leak_negative_saving_fallback_budget ... ok
+test scope_leak_failed_purchase_then_unaffordable_direct ... ok
+test negative_saving_successful_reversal_and_retry_scope_monotone ... ok
+test wrong_epoch_duplicate_and_recovery_admission_history ... ok
+test actual_reveal_refusal_and_accounting_overflow ... ok
+test exhaustive_actual_admission_and_offline_oracle ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.17s
+
+     Running tests/peer_auto.rs (<TEMP>)
+
+running 2 tests
+test reversal_and_budget_and_recovery_refusal_are_separate ... ok
+480 cost+actual family epochs, 82 genuine purchases
+test all_small_cost_thresholds_match_real_family_values ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/peer_bridge.rs (<TEMP>)
+
+running 2 tests
+test source_cap_and_hidden_overflow_fail_atomically ... ok
+128 bridge sessions, 1408 scalar oracles, 468 actually nonexact; 256 authentic native returns
+test independent_actual_midrun_replay_bounded_to_native_twice ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/peer_guarded_bounded.rs (<TEMP>)
+
+running 1 test
+75 independent margin boundary cases, 73 actual nonzero errors within exact cap
+test independent_integer_margin_and_hidden_candidate_bound ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/peer_guarded_exact.rs (<TEMP>)
+
+running 1 test
+120 independent guarded runs, 394 scalar exact values, 245 reduced admissions, 108 atomic resource refusals
+test independent_resource_limits_with_online_candidate_reveal ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (<TEMP>)
+
+running 18 tests
+test runtime::dispatch::tests::budget_and_route_safety_ties ... ok
+test runtime::dispatch::tests::checked_cost_not_fixed_mode_preference ... ok
+test dynamic_internal_checks::reject_visible_corruption_and_future_checkpoint ... ok
+test runtime::dispatch::tests::checks_overflow_on_product_and_addition ... ok
+test runtime::dispatch::tests::identical_route_tie_preserves_first_payload ... ok
+test runtime::dispatch::tests::stale_scope_cannot_beat_current_candidate ... ok
+test runtime::dispatch::tests::missing_routes_are_not_invented ... ok
+test runtime::dynamic_bound_internal_tests::generation_overflow_rejects_real_mode_change_without_mutation ... ok
+test runtime::runtime_approx::tests::incompatible_same_rank_and_future_gain ... ok
+test runtime::runtime_approx::tests::state_bound_common_input_cancellation ... ok
+test runtime::runtime_approx::tests::old_error_and_unknown_coordinate_transport ... ok
+test runtime::runtime_partial::tests::empty_dimensions_and_history_validation ... ok
+test runtime::runtime_approx::tests::tolerance_and_model_shape_fail ... ok
+test runtime::runtime_partial::tests::nonlocal_nonzero_pattern_preserved_and_metrics ... ok
+test runtime::runtime_partial::tests::omitted_state_is_not_zero ... ok
+test runtime::runtime_partial::tests::selected_overflow_rejected_unselected_overflow_not_computed ... ok
+test runtime::runtime_approx::tests::zero_rank_and_checked_fraction_comparison ... ok
+test runtime::runtime_partial::tests::exact_variable_shape_all_checkpoint_windows ... ok
+
+test result: ok. 18 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/fast_selector_bench.rs (<TEMP>)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/switch_bench.rs (<TEMP>)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/adaptive_runtime.rs (<TEMP>)
+
+running 7 tests
+test numerical_rowspace_compile_rejected_coordinate_fallback ... ok
+test rare_bound_mode_reconstruction_and_no_cache_authority ... ok
+test sparse_online_coordinate_cache_exact_keys ... ok
+test explicit_approx_permission_and_no_silent_error_reset ... ok
+test unavailable_fallback_budget_bad_tolerance_and_input_are_atomic ... ok
+test dense_unknown_churn_full_and_repeated_mixed_rowspace ... ok
+test logical_payload_budget_rejects_and_falls_back_without_claiming_rss ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/bounded_guarded.rs (<TEMP>)
+
+running 6 tests
+test exact_first_recovers_and_invalid_reserve_never_commits ... ok
+test recover_current_uses_actual_source_and_preserves_family ... ok
+test explicit_margin_rejects_and_approves_only_certified_suffix ... ok
+test two_budget_attempts_failure_and_explicit_bounded_retry ... ok
+test no_source_and_hidden_overflow_reject_atomic_replay ... ok
+test guard_rejects_structural_mismatch_before_any_retry ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/bounded_rolling.rs (<TEMP>)
+
+running 5 tests
+test invalid_family_epoch_timeline_shape_and_reveal_guards ... ok
+test exact_approximate_inherit_and_direct_recover ... ok
+test lost_source_retains_uncertainty_without_inventing_recovery ... ok
+test full_family_entry_cap_includes_shared_dynamics ... ok
+test many_signed_sessions_compare_against_direct_scalar_oracle ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/dynamic.rs (<TEMP>)
+
+running 8 tests
+test invalid_shape_and_observation_bounds ... ok
+test out_of_contract_overflow_is_transactional ... ok
+test rank_zero_and_terminal_time ... ok
+test future_observations_matter_at_same_current_sensor ... ok
+test wrong_timeline_and_no_replay ... ok
+test exact_variable_dimension_and_fractional_inputs ... ok
+test same_rowspace_noncoordinate_and_replay ... ok
+dynamic randomized: 1280 switch+observe comparisons; reuse=686, replay=594
+test randomized_switches_against_integer_dense_reference ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/estimate_suffix.rs (<TEMP>)
+
+running 4 tests
+test cache_peek_has_no_lru_or_counter_side_effect ... ok
+test exact_duplicate_and_nonlocal_bit63_independent_timelines ... ok
+test malformed_rejected_before_index_and_payload_guard ... ok
+517 suffixes across 144 systems, 1395 layer counts and 324 zero-rank layers matched compiled coordinate/full and Boolean support
+test exact_estimate_matches_compiled_counts_and_independent_supports ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/fast_selector.rs (<TEMP>)
+
+running 5 tests
+test incompatible_replays_only_when_real_source_available ... ok
+test zero_rank_budget_preflight_and_foreign_timeline ... ok
+test nonzero_error_cannot_be_certified_as_exact_identity ... ok
+test identity_same_arc_and_distinct_equal_basis ... ok
+test exact_factor_preference_is_non_optimal_and_bounded_budget_fallback ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/hybrid_runtime.rs (<TEMP>)
+
+running 9 tests
+test direct_observation_is_current_arbitrary_and_no_history ... ok
+test full_rank_recovery_without_source_and_explicit_drop ... ok
+test full_rank_to_replay_reduction_preserves_source ... ok
+test no_source_refusal_then_exact_rebind_cannot_invent_source ... ok
+test zero_dimensions_and_terminal_contract ... ok
+test cross_timeline_early_and_invalid_shapes_atomic ... ok
+test current_epoch_checkpoint_actual_segment_and_recovery_compaction ... ok
+test replay_numeric_failure_atomic_hidden_divergence ... ok
+test arithmetic_errors_atomic_during_projection_direct_and_reduced ... ok
+
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/online_fixture.rs (<TEMP>)
+
+running 1 test
+independent online Fraction fixture: 256 observation comparisons, 69 bounded nonzero cap observations, route counts={"ApproxRebind": 69, "DirectReplay": 66, "ExactRebind": 43, "PartialReplay": 78}
+test online_ring_fraction_oracle ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.06s
+
+     Running tests/peer_hybrid.rs (<TEMP>)
+
+running 6 tests
+test direct_mode_noop_generation_and_zero_dim_recovery ... ok
+test invalid_shape_and_hidden_overflow_are_atomic ... ok
+test arbitrary_observation_reduced_replay_then_direct_at_nonzero_epoch ... ok
+test full_rank_recovery_without_replay_and_foreign_and_future_rejection ... ok
+test no_source_rank_deficient_cannot_regain_lost_state ... ok
+100 systems, 1636 scalar oracles, 110 zero state epochs, 267 direct and 533 reduced route selections
+test randomized_multimode_integer_truth ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/peer_runtime.rs (<TEMP>)
+
+running 8 tests
+verified bounded/direct same work 40, auto exact PartialReplay
+test malformed_input_cross_model_and_overflow_are_atomic ... ok
+test future_tolerance_is_not_current_observation_tolerance ... ok
+test unavailable_checkpoints_cannot_be_invented_and_errors_are_atomic ... ok
+test forced_partial_replay_and_checkpoint_refresh_match_full_state ... ok
+test exact_replay_wins_equal_proxy_against_bounded_rebind ... ok
+test inherited_approximation_is_never_laundered_by_exact_factor ... ok
+bounded random: accepted=500, refused=0, exact=344, bounded=25, approx=131, positive scalar caps=227, actual differences=187
+test independent_timevarying_bounded_route_oracle ... ok
+runtime independent random exact: 500 switches, reuse=398, replay=102, new rank zero=143, routes=[398, 24, 78]
+test independent_timevarying_oracle_random_exact_routes ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/peer_v04.rs (<TEMP>)
+
+running 7 tests
+test fast_identity_preserves_prior_error_and_preflights_current_output ... ok
+test exact_hidden_magnitude_overflow_not_licensed_for_approximation ... ok
+test cache_key_order_epoch_strategy_and_eviction ... ok
+test no_bound_and_no_replay_refuse_only_the_unavailable_routes ... ok
+test lazy_and_eager_approximation_refresh_then_exact_recovery ... ok
+test suffix_epochs_and_foreign_are_atomic ... ok
+v04 peer independent random: 1728 observation-vector checks, 2691 scalar comparisons, 51 positive caps, 47 actually nonexact scalars, 65 zero-dimension epochs
+test independent_variable_dims_online_suffix_and_lazy_oracle ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/peer_v05.rs (<TEMP>)
+
+running 9 tests
+test adaptive_payload_limit_and_checked_arithmetic_are_atomic ... ok
+test estimator_bit63_bad_epoch_and_cache_probe_do_not_mutate_recency ... ok
+test promotion_rejects_missing_or_overflowing_provenance_atomically ... ok
+test adaptive_mode_intent_demotion_keeps_prior_error_and_exact_requires_recovery ... ok
+test mode_switch_preserves_existing_error_and_generation ... ok
+test adaptive_hint_is_not_a_recovery_source_or_approximation_permission ... ok
+independent suffix estimator: 1050 mask/count comparisons; 40 zero-dimension epoch draws
+test estimator_integer_support_matches_independent_mask_and_counts ... ok
+adaptive independent oracle: 720 observation-vector checks, 1475 scalars, 0 nonexact estimates within cap, strategy counts Coordinate/RowSpace/Full=[132, 83, 265], 56 zero-dimension epochs
+test adaptive_randomized_integer_oracle_and_intent_changes ... ok
+adaptive no-replay exact dyadic oracle: 656 scalar comparisons, 647 nonexact estimates within cap, 365 positive caps after switches, 125 atomic exact-route refusals
+test adaptive_no_replay_dyadic_oracle_proves_nontrivial_error_bound ... ok
+
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+     Running tests/regression_static.rs (<TEMP>)
+
+running 4 tests
+test checked_bounds_provenance ... ok
+test zero_rank_and_changing_dim ... ok
+test noncoordinate_sum_and_future ... ok
+test random_exact_general ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/rolling_exact.rs (<TEMP>)
+
+running 10 tests
+test future_union_preserves_unrevealed_choice ... ok
+test malformed_bank_and_explicit_timeline_identity ... ok
+test direct_reveal_once_epoch_and_recovery ... ok
+test unrevealed_future_numeric_failure_is_conservative ... ok
+test failed_reveal_advance_enter_and_recovery_atomic ... ok
+test no_source_cannot_recover_or_enable_replay_by_claim ... ok
+test full_rank_basis_recovers_without_replay ... ok
+test variable_dimensions_zero_rows_and_terminal ... ok
+test model_entry_cap_enforced ... ok
+test independent_online_oracle_for_all_strategies ... ok
+
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/runtime_bound_switch.rs (<TEMP>)
+
+running 7 tests
+test empty_state_envelope_mode_is_distinct_from_absence ... ok
+test discarded_envelope_without_source_cannot_be_promoted ... ok
+test checkpoint_only_can_promote_at_checkpoint_but_not_after_unrecorded_input ... ok
+test present_source_does_not_promise_reconstruction_arithmetic ... ok
+test all_six_transitions_preserve_inherited_coordinate_error_and_provenance ... ok
+test intent_recommendation_merely_selects_maintenance_policy ... ok
+test promotion_uses_current_checkpoint_and_signed_actual_input_not_stale_bound ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/runtime_bounds.rs (<TEMP>)
+
+running 6 tests
+test refreshed_checkpoint_bound_is_current_not_stale ... ok
+test lazy_checkpoint_only_approx_at_origin_and_nonzero_error_transport_after_loss ... ok
+test eager_and_lazy_approximation_same_unrefreshed_trajectory ... ok
+test zero_error_optimization_preserves_observation_preflight ... ok
+test unobserved_overflow_does_not_block_exact_only_and_later_approx_fails_atomic ... ok
+test disabled_and_missing_sources_never_assume_zero ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/runtime_smoke.rs (<TEMP>)
+
+running 6 tests
+test observation_arithmetic_unrepresentable_is_transactional ... ok
+test unsupported_routes_and_budget_and_context_are_atomic ... ok
+test refresh_and_error_envelope_overflow_are_conservative ... ok
+test forced_partial_and_direct_agree_on_moving_receiver ... ok
+test checkpoint_only_has_no_unrecorded_input_fallback ... ok
+test approximate_future_and_transport_then_exact_replay ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/suffix_cache.rs (<TEMP>)
+
+running 4 tests
+test suffix_validity_and_timeline_atomicity ... ok
+test cache_exact_keys_lru_and_payload ... ok
+3 legacy denominator-limit negative contracts passed coordinate/full reference, 16 observations
+test coordinate_solves_recorded_rref_denominator_limit ... ok
+80 varying-dimension systems: 1200 suffix switches, 1809 exact observations (402 zero-rank plans)
+test varying_dimensions_all_suffix_strategies_with_direct_reference ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/v04_online.rs (<TEMP>)
+
+running 2 tests
+RowSpace Eager: 256 exact observations; CacheStats { entries: 4, capacity: 4, hits: 293, misses: 283, evictions: 279, shared_dynamics_entries: 2016, baseline_observation_entries: 0, cached_observation_entries: 160, cached_owned_payload_bytes: 18832 } cache stats
+eager/lazy independently match 256 online observations each, 79 nonzero error bounds
+test eager_lazy_online_approximate_match_fraction ... ok
+RowSpace Lazy: 256 exact observations; CacheStats { entries: 4, capacity: 4, hits: 293, misses: 283, evictions: 279, shared_dynamics_entries: 2016, baseline_observation_entries: 0, cached_observation_entries: 160, cached_owned_payload_bytes: 18832 } cache stats
+RowSpace Disabled: 256 exact observations; CacheStats { entries: 4, capacity: 4, hits: 293, misses: 283, evictions: 279, shared_dynamics_entries: 2016, baseline_observation_entries: 0, cached_observation_entries: 160, cached_owned_payload_bytes: 18832 } cache stats
+Coordinate Eager: 256 exact observations; CacheStats { entries: 4, capacity: 4, hits: 293, misses: 283, evictions: 279, shared_dynamics_entries: 2016, baseline_observation_entries: 0, cached_observation_entries: 160, cached_owned_payload_bytes: 31800 } cache stats
+Coordinate Lazy: 256 exact observations; CacheStats { entries: 4, capacity: 4, hits: 293, misses: 283, evictions: 279, shared_dynamics_entries: 2016, baseline_observation_entries: 0, cached_observation_entries: 160, cached_owned_payload_bytes: 31800 } cache stats
+Coordinate Disabled: 256 exact observations; CacheStats { entries: 4, capacity: 4, hits: 293, misses: 283, evictions: 279, shared_dynamics_entries: 2016, baseline_observation_entries: 0, cached_observation_entries: 160, cached_owned_payload_bytes: 31800 } cache stats
+Full Eager: 256 exact observations; CacheStats { entries: 4, capacity: 4, hits: 293, misses: 283, evictions: 279, shared_dynamics_entries: 2016, baseline_observation_entries: 0, cached_observation_entries: 160, cached_owned_payload_bytes: 100896 } cache stats
+Full Lazy: 256 exact observations; CacheStats { entries: 4, capacity: 4, hits: 293, misses: 283, evictions: 279, shared_dynamics_entries: 2016, baseline_observation_entries: 0, cached_observation_entries: 160, cached_owned_payload_bytes: 100896 } cache stats
+Full Disabled: 256 exact observations; CacheStats { entries: 4, capacity: 4, hits: 293, misses: 283, evictions: 279, shared_dynamics_entries: 2016, baseline_observation_entries: 0, cached_observation_entries: 160, cached_owned_payload_bytes: 100896 } cache stats
+test all_strategies_all_bound_modes_online_exact_fraction ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.10s
+
+     Running tests/v05_online.rs (<TEMP>)
+
+running 2 tests
+test no_source_bounded_switch_and_mode_refusal_preserve_error ... ok
+independent adaptive Fraction oracle 512 observations; nonzero actual bounded errors 0
+test adaptive_online_fraction_and_bound_intent ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+     Running tests/v06_online.rs (<TEMP>)
+
+running 2 tests
+test no_retention_cannot_restore_unseen_state ... ok
+native hybrid independent Fraction oracle 256 observations, replay returns 24 (actual 32 steps), full rank returns 32
+test hybrid_fraction_online_direct_reduced_return ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running unittests src/lib.rs (<TEMP>)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/bridge.rs (<TEMP>)
+
+running 6 tests
+test cap_and_bad_input_do_not_commit_history ... ok
+test actual_replay_failure_preserves_bounded_state_and_log ... ok
+test refuse_foreign_early_and_bad_tolerance ... ok
+test native_and_bounded_projection_failures_leave_source ... ok
+test genuine_interconversion_nonzero_inherited_error_at_t_positive ... ok
+480 independent integer oracle epochs with repeated actual branch switches
+test independent_integer_oracle_across_repeated_switches ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/bridge_denominator.rs (<TEMP>)
+
+running 1 test
+test hidden_denominator_growth_refuses_native_restoration_atomically ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/peer_fraction.rs (<TEMP>)
+
+running 1 test
+OBS,ordinary-000,0,full,0,-5/3,0/1,1
+OBS,ordinary-000,0,full,1,8/5,0/1,1
+OBS,ordinary-000,1,full,0,544/231,0/1,1
+OBS,ordinary-000,1,full,1,296/385,0/1,1
+OBS,ordinary-000,1,first,0,272/231,0/1,1
+OBS,ordinary-000,1,second,0,0/1,296/1155,0
+OBS,ordinary-000,1,second,1,0/1,296/539,0
+OBS,ordinary-000,2,second,0,4/165,592/8085,0
+OBS,ordinary-000,2,second,1,-4/77,592/3773,0
+OBS,ordinary-000,3,second,0,-892/12705,1184/56595,0
+OBS,ordinary-000,3,second,1,892/5929,1184/26411,0
+OBS,ordinary-000,3,full,0,28396/139755,0/1,1
+OBS,ordinary-000,3,full,1,-30684/207515,0/1,1
+OBS,ordinary-000,4,full,0,-599848/1537305,0/1,1
+OBS,ordinary-000,4,full,1,-157408/1452605,0/1,1
+DONE,ordinary-000
+OBS,ordinary-001,0,full,0,-1/2,0/1,1
+OBS,ordinary-001,0,full,1,-3/2,0/1,1
+OBS,ordinary-001,1,full,0,-27/2,0/1,1
+OBS,ordinary-001,1,full,1,71/4,0/1,1
+OBS,ordinary-001,1,first,0,-27/4,0/1,1
+OBS,ordinary-001,1,second,0,0/1,91/12,0
+OBS,ordinary-001,1,second,1,0/1,65/4,0
+OBS,ordinary-001,2,second,0,3/10,455/36,0
+OBS,ordinary-001,2,second,1,-9/14,325/12,0
+OBS,ordinary-001,3,second,0,4/1,2275/108,0
+OBS,ordinary-001,3,second,1,-60/7,1625/36,0
+OBS,ordinary-001,3,full,0,-7/1,0/1,1
+OBS,ordinary-001,3,full,1,2207/36,0/1,1
+OBS,ordinary-001,4,full,0,-3/1,0/1,1
+OBS,ordinary-001,4,full,1,11521/108,0/1,1
+DONE,ordinary-001
+OBS,ordinary-002,0,full,0,-6/11,0/1,1
+OBS,ordinary-002,0,full,1,-2/1,0/1,1
+OBS,ordinary-002,1,full,0,208/165,0/1,1
+OBS,ordinary-002,1,full,1,19/15,0/1,1
+OBS,ordinary-002,1,first,0,104/165,0/1,1
+OBS,ordinary-002,1,second,0,0/1,131/45,0
+OBS,ordinary-002,1,second,1,0/1,131/21,0
+OBS,ordinary-002,2,second,0,-28/9,131/18,0
+OBS,ordinary-002,2,second,1,20/3,655/42,0
+OBS,ordinary-002,3,second,0,805/99,655/36,0
+OBS,ordinary-002,3,second,1,-575/33,3275/84,0
+OBS,ordinary-002,3,full,0,46012/4125,0/1,1
+OBS,ordinary-002,3,full,1,4265/132,0/1,1
+OBS,ordinary-002,4,full,0,128532/6875,0/1,1
+OBS,ordinary-002,4,full,1,-7239/88,0/1,1
+DONE,ordinary-002
+OBS,ordinary-003,0,full,0,-8/7,0/1,1
+OBS,ordinary-003,0,full,1,1/1,0/1,1
+OBS,ordinary-003,1,full,0,187/210,0/1,1
+OBS,ordinary-003,1,full,1,-31/30,0/1,1
+OBS,ordinary-003,1,first,0,187/420,0/1,1
+OBS,ordinary-003,1,second,0,0/1,31/90,0
+OBS,ordinary-003,1,second,1,0/1,31/42,0
+OBS,ordinary-003,2,second,0,1/1,31/450,0
+OBS,ordinary-003,2,second,1,-15/7,31/210,0
+OBS,ordinary-003,3,second,0,113/60,31/2250,0
+OBS,ordinary-003,3,second,1,-113/28,31/1050,0
+OBS,ordinary-003,3,full,0,14263/3500,0/1,1
+OBS,ordinary-003,3,full,1,8413/1500,0/1,1
+OBS,ordinary-003,4,full,0,-201867/17500,0/1,1
+OBS,ordinary-003,4,full,1,-30913/7500,0/1,1
+DONE,ordinary-003
+OBS,ordinary-004,0,full,0,5/3,0/1,1
+OBS,ordinary-004,0,full,1,1/1,0/1,1
+OBS,ordinary-004,1,full,0,10/11,0/1,1
+OBS,ordinary-004,1,full,1,-52/77,0/1,1
+OBS,ordinary-004,1,first,0,5/11,0/1,1
+OBS,ordinary-004,1,second,0,0/1,52/231,0
+OBS,ordinary-004,1,second,1,0/1,260/539,0
+OBS,ordinary-004,2,second,0,-28/165,208/1617,0
+OBS,ordinary-004,2,second,1,4/11,1040/3773,0
+OBS,ordinary-004,3,second,0,32/605,832/11319,0
+OBS,ordinary-004,3,second,1,-96/847,4160/26411,0
+OBS,ordinary-004,3,full,0,360/1331,0/1,1
+OBS,ordinary-004,3,full,1,-12832/207515,0/1,1
+OBS,ordinary-004,4,full,0,2160/14641,0/1,1
+OBS,ordinary-004,4,full,1,3851524/4357815,0/1,1
+DONE,ordinary-004
+OBS,ordinary-005,0,full,0,-1/2,0/1,1
+OBS,ordinary-005,0,full,1,-4/11,0/1,1
+OBS,ordinary-005,1,full,0,-199/308,0/1,1
+OBS,ordinary-005,1,full,1,-8/7,0/1,1
+OBS,ordinary-005,1,first,0,-199/616,0/1,1
+OBS,ordinary-005,1,second,0,0/1,8/21,0
+OBS,ordinary-005,1,second,1,0/1,40/49,0
+OBS,ordinary-005,2,second,0,8/121,16/21,0
+OBS,ordinary-005,2,second,1,-120/847,80/49,0
+OBS,ordinary-005,3,second,0,328/1815,32/21,0
+OBS,ordinary-005,3,second,1,-328/847,160/49,0
+OBS,ordinary-005,3,full,0,-106009/67760,0/1,1
+OBS,ordinary-005,3,full,1,-17064/4235,0/1,1
+OBS,ordinary-005,4,full,0,-313547/135520,0/1,1
+OBS,ordinary-005,4,full,1,-34688/4235,0/1,1
+DONE,ordinary-005
+OBS,ordinary-006,0,full,0,-6/7,0/1,1
+OBS,ordinary-006,0,full,1,-9/5,0/1,1
+OBS,ordinary-006,1,full,0,-2/77,0/1,1
+OBS,ordinary-006,1,full,1,464/385,0/1,1
+OBS,ordinary-006,1,first,0,-1/77,0/1,1
+OBS,ordinary-006,1,second,0,0/1,544/1155,0
+OBS,ordinary-006,1,second,1,0/1,544/539,0
+OBS,ordinary-006,2,second,0,-2/11,4352/12705,0
+OBS,ordinary-006,2,second,1,30/77,4352/5929,0
+OBS,ordinary-006,3,second,0,394/1815,34816/139755,0
+OBS,ordinary-006,3,second,1,-394/847,34816/65219,0
+OBS,ordinary-006,3,full,0,14158/46585,0/1,1
+OBS,ordinary-006,3,full,1,60034/46585,0/1,1
+OBS,ordinary-006,4,full,0,4476/512435,0/1,1
+OBS,ordinary-006,4,full,1,-461638/512435,0/1,1
+DONE,ordinary-006
+OBS,ordinary-007,0,full,0,6/5,0/1,1
+OBS,ordinary-007,0,full,1,-4/3,0/1,1
+OBS,ordinary-007,1,full,0,376/175,0/1,1
+OBS,ordinary-007,1,full,1,13/25,0/1,1
+OBS,ordinary-007,1,first,0,188/175,0/1,1
+OBS,ordinary-007,1,second,0,0/1,113/75,0
+OBS,ordinary-007,1,second,1,0/1,113/35,0
+OBS,ordinary-007,2,second,0,9/5,113/50,0
+OBS,ordinary-007,2,second,1,-27/7,339/70,0
+OBS,ordinary-007,3,second,0,3/5,339/100,0
+OBS,ordinary-007,3,second,1,-9/7,1017/140,0
+OBS,ordinary-007,3,full,0,7166/8575,0/1,1
+OBS,ordinary-007,3,full,1,297/100,0/1,1
+OBS,ordinary-007,4,full,0,-5024/60025,0/1,1
+OBS,ordinary-007,4,full,1,531/200,0/1,1
+DONE,ordinary-007
+OBS,ordinary-008,0,full,0,9/5,0/1,1
+OBS,ordinary-008,0,full,1,-6/5,0/1,1
+OBS,ordinary-008,1,full,0,4458/1925,0/1,1
+OBS,ordinary-008,1,full,1,-216/55,0/1,1
+OBS,ordinary-008,1,first,0,2229/1925,0/1,1
+OBS,ordinary-008,1,second,0,0/1,82/55,0
+OBS,ordinary-008,1,second,1,0/1,246/77,0
+OBS,ordinary-008,2,second,0,-1/3,287/55,0
+OBS,ordinary-008,2,second,1,5/7,123/11,0
+OBS,ordinary-008,3,second,0,-7/6,2009/110,0
+OBS,ordinary-008,3,second,1,5/2,861/22,0
+OBS,ordinary-008,3,full,0,127488/48125,0/1,1
+OBS,ordinary-008,3,full,1,-5677/110,0/1,1
+OBS,ordinary-008,4,full,0,352428/240625,0/1,1
+OBS,ordinary-008,4,full,1,-40399/220,0/1,1
+DONE,ordinary-008
+OBS,ordinary-009,0,full,0,4/7,0/1,1
+OBS,ordinary-009,0,full,1,0/1,0/1,1
+OBS,ordinary-009,1,full,0,11/35,0/1,1
+OBS,ordinary-009,1,full,1,-1/1,0/1,1
+OBS,ordinary-009,1,first,0,11/70,0/1,1
+OBS,ordinary-009,1,second,0,0/1,1/3,0
+OBS,ordinary-009,1,second,1,0/1,5/7,0
+OBS,ordinary-009,2,second,0,5/21,1/7,0
+OBS,ordinary-009,2,second,1,-25/49,15/49,0
+OBS,ordinary-009,3,second,0,-5/49,3/49,0
+OBS,ordinary-009,3,second,1,75/343,45/343,0
+OBS,ordinary-009,3,full,0,41/140,0/1,1
+OBS,ordinary-009,3,full,1,-24/49,0/1,1
+OBS,ordinary-009,4,full,0,-41/280,0/1,1
+OBS,ordinary-009,4,full,1,72/343,0/1,1
+DONE,ordinary-009
+OBS,ordinary-010,0,full,0,-1/3,0/1,1
+OBS,ordinary-010,0,full,1,1/1,0/1,1
+OBS,ordinary-010,1,full,0,296/231,0/1,1
+OBS,ordinary-010,1,full,1,19/7,0/1,1
+OBS,ordinary-010,1,first,0,148/231,0/1,1
+OBS,ordinary-010,1,second,0,0/1,19/21,0
+OBS,ordinary-010,1,second,1,0/1,95/49,0
+OBS,ordinary-010,2,second,0,1/6,38/21,0
+OBS,ordinary-010,2,second,1,-5/14,190/49,0
+OBS,ordinary-010,3,second,0,5/7,76/21,0
+OBS,ordinary-010,3,second,1,-75/49,380/49,0
+OBS,ordinary-010,3,full,0,99103/55902,0/1,1
+OBS,ordinary-010,3,full,1,13/1,0/1,1
+OBS,ordinary-010,4,full,0,-1322179/614922,0/1,1
+OBS,ordinary-010,4,full,1,25/1,0/1,1
+DONE,ordinary-010
+OBS,ordinary-011,0,full,0,-1/3,0/1,1
+OBS,ordinary-011,0,full,1,-3/7,0/1,1
+OBS,ordinary-011,1,full,0,29/35,0/1,1
+OBS,ordinary-011,1,full,1,174/385,0/1,1
+OBS,ordinary-011,1,first,0,29/70,0/1,1
+OBS,ordinary-011,1,second,0,0/1,118/385,0
+OBS,ordinary-011,1,second,1,0/1,354/539,0
+OBS,ordinary-011,2,second,0,10/21,708/4235,0
+OBS,ordinary-011,2,second,1,-50/49,2124/5929,0
+OBS,ordinary-011,3,second,0,68/231,4248/46585,0
+OBS,ordinary-011,3,second,1,-340/539,12744/65219,0
+OBS,ordinary-011,3,full,0,40619/113190,0/1,1
+OBS,ordinary-011,3,full,1,6772/6655,0/1,1
+OBS,ordinary-011,4,full,0,-116758/396165,0/1,1
+OBS,ordinary-011,4,full,1,430834/512435,0/1,1
+DONE,ordinary-011
+OBS,ordinary-012,0,full,0,-4/3,0/1,1
+OBS,ordinary-012,0,full,1,-7/5,0/1,1
+OBS,ordinary-012,1,full,0,-734/1155,0/1,1
+OBS,ordinary-012,1,full,1,19/30,0/1,1
+OBS,ordinary-012,1,first,0,-367/1155,0/1,1
+OBS,ordinary-012,1,second,0,0/1,37/90,0
+OBS,ordinary-012,1,second,1,0/1,37/42,0
+OBS,ordinary-012,2,second,0,1/14,37/135,0
+OBS,ordinary-012,2,second,1,-15/98,37/63,0
+OBS,ordinary-012,3,second,0,15/28,74/405,0
+OBS,ordinary-012,3,second,1,-225/196,74/189,0
+OBS,ordinary-012,3,full,0,2962387/978285,0/1,1
+OBS,ordinary-012,3,full,1,7139/3780,0/1,1
+OBS,ordinary-012,4,full,0,-2571911/10761135,0/1,1
+OBS,ordinary-012,4,full,1,-884/567,0/1,1
+DONE,ordinary-012
+OBS,ordinary-013,0,full,0,9/7,0/1,1
+OBS,ordinary-013,0,full,1,-8/7,0/1,1
+OBS,ordinary-013,1,full,0,-17/7,0/1,1
+OBS,ordinary-013,1,full,1,-311/98,0/1,1
+OBS,ordinary-013,1,first,0,-17/14,0/1,1
+OBS,ordinary-013,1,second,0,0/1,125/98,0
+OBS,ordinary-013,1,second,1,0/1,1875/686,0
+OBS,ordinary-013,2,second,0,-28/33,125/343,0
+OBS,ordinary-013,2,second,1,20/11,1875/2401,0
+OBS,ordinary-013,3,second,0,5/11,250/2401,0
+OBS,ordinary-013,3,second,1,-75/77,3750/16807,0
+OBS,ordinary-013,3,full,0,-13438/693,0/1,1
+OBS,ordinary-013,3,full,1,29173/26411,0/1,1
+OBS,ordinary-013,4,full,0,541678/10395,0/1,1
+OBS,ordinary-013,4,full,1,-1585869/924385,0/1,1
+DONE,ordinary-013
+OBS,ordinary-014,0,full,0,4/11,0/1,1
+OBS,ordinary-014,0,full,1,5/3,0/1,1
+OBS,ordinary-014,1,full,0,0/1,0/1,1
+OBS,ordinary-014,1,full,1,5/11,0/1,1
+OBS,ordinary-014,1,first,0,0/1,0/1,1
+OBS,ordinary-014,1,second,0,0/1,5/33,0
+OBS,ordinary-014,1,second,1,0/1,25/77,0
+OBS,ordinary-014,2,second,0,2/3,5/121,0
+OBS,ordinary-014,2,second,1,-10/7,75/847,0
+OBS,ordinary-014,3,second,0,-17/22,15/1331,0
+OBS,ordinary-014,3,second,1,255/154,225/9317,0
+OBS,ordinary-014,3,full,0,0/1,0/1,1
+OBS,ordinary-014,3,full,1,-6081/2662,0/1,1
+OBS,ordinary-014,4,full,0,0/1,0/1,1
+OBS,ordinary-014,4,full,1,-4463/14641,0/1,1
+DONE,ordinary-014
+OBS,ordinary-015,0,full,0,-1/11,0/1,1
+OBS,ordinary-015,0,full,1,3/1,0/1,1
+OBS,ordinary-015,1,full,0,296/1617,0/1,1
+OBS,ordinary-015,1,full,1,-89/35,0/1,1
+OBS,ordinary-015,1,first,0,148/1617,0/1,1
+OBS,ordinary-015,1,second,0,0/1,121/105,0
+OBS,ordinary-015,1,second,1,0/1,121/49,0
+OBS,ordinary-015,2,second,0,-8/165,121/105,0
+OBS,ordinary-015,2,second,1,8/77,121/49,0
+OBS,ordinary-015,3,second,0,-16/33,121/105,0
+OBS,ordinary-015,3,second,1,80/77,121/49,0
+OBS,ordinary-015,3,full,0,-425/1323,0/1,1
+OBS,ordinary-015,3,full,1,-1539/385,0/1,1
+OBS,ordinary-015,4,full,0,2794/3969,0/1,1
+OBS,ordinary-015,4,full,1,2243/385,0/1,1
+DONE,ordinary-015
+OBS,ordinary-016,0,full,0,-3/2,0/1,1
+OBS,ordinary-016,0,full,1,8/3,0/1,1
+OBS,ordinary-016,1,full,0,101/22,0/1,1
+OBS,ordinary-016,1,full,1,-167/21,0/1,1
+OBS,ordinary-016,1,first,0,101/44,0/1,1
+OBS,ordinary-016,1,second,0,0/1,169/63,0
+OBS,ordinary-016,1,second,1,0/1,845/147,0
+OBS,ordinary-016,2,second,0,-4/63,169/21,0
+OBS,ordinary-016,2,second,1,20/147,845/49,0
+OBS,ordinary-016,3,second,0,29/105,169/7,0
+OBS,ordinary-016,3,second,1,-29/49,2535/49,0
+OBS,ordinary-016,3,full,0,429/10,0/1,1
+OBS,ordinary-016,3,full,1,-2476/35,0/1,1
+OBS,ordinary-016,4,full,0,-99219/770,0/1,1
+OBS,ordinary-016,4,full,1,51976/245,0/1,1
+DONE,ordinary-016
+OBS,ordinary-017,0,full,0,1/1,0/1,1
+OBS,ordinary-017,0,full,1,8/3,0/1,1
+OBS,ordinary-017,1,full,0,-651/605,0/1,1
+OBS,ordinary-017,1,full,1,799/495,0/1,1
+OBS,ordinary-017,1,first,0,-651/1210,0/1,1
+OBS,ordinary-017,1,second,0,0/1,961/1485,0
+OBS,ordinary-017,1,second,1,0/1,961/693,0
+OBS,ordinary-017,2,second,0,1/7,1922/4455,0
+OBS,ordinary-017,2,second,1,-15/49,1922/2079,0
+OBS,ordinary-017,3,second,0,43/231,3844/13365,0
+OBS,ordinary-017,3,second,1,-215/539,3844/6237,0
+OBS,ordinary-017,3,full,0,-144677/105875,0/1,1
+OBS,ordinary-017,3,full,1,3617/2835,0/1,1
+OBS,ordinary-017,4,full,0,824312/529375,0/1,1
+OBS,ordinary-017,4,full,1,17956/18711,0/1,1
+DONE,ordinary-017
+OBS,ordinary-018,0,full,0,-8/5,0/1,1
+OBS,ordinary-018,0,full,1,-1/5,0/1,1
+OBS,ordinary-018,1,full,0,-24/55,0/1,1
+OBS,ordinary-018,1,full,1,157/165,0/1,1
+OBS,ordinary-018,1,first,0,-12/55,0/1,1
+OBS,ordinary-018,1,second,0,0/1,179/495,0
+OBS,ordinary-018,1,second,1,0/1,179/231,0
+OBS,ordinary-018,2,second,0,-14/45,179/1485,0
+OBS,ordinary-018,2,second,1,2/3,179/693,0
+OBS,ordinary-018,3,second,0,-182/135,179/4455,0
+OBS,ordinary-018,3,second,1,26/9,179/2079,0
+OBS,ordinary-018,3,full,0,-216/6655,0/1,1
+OBS,ordinary-018,3,full,1,-5849/1485,0/1,1
+OBS,ordinary-018,4,full,0,-648/73205,0/1,1
+OBS,ordinary-018,4,full,1,-2833/891,0/1,1
+DONE,ordinary-018
+OBS,ordinary-019,0,full,0,3/5,0/1,1
+OBS,ordinary-019,0,full,1,5/11,0/1,1
+OBS,ordinary-019,1,full,0,37/385,0/1,1
+OBS,ordinary-019,1,full,1,1136/1617,0/1,1
+OBS,ordinary-019,1,first,0,37/770,0/1,1
+OBS,ordinary-019,1,second,0,0/1,1136/4851,0
+OBS,ordinary-019,1,second,1,0/1,5680/11319,0
+OBS,ordinary-019,2,second,0,6/35,1136/14553,0
+OBS,ordinary-019,2,second,1,-18/49,5680/33957,0
+OBS,ordinary-019,3,second,0,-113/385,1136/43659,0
+OBS,ordinary-019,3,second,1,339/539,5680/101871,0
+OBS,ordinary-019,3,full,0,8279/19965,0/1,1
+OBS,ordinary-019,3,full,1,-58391/72765,0/1,1
+OBS,ordinary-019,4,full,0,-88457/219615,0/1,1
+OBS,ordinary-019,4,full,1,222274/218295,0/1,1
+DONE,ordinary-019
+OBS,ordinary-020,0,full,0,-9/2,0/1,1
+OBS,ordinary-020,0,full,1,8/7,0/1,1
+OBS,ordinary-020,1,full,0,-161/10,0/1,1
+OBS,ordinary-020,1,full,1,472/63,0/1,1
+OBS,ordinary-020,1,first,0,-161/20,0/1,1
+OBS,ordinary-020,1,second,0,0/1,472/189,0
+OBS,ordinary-020,1,second,1,0/1,2360/441,0
+OBS,ordinary-020,2,second,0,-32/99,472/567,0
+OBS,ordinary-020,2,second,1,160/231,2360/1323,0
+OBS,ordinary-020,3,second,0,568/2079,472/1701,0
+OBS,ordinary-020,3,second,1,-2840/4851,2360/3969,0
+OBS,ordinary-020,3,full,0,-991107/19250,0/1,1
+OBS,ordinary-020,3,full,1,1472/891,0/1,1
+OBS,ordinary-020,4,full,0,-8589963/96250,0/1,1
+OBS,ordinary-020,4,full,1,-46720/18711,0/1,1
+DONE,ordinary-020
+OBS,ordinary-021,0,full,0,-8/3,0/1,1
+OBS,ordinary-021,0,full,1,0/1,0/1,1
+OBS,ordinary-021,1,full,0,-424/75,0/1,1
+OBS,ordinary-021,1,full,1,-2/15,0/1,1
+OBS,ordinary-021,1,first,0,-212/75,0/1,1
+OBS,ordinary-021,1,second,0,0/1,2/45,0
+OBS,ordinary-021,1,second,1,0/1,2/21,0
+OBS,ordinary-021,2,second,0,8/63,8/225,0
+OBS,ordinary-021,2,second,1,-40/147,8/105,0
+OBS,ordinary-021,3,second,0,137/315,32/1125,0
+OBS,ordinary-021,3,second,1,-137/147,32/525,0
+OBS,ordinary-021,3,full,0,-9652/525,0/1,1
+OBS,ordinary-021,3,full,1,1067/875,0/1,1
+OBS,ordinary-021,4,full,0,-20984/525,0/1,1
+OBS,ordinary-021,4,full,1,-4696/13125,0/1,1
+DONE,ordinary-021
+OBS,ordinary-022,0,full,0,3/2,0/1,1
+OBS,ordinary-022,0,full,1,1/11,0/1,1
+OBS,ordinary-022,1,full,0,17/14,0/1,1
+OBS,ordinary-022,1,full,1,-20/121,0/1,1
+OBS,ordinary-022,1,first,0,17/28,0/1,1
+OBS,ordinary-022,1,second,0,0/1,12/121,0
+OBS,ordinary-022,1,second,1,0/1,180/847,0
+OBS,ordinary-022,2,second,0,7/33,96/1331,0
+OBS,ordinary-022,2,second,1,-5/11,1440/9317,0
+OBS,ordinary-022,3,second,0,-112/605,768/14641,0
+OBS,ordinary-022,3,second,1,48/121,11520/102487,0
+OBS,ordinary-022,3,full,0,1999/1694,0/1,1
+OBS,ordinary-022,3,full,1,-47056/73205,0/1,1
+OBS,ordinary-022,4,full,0,15359/55902,0/1,1
+OBS,ordinary-022,4,full,1,-104474/2415765,0/1,1
+DONE,ordinary-022
+OBS,ordinary-023,0,full,0,1/3,0/1,1
+OBS,ordinary-023,0,full,1,5/7,0/1,1
+OBS,ordinary-023,1,full,0,-8/231,0/1,1
+OBS,ordinary-023,1,full,1,-159/385,0/1,1
+OBS,ordinary-023,1,first,0,-4/231,0/1,1
+OBS,ordinary-023,1,second,0,0/1,97/385,0
+OBS,ordinary-023,1,second,1,0/1,291/539,0
+OBS,ordinary-023,2,second,0,-1/1,873/4235,0
+OBS,ordinary-023,2,second,1,15/7,2619/5929,0
+OBS,ordinary-023,3,second,0,401/275,7857/46585,0
+OBS,ordinary-023,3,second,1,-1203/385,23571/65219,0
+OBS,ordinary-023,3,full,0,-34897/55902,0/1,1
+OBS,ordinary-023,3,full,1,954546/232925,0/1,1
+OBS,ordinary-023,4,full,0,40649/87846,0/1,1
+OBS,ordinary-023,4,full,1,-12104754/2562175,0/1,1
+DONE,ordinary-023
+OBS,ordinary-024,0,full,0,-1/1,0/1,1
+OBS,ordinary-024,0,full,1,3/1,0/1,1
+OBS,ordinary-024,1,full,0,1/5,0/1,1
+OBS,ordinary-024,1,full,1,-81/11,0/1,1
+OBS,ordinary-024,1,first,0,1/10,0/1,1
+OBS,ordinary-024,1,second,0,0/1,27/11,0
+OBS,ordinary-024,1,second,1,0/1,405/77,0
+OBS,ordinary-024,2,second,0,6/7,135/121,0
+OBS,ordinary-024,2,second,1,-90/49,2025/847,0
+OBS,ordinary-024,3,second,0,325/154,675/1331,0
+OBS,ordinary-024,3,second,1,-4875/1078,10125/9317,0
+OBS,ordinary-024,3,full,0,3583/3500,0/1,1
+OBS,ordinary-024,3,full,1,89625/18634,0/1,1
+OBS,ordinary-024,4,full,0,-19499/8750,0/1,1
+OBS,ordinary-024,4,full,1,-1677969/204974,0/1,1
+DONE,ordinary-024
+OBS,ordinary-025,0,full,0,8/5,0/1,1
+OBS,ordinary-025,0,full,1,5/3,0/1,1
+OBS,ordinary-025,1,full,0,-344/105,0/1,1
+OBS,ordinary-025,1,full,1,-44/45,0/1,1
+OBS,ordinary-025,1,first,0,-172/105,0/1,1
+OBS,ordinary-025,1,second,0,0/1,244/135,0
+OBS,ordinary-025,1,second,1,0/1,244/63,0
+OBS,ordinary-025,2,second,0,-18/55,976/405,0
+OBS,ordinary-025,2,second,1,54/77,976/189,0
+OBS,ordinary-025,3,second,0,-116/165,3904/1215,0
+OBS,ordinary-025,3,second,1,116/77,3904/567,0
+OBS,ordinary-025,3,full,0,-134824/56595,0/1,1
+OBS,ordinary-025,3,full,1,-3428/891,0/1,1
+OBS,ordinary-025,4,full,0,822271/264110,0/1,1
+OBS,ordinary-025,4,full,1,-44503/13365,0/1,1
+DONE,ordinary-025
+OBS,ordinary-026,0,full,0,-6/5,0/1,1
+OBS,ordinary-026,0,full,1,-2/11,0/1,1
+OBS,ordinary-026,1,full,0,-24/55,0/1,1
+OBS,ordinary-026,1,full,1,412/1155,0/1,1
+OBS,ordinary-026,1,first,0,-12/55,0/1,1
+OBS,ordinary-026,1,second,0,0/1,412/3465,0
+OBS,ordinary-026,1,second,1,0/1,412/1617,0
+OBS,ordinary-026,2,second,0,2/35,1648/10395,0
+OBS,ordinary-026,2,second,1,-6/49,1648/4851,0
+OBS,ordinary-026,3,second,0,2/105,6592/31185,0
+OBS,ordinary-026,3,second,1,-2/49,6592/14553,0
+OBS,ordinary-026,3,full,0,-384/6655,0/1,1
+OBS,ordinary-026,3,full,1,7186/10395,0/1,1
+OBS,ordinary-026,4,full,0,-1536/73205,0/1,1
+OBS,ordinary-026,4,full,1,-14488/31185,0/1,1
+DONE,ordinary-026
+OBS,ordinary-027,0,full,0,-5/7,0/1,1
+OBS,ordinary-027,0,full,1,9/11,0/1,1
+OBS,ordinary-027,1,full,0,145/154,0/1,1
+OBS,ordinary-027,1,full,1,-67/121,0/1,1
+OBS,ordinary-027,1,first,0,145/308,0/1,1
+OBS,ordinary-027,1,second,0,0/1,7/33,0
+OBS,ordinary-027,1,second,1,0/1,5/11,0
+OBS,ordinary-027,2,second,0,-1/33,56/363,0
+OBS,ordinary-027,2,second,1,5/77,40/121,0
+OBS,ordinary-027,3,second,0,-59/1815,448/3993,0
+OBS,ordinary-027,3,second,1,59/847,320/1331,0
+OBS,ordinary-027,3,full,0,417/770,0/1,1
+OBS,ordinary-027,3,full,1,-28579/73205,0/1,1
+OBS,ordinary-027,4,full,0,-277/770,0/1,1
+OBS,ordinary-027,4,full,1,255252/805255,0/1,1
+DONE,ordinary-027
+OBS,ordinary-028,0,full,0,-3/11,0/1,1
+OBS,ordinary-028,0,full,1,3/2,0/1,1
+OBS,ordinary-028,1,full,0,21/121,0/1,1
+OBS,ordinary-028,1,full,1,93/70,0/1,1
+OBS,ordinary-028,1,first,0,21/242,0/1,1
+OBS,ordinary-028,1,second,0,0/1,81/70,0
+OBS,ordinary-028,1,second,1,0/1,243/98,0
+OBS,ordinary-028,2,second,0,-18/55,81/98,0
+OBS,ordinary-028,2,second,1,54/77,1215/686,0
+OBS,ordinary-028,3,second,0,244/385,405/686,0
+OBS,ordinary-028,3,second,1,-732/539,6075/4802,0
+OBS,ordinary-028,3,full,0,1029/14641,0/1,1
+OBS,ordinary-028,3,full,1,97311/37730,0/1,1
+OBS,ordinary-028,4,full,0,-7203/161051,0/1,1
+OBS,ordinary-028,4,full,1,-284871/264110,0/1,1
+DONE,ordinary-028
+OBS,ordinary-029,0,full,0,3/7,0/1,1
+OBS,ordinary-029,0,full,1,0/1,0/1,1
+OBS,ordinary-029,1,full,0,8/245,0/1,1
+OBS,ordinary-029,1,full,1,4/35,0/1,1
+OBS,ordinary-029,1,first,0,4/245,0/1,1
+OBS,ordinary-029,1,second,0,0/1,4/105,0
+OBS,ordinary-029,1,second,1,0/1,4/49,0
+OBS,ordinary-029,2,second,0,-7/75,4/45,0
+OBS,ordinary-029,2,second,1,1/5,4/21,0
+OBS,ordinary-029,3,second,0,31/225,28/135,0
+OBS,ordinary-029,3,second,1,-31/105,4/9,0
+OBS,ordinary-029,3,full,0,137016/60025,0/1,1
+OBS,ordinary-029,3,full,1,233/225,0/1,1
+OBS,ordinary-029,4,full,0,808008/420175,0/1,1
+OBS,ordinary-029,4,full,1,-10607/4725,0/1,1
+DONE,ordinary-029
+OBS,ordinary-030,0,full,0,0/1,0/1,1
+OBS,ordinary-030,0,full,1,-1/1,0/1,1
+OBS,ordinary-030,1,full,0,12/49,0/1,1
+OBS,ordinary-030,1,full,1,-137/49,0/1,1
+OBS,ordinary-030,1,first,0,6/49,0/1,1
+OBS,ordinary-030,1,second,0,0/1,157/147,0
+OBS,ordinary-030,1,second,1,0/1,785/343,0
+OBS,ordinary-030,2,second,0,-5/9,157/49,0
+OBS,ordinary-030,2,second,1,25/21,2355/343,0
+OBS,ordinary-030,3,second,0,-425/231,471/49,0
+OBS,ordinary-030,3,second,1,2125/539,7065/343,0
+OBS,ordinary-030,3,full,0,52352/26411,0/1,1
+OBS,ordinary-030,3,full,1,-16538/539,0/1,1
+OBS,ordinary-030,4,full,0,-577282/184877,0/1,1
+OBS,ordinary-030,4,full,1,-49999/539,0/1,1
+DONE,ordinary-030
+OBS,ordinary-031,0,full,0,-1/1,0/1,1
+OBS,ordinary-031,0,full,1,0/1,0/1,1
+OBS,ordinary-031,1,full,0,-9/5,0/1,1
+OBS,ordinary-031,1,full,1,27/5,0/1,1
+OBS,ordinary-031,1,first,0,-9/10,0/1,1
+OBS,ordinary-031,1,second,0,0/1,9/5,0
+OBS,ordinary-031,1,second,1,0/1,27/7,0
+OBS,ordinary-031,2,second,0,-1/2,27/35,0
+OBS,ordinary-031,2,second,1,15/14,81/49,0
+OBS,ordinary-031,3,second,0,15/14,81/245,0
+OBS,ordinary-031,3,second,1,-225/98,243/343,0
+OBS,ordinary-031,3,full,0,-9/7,0/1,1
+OBS,ordinary-031,3,full,1,2061/490,0/1,1
+OBS,ordinary-031,4,full,0,-1/2,0/1,1
+OBS,ordinary-031,4,full,1,5664/1715,0/1,1
+DONE,ordinary-031
+OBS,ordinary-032,0,full,0,3/1,0/1,1
+OBS,ordinary-032,0,full,1,1/5,0/1,1
+OBS,ordinary-032,1,full,0,-186/55,0/1,1
+OBS,ordinary-032,1,full,1,-46/55,0/1,1
+OBS,ordinary-032,1,first,0,-93/55,0/1,1
+OBS,ordinary-032,1,second,0,0/1,46/165,0
+OBS,ordinary-032,1,second,1,0/1,46/77,0
+OBS,ordinary-032,2,second,0,14/55,92/165,0
+OBS,ordinary-032,2,second,1,-6/11,92/77,0
+OBS,ordinary-032,3,second,0,-134/165,184/165,0
+OBS,ordinary-032,3,second,1,134/77,184/77,0
+OBS,ordinary-032,3,full,0,-77411/13310,0/1,1
+OBS,ordinary-032,3,full,1,-318/55,0/1,1
+OBS,ordinary-032,4,full,0,16824/73205,0/1,1
+OBS,ordinary-032,4,full,1,556/55,0/1,1
+DONE,ordinary-032
+OBS,ordinary-033,0,full,0,-1/1,0/1,1
+OBS,ordinary-033,0,full,1,-2/3,0/1,1
+OBS,ordinary-033,1,full,0,-79/70,0/1,1
+OBS,ordinary-033,1,full,1,-457/28,0/1,1
+OBS,ordinary-033,1,first,0,-79/140,0/1,1
+OBS,ordinary-033,1,second,0,0/1,457/84,0
+OBS,ordinary-033,1,second,1,0/1,2285/196,0
+OBS,ordinary-033,2,second,0,6/1,457/98,0
+OBS,ordinary-033,2,second,1,-90/7,6855/686,0
+OBS,ordinary-033,3,second,0,813/154,1371/343,0
+OBS,ordinary-033,3,second,1,-12195/1078,20565/2401,0
+OBS,ordinary-033,3,full,0,5801/37730,0/1,1
+OBS,ordinary-033,3,full,1,29025/7546,0/1,1
+OBS,ordinary-033,4,full,0,27007/264110,0/1,1
+OBS,ordinary-033,4,full,1,108684/26411,0/1,1
+DONE,ordinary-033
+OBS,ordinary-034,0,full,0,-9/5,0/1,1
+OBS,ordinary-034,0,full,1,0/1,0/1,1
+OBS,ordinary-034,1,full,0,67/50,0/1,1
+OBS,ordinary-034,1,full,1,-2/11,0/1,1
+OBS,ordinary-034,1,first,0,67/100,0/1,1
+OBS,ordinary-034,1,second,0,0/1,2/33,0
+OBS,ordinary-034,1,second,1,0/1,10/77,0
+OBS,ordinary-034,2,second,0,-32/165,5/33,0
+OBS,ordinary-034,2,second,1,32/77,25/77,0
+OBS,ordinary-034,3,second,0,32/77,25/66,0
+OBS,ordinary-034,3,second,1,-480/539,125/154,0
+OBS,ordinary-034,3,full,0,4372/4375,0/1,1
+OBS,ordinary-034,3,full,1,17/154,0/1,1
+OBS,ordinary-034,4,full,0,-16238/21875,0/1,1
+OBS,ordinary-034,4,full,1,-53/308,0/1,1
+DONE,ordinary-034
+OBS,ordinary-035,0,full,0,8/5,0/1,1
+OBS,ordinary-035,0,full,1,-8/3,0/1,1
+OBS,ordinary-035,1,full,0,-47/10,0/1,1
+OBS,ordinary-035,1,full,1,-10/7,0/1,1
+OBS,ordinary-035,1,first,0,-47/20,0/1,1
+OBS,ordinary-035,1,second,0,0/1,10/21,0
+OBS,ordinary-035,1,second,1,0/1,50/49,0
+OBS,ordinary-035,2,second,0,32/231,0/1,0
+OBS,ordinary-035,2,second,1,-160/539,0/1,0
+OBS,ordinary-035,3,second,0,-20/231,0/1,0
+OBS,ordinary-035,3,second,1,100/539,0/1,0
+OBS,ordinary-035,3,full,0,-1097/55,0/1,1
+OBS,ordinary-035,3,full,1,-20/77,0/1,1
+OBS,ordinary-035,4,full,0,4157/110,0/1,1
+OBS,ordinary-035,4,full,1,-2/1,0/1,1
+DONE,ordinary-035
+OBS,ordinary-036,0,full,0,-2/1,0/1,1
+OBS,ordinary-036,0,full,1,-6/11,0/1,1
+OBS,ordinary-036,1,full,0,32/77,0/1,1
+OBS,ordinary-036,1,full,1,90/121,0/1,1
+OBS,ordinary-036,1,first,0,16/77,0/1,1
+OBS,ordinary-036,1,second,0,0/1,30/121,0
+OBS,ordinary-036,1,second,1,0/1,450/847,0
+OBS,ordinary-036,2,second,0,-28/363,30/121,0
+OBS,ordinary-036,2,second,1,20/121,450/847,0
+OBS,ordinary-036,3,second,0,328/2541,30/121,0
+OBS,ordinary-036,3,second,1,-1640/5929,450/847,0
+OBS,ordinary-036,3,full,0,-530/3773,0/1,1
+OBS,ordinary-036,3,full,1,958/847,0/1,1
+OBS,ordinary-036,4,full,0,-1684/26411,0/1,1
+OBS,ordinary-036,4,full,1,-846/847,0/1,1
+DONE,ordinary-036
+OBS,ordinary-037,0,full,0,-1/1,0/1,1
+OBS,ordinary-037,0,full,1,-5/11,0/1,1
+OBS,ordinary-037,1,full,0,149/35,0/1,1
+OBS,ordinary-037,1,full,1,-65/66,0/1,1
+OBS,ordinary-037,1,first,0,149/70,0/1,1
+OBS,ordinary-037,1,second,0,0/1,65/198,0
+OBS,ordinary-037,1,second,1,0/1,325/462,0
+OBS,ordinary-037,2,second,0,8/63,65/594,0
+OBS,ordinary-037,2,second,1,-40/147,325/1386,0
+OBS,ordinary-037,3,second,0,11/189,65/1782,0
+OBS,ordinary-037,3,second,1,-55/441,325/4158,0
+OBS,ordinary-037,3,full,0,61307/6125,0/1,1
+OBS,ordinary-037,3,full,1,271/4158,0/1,1
+OBS,ordinary-037,4,full,0,-61307/4375,0/1,1
+OBS,ordinary-037,4,full,1,271/12474,0/1,1
+DONE,ordinary-037
+OBS,ordinary-038,0,full,0,-8/7,0/1,1
+OBS,ordinary-038,0,full,1,7/3,0/1,1
+OBS,ordinary-038,1,full,0,-2341/210,0/1,1
+OBS,ordinary-038,1,full,1,-53/3,0/1,1
+OBS,ordinary-038,1,first,0,-2341/420,0/1,1
+OBS,ordinary-038,1,second,0,0/1,55/9,0
+OBS,ordinary-038,1,second,1,0/1,275/21,0
+OBS,ordinary-038,2,second,0,-2/3,55/63,0
+OBS,ordinary-038,2,second,1,10/7,275/147,0
+OBS,ordinary-038,3,second,0,6/7,55/441,0
+OBS,ordinary-038,3,second,1,-90/49,275/1029,0
+OBS,ordinary-038,3,full,0,-15193/189,0/1,1
+OBS,ordinary-038,3,full,1,325/147,0/1,1
+OBS,ordinary-038,4,full,0,-122273/567,0/1,1
+OBS,ordinary-038,4,full,1,-2615/1029,0/1,1
+DONE,ordinary-038
+OBS,ordinary-039,0,full,0,1/1,0/1,1
+OBS,ordinary-039,0,full,1,-3/5,0/1,1
+OBS,ordinary-039,1,full,0,-20/1,0/1,1
+OBS,ordinary-039,1,full,1,-38/55,0/1,1
+OBS,ordinary-039,1,first,0,-10/1,0/1,1
+OBS,ordinary-039,1,second,0,0/1,82/165,0
+OBS,ordinary-039,1,second,1,0/1,82/77,0
+OBS,ordinary-039,2,second,0,-4/55,164/495,0
+OBS,ordinary-039,2,second,1,12/77,164/231,0
+OBS,ordinary-039,3,second,0,-1/165,328/1485,0
+OBS,ordinary-039,3,second,1,1/77,328/693,0
+OBS,ordinary-039,3,full,0,-151/2,0/1,1
+OBS,ordinary-039,3,full,1,-161/495,0/1,1
+OBS,ordinary-039,4,full,0,1039/7,0/1,1
+OBS,ordinary-039,4,full,1,634/10395,0/1,1
+DONE,ordinary-039
+OBS,ordinary-040,0,full,0,7/3,0/1,1
+OBS,ordinary-040,0,full,1,-2/1,0/1,1
+OBS,ordinary-040,1,full,0,-7/9,0/1,1
+OBS,ordinary-040,1,full,1,-8/5,0/1,1
+OBS,ordinary-040,1,first,0,-7/18,0/1,1
+OBS,ordinary-040,1,second,0,0/1,8/15,0
+OBS,ordinary-040,1,second,1,0/1,8/7,0
+OBS,ordinary-040,2,second,0,-8/63,32/75,0
+OBS,ordinary-040,2,second,1,40/147,32/35,0
+OBS,ordinary-040,3,second,0,1/105,128/375,0
+OBS,ordinary-040,3,second,1,-1/49,128/175,0
+OBS,ordinary-040,3,full,0,-1811/2835,0/1,1
+OBS,ordinary-040,3,full,1,-871/875,0/1,1
+OBS,ordinary-040,4,full,0,751/1701,0/1,1
+OBS,ordinary-040,4,full,1,-12952/13125,0/1,1
+DONE,ordinary-040
+OBS,ordinary-041,0,full,0,-8/3,0/1,1
+OBS,ordinary-041,0,full,1,-1/1,0/1,1
+OBS,ordinary-041,1,full,0,-40/33,0/1,1
+OBS,ordinary-041,1,full,1,1/11,0/1,1
+OBS,ordinary-041,1,first,0,-20/33,0/1,1
+OBS,ordinary-041,1,second,0,0/1,1/33,0
+OBS,ordinary-041,1,second,1,0/1,5/77,0
+OBS,ordinary-041,2,second,0,-3/2,1/363,0
+OBS,ordinary-041,2,second,1,45/14,5/847,0
+OBS,ordinary-041,3,second,0,3/22,1/3993,0
+OBS,ordinary-041,3,second,1,-45/154,5/9317,0
+OBS,ordinary-041,3,full,0,-20335/15972,0/1,1
+OBS,ordinary-041,3,full,1,1091/2662,0/1,1
+OBS,ordinary-041,4,full,0,688939/175692,0/1,1
+OBS,ordinary-041,4,full,1,262447/29282,0/1,1
+DONE,ordinary-041
+OBS,ordinary-042,0,full,0,-9/11,0/1,1
+OBS,ordinary-042,0,full,1,8/5,0/1,1
+OBS,ordinary-042,1,full,0,7/5,0/1,1
+OBS,ordinary-042,1,full,1,-32/11,0/1,1
+OBS,ordinary-042,1,first,0,7/10,0/1,1
+OBS,ordinary-042,1,second,0,0/1,32/33,0
+OBS,ordinary-042,1,second,1,0/1,160/77,0
+OBS,ordinary-042,2,second,0,12/11,0/1,0
+OBS,ordinary-042,2,second,1,-180/77,0/1,0
+OBS,ordinary-042,3,second,0,-6/1,0/1,0
+OBS,ordinary-042,3,second,1,90/7,0/1,0
+OBS,ordinary-042,3,full,0,311/55,0/1,1
+OBS,ordinary-042,3,full,1,-18/1,0/1,1
+OBS,ordinary-042,4,full,0,-63/11,0/1,1
+OBS,ordinary-042,4,full,1,4/11,0/1,1
+DONE,ordinary-042
+OBS,ordinary-043,0,full,0,1/1,0/1,1
+OBS,ordinary-043,0,full,1,-5/7,0/1,1
+OBS,ordinary-043,1,full,0,1/1,0/1,1
+OBS,ordinary-043,1,full,1,-41/35,0/1,1
+OBS,ordinary-043,1,first,0,1/2,0/1,1
+OBS,ordinary-043,1,second,0,0/1,41/105,0
+OBS,ordinary-043,1,second,1,0/1,41/49,0
+OBS,ordinary-043,2,second,0,1/15,164/525,0
+OBS,ordinary-043,2,second,1,-1/7,164/245,0
+OBS,ordinary-043,3,second,0,11/75,656/2625,0
+OBS,ordinary-043,3,second,1,-11/35,656/1225,0
+OBS,ordinary-043,3,full,0,23/5,0/1,1
+OBS,ordinary-043,3,full,1,-271/875,0/1,1
+OBS,ordinary-043,4,full,0,-77/10,0/1,1
+OBS,ordinary-043,4,full,1,-4793/8750,0/1,1
+DONE,ordinary-043
+OBS,ordinary-044,0,full,0,-8/3,0/1,1
+OBS,ordinary-044,0,full,1,5/7,0/1,1
+OBS,ordinary-044,1,full,0,2578/495,0/1,1
+OBS,ordinary-044,1,full,1,2921/2695,0/1,1
+OBS,ordinary-044,1,first,0,1289/495,0/1,1
+OBS,ordinary-044,1,second,0,0/1,2921/8085,0
+OBS,ordinary-044,1,second,1,0/1,2921/3773,0
+OBS,ordinary-044,2,second,0,3/121,2921/56595,0
+OBS,ordinary-044,2,second,1,-45/847,2921/26411,0
+OBS,ordinary-044,3,second,0,-42/121,2921/396165,0
+OBS,ordinary-044,3,second,1,90/121,2921/184877,0
+OBS,ordinary-044,3,full,0,132826/9801,0/1,1
+OBS,ordinary-044,3,full,1,-1480499/1452605,0/1,1
+OBS,ordinary-044,4,full,0,-60994/2673,0/1,1
+OBS,ordinary-044,4,full,1,-4505759/10168235,0/1,1
+DONE,ordinary-044
+OBS,ordinary-045,0,full,0,-2/1,0/1,1
+OBS,ordinary-045,0,full,1,-6/7,0/1,1
+OBS,ordinary-045,1,full,0,59/14,0/1,1
+OBS,ordinary-045,1,full,1,3/77,0/1,1
+OBS,ordinary-045,1,first,0,59/28,0/1,1
+OBS,ordinary-045,1,second,0,0/1,43/77,0
+OBS,ordinary-045,1,second,1,0/1,645/539,0
+OBS,ordinary-045,2,second,0,0/1,43/77,0
+OBS,ordinary-045,2,second,1,0/1,645/539,0
+OBS,ordinary-045,3,second,0,4/165,43/77,0
+OBS,ordinary-045,3,second,1,-4/77,645/539,0
+OBS,ordinary-045,3,full,0,-1077/3430,0/1,1
+OBS,ordinary-045,3,full,1,43/385,0/1,1
+OBS,ordinary-045,4,full,0,-83877/264110,0/1,1
+OBS,ordinary-045,4,full,1,-263/4235,0/1,1
+DONE,ordinary-045
+OBS,ordinary-046,0,full,0,7/2,0/1,1
+OBS,ordinary-046,0,full,1,7/11,0/1,1
+OBS,ordinary-046,1,full,0,-81/10,0/1,1
+OBS,ordinary-046,1,full,1,227/4235,0/1,1
+OBS,ordinary-046,1,first,0,-81/20,0/1,1
+OBS,ordinary-046,1,second,0,0/1,2677/12705,0
+OBS,ordinary-046,1,second,1,0/1,2677/5929,0
+OBS,ordinary-046,2,second,0,8/63,2677/27951,0
+OBS,ordinary-046,2,second,1,-40/147,13385/65219,0
+OBS,ordinary-046,3,second,0,-40/693,13385/307461,0
+OBS,ordinary-046,3,second,1,200/1617,66925/717409,0
+OBS,ordinary-046,3,full,0,-4041/490,0/1,1
+OBS,ordinary-046,3,full,1,-49835/307461,0/1,1
+OBS,ordinary-046,4,full,0,54891/3430,0/1,1
+OBS,ordinary-046,4,full,1,-7450879/16910355,0/1,1
+DONE,ordinary-046
+OBS,ordinary-047,0,full,0,-2/1,0/1,1
+OBS,ordinary-047,0,full,1,-4/7,0/1,1
+OBS,ordinary-047,1,full,0,-19/11,0/1,1
+OBS,ordinary-047,1,full,1,514/231,0/1,1
+OBS,ordinary-047,1,first,0,-19/22,0/1,1
+OBS,ordinary-047,1,second,0,0/1,514/693,0
+OBS,ordinary-047,1,second,1,0/1,2570/1617,0
+OBS,ordinary-047,2,second,0,-10/21,2570/2079,0
+OBS,ordinary-047,2,second,1,50/49,12850/4851,0
+OBS,ordinary-047,3,second,0,239/63,12850/6237,0
+OBS,ordinary-047,3,second,1,-1195/147,64250/14553,0
+OBS,ordinary-047,3,full,0,-86169/18634,0/1,1
+OBS,ordinary-047,3,full,1,36511/2079,0/1,1
+OBS,ordinary-047,4,full,0,-258507/102487,0/1,1
+OBS,ordinary-047,4,full,1,-182555/6237,0/1,1
+DONE,ordinary-047
+OBS,ordinary-048,0,full,0,-7/11,0/1,1
+OBS,ordinary-048,0,full,1,8/7,0/1,1
+OBS,ordinary-048,1,full,0,-98/605,0/1,1
+OBS,ordinary-048,1,full,1,138/245,0/1,1
+OBS,ordinary-048,1,first,0,-49/605,0/1,1
+OBS,ordinary-048,1,second,0,0/1,46/245,0
+OBS,ordinary-048,1,second,1,0/1,138/343,0
+OBS,ordinary-048,2,second,0,1/14,46/1715,0
+OBS,ordinary-048,2,second,1,-15/98,138/2401,0
+OBS,ordinary-048,3,second,0,101/294,46/12005,0
+OBS,ordinary-048,3,second,1,-505/686,138/16807,0
+OBS,ordinary-048,3,full,0,-85808/73205,0/1,1
+OBS,ordinary-048,3,full,1,25021/24010,0/1,1
+OBS,ordinary-048,4,full,0,1027283/805255,0/1,1
+OBS,ordinary-048,4,full,1,-29507/84035,0/1,1
+DONE,ordinary-048
+OBS,ordinary-049,0,full,0,4/11,0/1,1
+OBS,ordinary-049,0,full,1,9/2,0/1,1
+OBS,ordinary-049,1,full,0,864/605,0/1,1
+OBS,ordinary-049,1,full,1,-1299/110,0/1,1
+OBS,ordinary-049,1,first,0,432/605,0/1,1
+OBS,ordinary-049,1,second,0,0/1,433/110,0
+OBS,ordinary-049,1,second,1,0/1,1299/154,0
+OBS,ordinary-049,2,second,0,2/11,3031/330,0
+OBS,ordinary-049,2,second,1,-30/77,433/22,0
+OBS,ordinary-049,3,second,0,-32/33,21217/990,0
+OBS,ordinary-049,3,second,1,160/77,3031/66,0
+OBS,ordinary-049,3,full,0,407888/219615,0/1,1
+OBS,ordinary-049,3,full,1,-22177/330,0/1,1
+OBS,ordinary-049,4,full,0,6074176/2415765,0/1,1
+OBS,ordinary-049,4,full,1,153943/990,0/1,1
+DONE,ordinary-049
+OBS,ordinary-050,0,full,0,3/11,0/1,1
+OBS,ordinary-050,0,full,1,-3/2,0/1,1
+OBS,ordinary-050,1,full,0,39/77,0/1,1
+OBS,ordinary-050,1,full,1,454/77,0/1,1
+OBS,ordinary-050,1,first,0,39/154,0/1,1
+OBS,ordinary-050,1,second,0,0/1,470/231,0
+OBS,ordinary-050,1,second,1,0/1,2350/539,0
+OBS,ordinary-050,2,second,0,-8/105,1880/231,0
+OBS,ordinary-050,2,second,1,8/49,9400/539,0
+OBS,ordinary-050,3,second,0,83/245,7520/231,0
+OBS,ordinary-050,3,second,1,-249/343,37600/539,0
+OBS,ordinary-050,3,full,0,1668/3773,0/1,1
+OBS,ordinary-050,3,full,1,256979/2695,0/1,1
+OBS,ordinary-050,4,full,0,21276/26411,0/1,1
+OBS,ordinary-050,4,full,1,-146908/385,0/1,1
+DONE,ordinary-050
+OBS,ordinary-051,0,full,0,0/1,0/1,1
+OBS,ordinary-051,0,full,1,9/5,0/1,1
+OBS,ordinary-051,1,full,0,-1/7,0/1,1
+OBS,ordinary-051,1,full,1,-74/55,0/1,1
+OBS,ordinary-051,1,first,0,-1/14,0/1,1
+OBS,ordinary-051,1,second,0,0/1,124/165,0
+OBS,ordinary-051,1,second,1,0/1,124/77,0
+OBS,ordinary-051,2,second,0,28/363,124/165,0
+OBS,ordinary-051,2,second,1,-20/121,124/77,0
+OBS,ordinary-051,3,second,0,20/121,124/165,0
+OBS,ordinary-051,3,second,1,-300/847,124/77,0
+OBS,ordinary-051,3,full,0,-2899/3465,0/1,1
+OBS,ordinary-051,3,full,1,-514/605,0/1,1
+OBS,ordinary-051,4,full,0,15683/7425,0/1,1
+OBS,ordinary-051,4,full,1,206/605,0/1,1
+DONE,ordinary-051
+OBS,ordinary-052,0,full,0,8/3,0/1,1
+OBS,ordinary-052,0,full,1,-2/7,0/1,1
+OBS,ordinary-052,1,full,0,-320/231,0/1,1
+OBS,ordinary-052,1,full,1,-46/77,0/1,1
+OBS,ordinary-052,1,first,0,-160/231,0/1,1
+OBS,ordinary-052,1,second,0,0/1,62/231,0
+OBS,ordinary-052,1,second,1,0/1,310/539,0
+OBS,ordinary-052,2,second,0,27/77,248/2541,0
+OBS,ordinary-052,2,second,1,-405/539,1240/5929,0
+OBS,ordinary-052,3,second,0,-2388/4235,992/27951,0
+OBS,ordinary-052,3,second,1,7164/5929,4960/65219,0
+OBS,ordinary-052,3,full,0,6356/19965,0/1,1
+OBS,ordinary-052,3,full,1,-82484/46585,0/1,1
+OBS,ordinary-052,4,full,0,67312/219615,0/1,1
+OBS,ordinary-052,4,full,1,-51407/102487,0/1,1
+DONE,ordinary-052
+OBS,ordinary-053,0,full,0,0/1,0/1,1
+OBS,ordinary-053,0,full,1,-1/11,0/1,1
+OBS,ordinary-053,1,full,0,-18/5,0/1,1
+OBS,ordinary-053,1,full,1,3295/847,0/1,1
+OBS,ordinary-053,1,first,0,-9/5,0/1,1
+OBS,ordinary-053,1,second,0,0/1,3295/2541,0
+OBS,ordinary-053,1,second,1,0/1,16475/5929,0
+OBS,ordinary-053,2,second,0,-8/21,13180/27951,0
+OBS,ordinary-053,2,second,1,40/49,65900/65219,0
+OBS,ordinary-053,3,second,0,-370/1617,52720/307461,0
+OBS,ordinary-053,3,second,1,1850/3773,263600/717409,0
+OBS,ordinary-053,3,full,0,-8261/210,0/1,1
+OBS,ordinary-053,3,full,1,-123430/717409,0/1,1
+OBS,ordinary-053,4,full,0,-8117/60,0/1,1
+OBS,ordinary-053,4,full,1,-19798706/7891499,0/1,1
+DONE,ordinary-053
+OBS,ordinary-054,0,full,0,-2/1,0/1,1
+OBS,ordinary-054,0,full,1,4/5,0/1,1
+OBS,ordinary-054,1,full,0,-307/165,0/1,1
+OBS,ordinary-054,1,full,1,-1827/3025,0/1,1
+OBS,ordinary-054,1,first,0,-307/330,0/1,1
+OBS,ordinary-054,1,second,0,0/1,609/3025,0
+OBS,ordinary-054,1,second,1,0/1,261/605,0
+OBS,ordinary-054,2,second,0,1/121,1827/15125,0
+OBS,ordinary-054,2,second,1,-15/847,783/3025,0
+OBS,ordinary-054,3,second,0,52/605,5481/75625,0
+OBS,ordinary-054,3,second,1,-156/847,2349/15125,0
+OBS,ordinary-054,3,full,0,8747/4125,0/1,1
+OBS,ordinary-054,3,full,1,3057/75625,0/1,1
+OBS,ordinary-054,4,full,0,79369/20625,0/1,1
+OBS,ordinary-054,4,full,1,863928/2646875,0/1,1
+DONE,ordinary-054
+OBS,ordinary-055,0,full,0,1/2,0/1,1
+OBS,ordinary-055,0,full,1,8/3,0/1,1
+OBS,ordinary-055,1,full,0,-11/14,0/1,1
+OBS,ordinary-055,1,full,1,-4/15,0/1,1
+OBS,ordinary-055,1,first,0,-11/28,0/1,1
+OBS,ordinary-055,1,second,0,0/1,68/45,0
+OBS,ordinary-055,1,second,1,0/1,68/21,0
+OBS,ordinary-055,2,second,0,4/5,272/225,0
+OBS,ordinary-055,2,second,1,-12/7,272/105,0
+OBS,ordinary-055,3,second,0,246/275,1088/1125,0
+OBS,ordinary-055,3,second,1,-738/385,1088/525,0
+OBS,ordinary-055,3,full,0,79/154,0/1,1
+OBS,ordinary-055,3,full,1,10366/4125,0/1,1
+OBS,ordinary-055,4,full,0,1713/770,0/1,1
+OBS,ordinary-055,4,full,1,56314/20625,0/1,1
+DONE,ordinary-055
+OBS,ordinary-056,0,full,0,-4/3,0/1,1
+OBS,ordinary-056,0,full,1,-1/3,0/1,1
+OBS,ordinary-056,1,full,0,124/21,0/1,1
+OBS,ordinary-056,1,full,1,-82/55,0/1,1
+OBS,ordinary-056,1,first,0,62/21,0/1,1
+OBS,ordinary-056,1,second,0,0/1,82/165,0
+OBS,ordinary-056,1,second,1,0/1,82/77,0
+OBS,ordinary-056,2,second,0,-49/165,82/605,0
+OBS,ordinary-056,2,second,1,7/11,246/847,0
+OBS,ordinary-056,3,second,0,1267/1089,246/6655,0
+OBS,ordinary-056,3,second,1,-905/363,738/9317,0
+OBS,ordinary-056,3,full,0,21136/231,0/1,1
+OBS,ordinary-056,3,full,1,67471/19965,0/1,1
+OBS,ordinary-056,4,full,0,-591280/1617,0/1,1
+OBS,ordinary-056,4,full,1,8907/73205,0/1,1
+DONE,ordinary-056
+OBS,ordinary-057,0,full,0,0/1,0/1,1
+OBS,ordinary-057,0,full,1,-1/11,0/1,1
+OBS,ordinary-057,1,full,0,24/11,0/1,1
+OBS,ordinary-057,1,full,1,113/605,0/1,1
+OBS,ordinary-057,1,first,0,12/11,0/1,1
+OBS,ordinary-057,1,second,0,0/1,113/1815,0
+OBS,ordinary-057,1,second,1,0/1,113/847,0
+OBS,ordinary-057,2,second,0,1/21,113/3993,0
+OBS,ordinary-057,2,second,1,-5/49,565/9317,0
+OBS,ordinary-057,3,second,0,643/2310,565/43923,0
+OBS,ordinary-057,3,second,1,-643/1078,2825/102487,0
+OBS,ordinary-057,3,full,0,14001/1078,0/1,1
+OBS,ordinary-057,3,full,1,895383/1024870,0/1,1
+OBS,ordinary-057,4,full,0,-128691/18865,0/1,1
+OBS,ordinary-057,4,full,1,-20129861/56367850,0/1,1
+DONE,ordinary-057
+OBS,ordinary-058,0,full,0,5/7,0/1,1
+OBS,ordinary-058,0,full,1,4/11,0/1,1
+OBS,ordinary-058,1,full,0,10/7,0/1,1
+OBS,ordinary-058,1,full,1,-1248/2695,0/1,1
+OBS,ordinary-058,1,first,0,5/7,0/1,1
+OBS,ordinary-058,1,second,0,0/1,416/2695,0
+OBS,ordinary-058,1,second,1,0/1,1248/3773,0
+OBS,ordinary-058,2,second,0,16/105,1248/13475,0
+OBS,ordinary-058,2,second,1,-16/49,3744/18865,0
+OBS,ordinary-058,3,second,0,2/25,3744/67375,0
+OBS,ordinary-058,3,second,1,-6/35,11232/94325,0
+OBS,ordinary-058,3,full,0,-249/343,0/1,1
+OBS,ordinary-058,3,full,1,4938/67375,0/1,1
+OBS,ordinary-058,4,full,0,-17981/7203,0/1,1
+OBS,ordinary-058,4,full,1,629308/1010625,0/1,1
+DONE,ordinary-058
+OBS,ordinary-059,0,full,0,-7/2,0/1,1
+OBS,ordinary-059,0,full,1,8/11,0/1,1
+OBS,ordinary-059,1,full,0,14/3,0/1,1
+OBS,ordinary-059,1,full,1,-130/77,0/1,1
+OBS,ordinary-059,1,first,0,7/3,0/1,1
+OBS,ordinary-059,1,second,0,0/1,130/231,0
+OBS,ordinary-059,1,second,1,0/1,650/539,0
+OBS,ordinary-059,2,second,0,-4/77,520/1617,0
+OBS,ordinary-059,2,second,1,60/539,2600/3773,0
+OBS,ordinary-059,3,second,0,862/5929,2080/11319,0
+OBS,ordinary-059,3,second,1,-12930/41503,10400/26411,0
+OBS,ordinary-059,3,full,0,-14/11,0/1,1
+OBS,ordinary-059,3,full,1,-4778/41503,0/1,1
+OBS,ordinary-059,4,full,0,-4/1,0/1,1
+OBS,ordinary-059,4,full,1,336044/290521,0/1,1
+DONE,ordinary-059
+OBS,ordinary-060,0,full,0,-5/2,0/1,1
+OBS,ordinary-060,0,full,1,-9/5,0/1,1
+OBS,ordinary-060,1,full,0,229/175,0/1,1
+OBS,ordinary-060,1,full,1,6/25,0/1,1
+OBS,ordinary-060,1,first,0,229/350,0/1,1
+OBS,ordinary-060,1,second,0,0/1,14/25,0
+OBS,ordinary-060,1,second,1,0/1,6/5,0
+OBS,ordinary-060,2,second,0,16/25,28/125,0
+OBS,ordinary-060,2,second,1,-48/35,12/25,0
+OBS,ordinary-060,3,second,0,-928/2625,56/625,0
+OBS,ordinary-060,3,second,1,928/1225,24/125,0
+OBS,ordinary-060,3,full,0,272/343,0/1,1
+OBS,ordinary-060,3,full,1,-4472/4375,0/1,1
+OBS,ordinary-060,4,full,0,1763/12005,0/1,1
+OBS,ordinary-060,4,full,1,-113944/21875,0/1,1
+DONE,ordinary-060
+OBS,ordinary-061,0,full,0,6/11,0/1,1
+OBS,ordinary-061,0,full,1,-2/5,0/1,1
+OBS,ordinary-061,1,full,0,-153/22,0/1,1
+OBS,ordinary-061,1,full,1,2087/495,0/1,1
+OBS,ordinary-061,1,first,0,-153/44,0/1,1
+OBS,ordinary-061,1,second,0,0/1,2087/1485,0
+OBS,ordinary-061,1,second,1,0/1,2087/693,0
+OBS,ordinary-061,2,second,0,-49/27,2087/1815,0
+OBS,ordinary-061,2,second,1,35/9,2087/847,0
+OBS,ordinary-061,3,second,0,70/99,6261/6655,0
+OBS,ordinary-061,3,second,1,-50/33,18783/9317,0
+OBS,ordinary-061,3,full,0,177/22,0/1,1
+OBS,ordinary-061,3,full,1,98699/19965,0/1,1
+OBS,ordinary-061,4,full,0,1041/154,0/1,1
+OBS,ordinary-061,4,full,1,-741881/219615,0/1,1
+DONE,ordinary-061
+OBS,ordinary-062,0,full,0,1/11,0/1,1
+OBS,ordinary-062,0,full,1,-1/1,0/1,1
+OBS,ordinary-062,1,full,0,-183/110,0/1,1
+OBS,ordinary-062,1,full,1,117/14,0/1,1
+OBS,ordinary-062,1,first,0,-183/220,0/1,1
+OBS,ordinary-062,1,second,0,0/1,39/14,0
+OBS,ordinary-062,1,second,1,0/1,585/98,0
+OBS,ordinary-062,2,second,0,0/1,117/49,0
+OBS,ordinary-062,2,second,1,0/1,1755/343,0
+OBS,ordinary-062,3,second,0,7/5,702/343,0
+OBS,ordinary-062,3,second,1,-3/1,10530/2401,0
+OBS,ordinary-062,3,full,0,-17133/2750,0/1,1
+OBS,ordinary-062,3,full,1,17733/1715,0/1,1
+OBS,ordinary-062,4,full,0,1029879/96250,0/1,1
+OBS,ordinary-062,4,full,1,-75528/12005,0/1,1
+DONE,ordinary-062
+OBS,ordinary-063,0,full,0,-6/11,0/1,1
+OBS,ordinary-063,0,full,1,-1/1,0/1,1
+OBS,ordinary-063,1,full,0,172/77,0/1,1
+OBS,ordinary-063,1,full,1,134/147,0/1,1
+OBS,ordinary-063,1,first,0,86/77,0/1,1
+OBS,ordinary-063,1,second,0,0/1,134/441,0
+OBS,ordinary-063,1,second,1,0/1,670/1029,0
+OBS,ordinary-063,2,second,0,1/7,268/1323,0
+OBS,ordinary-063,2,second,1,-15/49,1340/3087,0
+OBS,ordinary-063,3,second,0,0/1,536/3969,0
+OBS,ordinary-063,3,second,1,0/1,2680/9261,0
+OBS,ordinary-063,3,full,0,28153/22638,0/1,1
+OBS,ordinary-063,3,full,1,536/1323,0/1,1
+OBS,ordinary-063,4,full,0,-72901/26411,0/1,1
+OBS,ordinary-063,4,full,1,-23699/43659,0/1,1
+DONE,ordinary-063
+OBS,ordinary-064,0,full,0,6/5,0/1,1
+OBS,ordinary-064,0,full,1,3/2,0/1,1
+OBS,ordinary-064,1,full,0,-12/11,0/1,1
+OBS,ordinary-064,1,full,1,-22/35,0/1,1
+OBS,ordinary-064,1,first,0,-6/11,0/1,1
+OBS,ordinary-064,1,second,0,0/1,38/105,0
+OBS,ordinary-064,1,second,1,0/1,38/49,0
+OBS,ordinary-064,2,second,0,20/231,152/735,0
+OBS,ordinary-064,2,second,1,-100/539,152/343,0
+OBS,ordinary-064,3,second,0,844/1617,608/5145,0
+OBS,ordinary-064,3,second,1,-4220/3773,608/2401,0
+OBS,ordinary-064,3,full,0,-3540/1331,0/1,1
+OBS,ordinary-064,3,full,1,25668/18865,0/1,1
+OBS,ordinary-064,4,full,0,36759/14641,0/1,1
+OBS,ordinary-064,4,full,1,-178132/132055,0/1,1
+DONE,ordinary-064
+OBS,ordinary-065,0,full,0,3/11,0/1,1
+OBS,ordinary-065,0,full,1,1/1,0/1,1
+OBS,ordinary-065,1,full,0,14/33,0/1,1
+OBS,ordinary-065,1,full,1,14/11,0/1,1
+OBS,ordinary-065,1,first,0,7/33,0/1,1
+OBS,ordinary-065,1,second,0,0/1,14/33,0
+OBS,ordinary-065,1,second,1,0/1,10/11,0
+OBS,ordinary-065,2,second,0,6/55,112/363,0
+OBS,ordinary-065,2,second,1,-18/77,80/121,0
+OBS,ordinary-065,3,second,0,114/605,896/3993,0
+OBS,ordinary-065,3,second,1,-342/847,640/1331,0
+OBS,ordinary-065,3,full,0,434/297,0/1,1
+OBS,ordinary-065,3,full,1,8242/6655,0/1,1
+OBS,ordinary-065,4,full,0,-8582/891,0/1,1
+OBS,ordinary-065,4,full,1,-33664/14641,0/1,1
+DONE,ordinary-065
+OBS,ordinary-066,0,full,0,-7/3,0/1,1
+OBS,ordinary-066,0,full,1,-1/11,0/1,1
+OBS,ordinary-066,1,full,0,1117/150,0/1,1
+OBS,ordinary-066,1,full,1,-3/55,0/1,1
+OBS,ordinary-066,1,first,0,1117/300,0/1,1
+OBS,ordinary-066,1,second,0,0/1,79/495,0
+OBS,ordinary-066,1,second,1,0/1,79/231,0
+OBS,ordinary-066,2,second,0,4/99,553/1485,0
+OBS,ordinary-066,2,second,1,-20/231,79/99,0
+OBS,ordinary-066,3,second,0,38/297,3871/4455,0
+OBS,ordinary-066,3,second,1,-190/693,553/297,0
+OBS,ordinary-066,3,full,0,606383/6600,0/1,1
+OBS,ordinary-066,3,full,1,43/495,0/1,1
+OBS,ordinary-066,4,full,0,-4260521/13200,0/1,1
+OBS,ordinary-066,4,full,1,-961/1485,0/1,1
+DONE,ordinary-066
+OBS,ordinary-067,0,full,0,-7/3,0/1,1
+OBS,ordinary-067,0,full,1,-1/7,0/1,1
+OBS,ordinary-067,1,full,0,-46/75,0/1,1
+OBS,ordinary-067,1,full,1,-4/55,0/1,1
+OBS,ordinary-067,1,first,0,-23/75,0/1,1
+OBS,ordinary-067,1,second,0,0/1,4/165,0
+OBS,ordinary-067,1,second,1,0/1,4/77,0
+OBS,ordinary-067,2,second,0,-3/77,0/1,0
+OBS,ordinary-067,2,second,1,45/539,0/1,0
+OBS,ordinary-067,3,second,0,-5/231,0/1,0
+OBS,ordinary-067,3,second,1,25/539,0/1,0
+OBS,ordinary-067,3,full,0,5162/13125,0/1,1
+OBS,ordinary-067,3,full,1,-5/77,0/1,1
+OBS,ordinary-067,4,full,0,-24676/65625,0/1,1
+OBS,ordinary-067,4,full,1,4/33,0/1,1
+DONE,ordinary-067
+OBS,ordinary-068,0,full,0,3/1,0/1,1
+OBS,ordinary-068,0,full,1,-1/11,0/1,1
+OBS,ordinary-068,1,full,0,159/35,0/1,1
+OBS,ordinary-068,1,full,1,1328/1155,0/1,1
+OBS,ordinary-068,1,first,0,159/70,0/1,1
+OBS,ordinary-068,1,second,0,0/1,1328/3465,0
+OBS,ordinary-068,1,second,1,0/1,1328/1617,0
+OBS,ordinary-068,2,second,0,-8/45,5312/10395,0
+OBS,ordinary-068,2,second,1,8/21,5312/4851,0
+OBS,ordinary-068,3,second,0,404/945,21248/31185,0
+OBS,ordinary-068,3,second,1,-404/441,21248/14553,0
+OBS,ordinary-068,3,full,0,9377/2625,0/1,1
+OBS,ordinary-068,3,full,1,988/297,0/1,1
+OBS,ordinary-068,4,full,0,1123/13125,0/1,1
+OBS,ordinary-068,4,full,1,-95236/22275,0/1,1
+DONE,ordinary-068
+OBS,ordinary-069,0,full,0,1/3,0/1,1
+OBS,ordinary-069,0,full,1,-7/5,0/1,1
+OBS,ordinary-069,1,full,0,424/231,0/1,1
+OBS,ordinary-069,1,full,1,7/11,0/1,1
+OBS,ordinary-069,1,first,0,212/231,0/1,1
+OBS,ordinary-069,1,second,0,0/1,7/33,0
+OBS,ordinary-069,1,second,1,0/1,5/11,0
+OBS,ordinary-069,2,second,0,0/1,35/363,0
+OBS,ordinary-069,2,second,1,0/1,25/121,0
+OBS,ordinary-069,3,second,0,0/1,175/3993,0
+OBS,ordinary-069,3,second,1,0/1,125/1331,0
+OBS,ordinary-069,3,full,0,127058/27951,0/1,1
+OBS,ordinary-069,3,full,1,175/1331,0/1,1
+OBS,ordinary-069,4,full,0,-1763294/1537305,0/1,1
+OBS,ordinary-069,4,full,1,-875/14641,0/1,1
+DONE,ordinary-069
+OBS,ordinary-070,0,full,0,-3/2,0/1,1
+OBS,ordinary-070,0,full,1,-2/1,0/1,1
+OBS,ordinary-070,1,full,0,-669/350,0/1,1
+OBS,ordinary-070,1,full,1,-162/25,0/1,1
+OBS,ordinary-070,1,first,0,-669/700,0/1,1
+OBS,ordinary-070,1,second,0,0/1,54/25,0
+OBS,ordinary-070,1,second,1,0/1,162/35,0
+OBS,ordinary-070,2,second,0,-4/75,162/25,0
+OBS,ordinary-070,2,second,1,4/35,486/35,0
+OBS,ordinary-070,3,second,0,8/75,486/25,0
+OBS,ordinary-070,3,second,1,-8/35,1458/35,0
+OBS,ordinary-070,3,full,0,771/3430,0/1,1
+OBS,ordinary-070,3,full,1,-58/1,0/1,1
+OBS,ordinary-070,4,full,0,8657/24010,0/1,1
+OBS,ordinary-070,4,full,1,-6086/35,0/1,1
+DONE,ordinary-070
+OBS,ordinary-071,0,full,0,1/7,0/1,1
+OBS,ordinary-071,0,full,1,-4/1,0/1,1
+OBS,ordinary-071,1,full,0,153/847,0/1,1
+OBS,ordinary-071,1,full,1,131/22,0/1,1
+OBS,ordinary-071,1,first,0,153/1694,0/1,1
+OBS,ordinary-071,1,second,0,0/1,221/66,0
+OBS,ordinary-071,1,second,1,0/1,1105/154,0
+OBS,ordinary-071,2,second,0,25/12,221/33,0
+OBS,ordinary-071,2,second,1,-125/28,1105/77,0
+OBS,ordinary-071,3,second,0,-305/66,442/33,0
+OBS,ordinary-071,3,second,1,1525/154,2210/77,0
+OBS,ordinary-071,3,full,0,108951/102487,0/1,1
+OBS,ordinary-071,3,full,1,219/22,0/1,1
+OBS,ordinary-071,4,full,0,-7362483/5636785,0/1,1
+OBS,ordinary-071,4,full,1,-186/11,0/1,1
+DONE,ordinary-071
+OBS,ordinary-072,0,full,0,4/7,0/1,1
+OBS,ordinary-072,0,full,1,-3/11,0/1,1
+OBS,ordinary-072,1,full,0,127/49,0/1,1
+OBS,ordinary-072,1,full,1,201/385,0/1,1
+OBS,ordinary-072,1,first,0,127/98,0/1,1
+OBS,ordinary-072,1,second,0,0/1,67/385,0
+OBS,ordinary-072,1,second,1,0/1,201/539,0
+OBS,ordinary-072,2,second,0,-40/363,402/1925,0
+OBS,ordinary-072,2,second,1,200/847,1206/2695,0
+OBS,ordinary-072,3,second,0,125/363,2412/9625,0
+OBS,ordinary-072,3,second,1,-625/847,7236/13475,0
+OBS,ordinary-072,3,full,0,21771/539,0/1,1
+OBS,ordinary-072,3,full,1,188971/105875,0/1,1
+OBS,ordinary-072,4,full,0,258557/1617,0/1,1
+OBS,ordinary-072,4,full,1,-5085853/1588125,0/1,1
+DONE,ordinary-072
+OBS,ordinary-073,0,full,0,2/1,0/1,1
+OBS,ordinary-073,0,full,1,0/1,0/1,1
+OBS,ordinary-073,1,full,0,8/1,0/1,1
+OBS,ordinary-073,1,full,1,0/1,0/1,1
+OBS,ordinary-073,1,first,0,4/1,0/1,1
+OBS,ordinary-073,1,second,0,0/1,0/1,0
+OBS,ordinary-073,1,second,1,0/1,0/1,0
+OBS,ordinary-073,2,second,0,5/2,0/1,0
+OBS,ordinary-073,2,second,1,-75/14,0/1,0
+OBS,ordinary-073,3,second,0,1/9,0/1,0
+OBS,ordinary-073,3,second,1,-5/21,0/1,0
+OBS,ordinary-073,3,full,0,458/5,0/1,1
+OBS,ordinary-073,3,full,1,1/3,0/1,1
+OBS,ordinary-073,4,full,0,1828/5,0/1,1
+OBS,ordinary-073,4,full,1,2/3,0/1,1
+DONE,ordinary-073
+OBS,ordinary-074,0,full,0,-5/7,0/1,1
+OBS,ordinary-074,0,full,1,1/1,0/1,1
+OBS,ordinary-074,1,full,0,-30/7,0/1,1
+OBS,ordinary-074,1,full,1,37/33,0/1,1
+OBS,ordinary-074,1,first,0,-15/7,0/1,1
+OBS,ordinary-074,1,second,0,0/1,17/33,0
+OBS,ordinary-074,1,second,1,0/1,85/77,0
+OBS,ordinary-074,2,second,0,5/66,68/99,0
+OBS,ordinary-074,2,second,1,-25/154,340/231,0
+OBS,ordinary-074,3,second,0,5/198,272/297,0
+OBS,ordinary-074,3,second,1,-25/462,1360/693,0
+OBS,ordinary-074,3,full,0,-396/35,0/1,1
+OBS,ordinary-074,3,full,1,1229/594,0/1,1
+OBS,ordinary-074,4,full,0,-3564/175,0/1,1
+OBS,ordinary-074,4,full,1,2458/891,0/1,1
+DONE,ordinary-074
+OBS,ordinary-075,0,full,0,1/1,0/1,1
+OBS,ordinary-075,0,full,1,4/1,0/1,1
+OBS,ordinary-075,1,full,0,-1/1,0/1,1
+OBS,ordinary-075,1,full,1,-32/7,0/1,1
+OBS,ordinary-075,1,first,0,-1/2,0/1,1
+OBS,ordinary-075,1,second,0,0/1,32/21,0
+OBS,ordinary-075,1,second,1,0/1,160/49,0
+OBS,ordinary-075,2,second,0,0/1,256/147,0
+OBS,ordinary-075,2,second,1,0/1,1280/343,0
+OBS,ordinary-075,3,second,0,0/1,2048/1029,0
+OBS,ordinary-075,3,second,1,0/1,10240/2401,0
+OBS,ordinary-075,3,full,0,-1/1,0/1,1
+OBS,ordinary-075,3,full,1,-2048/343,0/1,1
+OBS,ordinary-075,4,full,0,1/1,0/1,1
+OBS,ordinary-075,4,full,1,16384/2401,0/1,1
+DONE,ordinary-075
+OBS,ordinary-076,0,full,0,-9/5,0/1,1
+OBS,ordinary-076,0,full,1,7/11,0/1,1
+OBS,ordinary-076,1,full,0,-72/25,0/1,1
+OBS,ordinary-076,1,full,1,-149/165,0/1,1
+OBS,ordinary-076,1,first,0,-36/25,0/1,1
+OBS,ordinary-076,1,second,0,0/1,149/495,0
+OBS,ordinary-076,1,second,1,0/1,149/231,0
+OBS,ordinary-076,2,second,0,0/1,149/495,0
+OBS,ordinary-076,2,second,1,0/1,149/231,0
+OBS,ordinary-076,3,second,0,16/45,149/495,0
+OBS,ordinary-076,3,second,1,-16/21,149/231,0
+OBS,ordinary-076,3,full,0,-4608/625,0/1,1
+OBS,ordinary-076,3,full,1,9/55,0/1,1
+OBS,ordinary-076,4,full,0,-36864/3125,0/1,1
+OBS,ordinary-076,4,full,1,-1/11,0/1,1
+DONE,ordinary-076
+OBS,ordinary-077,0,full,0,-9/2,0/1,1
+OBS,ordinary-077,0,full,1,-4/1,0/1,1
+OBS,ordinary-077,1,full,0,18/5,0/1,1
+OBS,ordinary-077,1,full,1,130/11,0/1,1
+OBS,ordinary-077,1,first,0,9/5,0/1,1
+OBS,ordinary-077,1,second,0,0/1,134/33,0
+OBS,ordinary-077,1,second,1,0/1,670/77,0
+OBS,ordinary-077,2,second,0,0/1,134/11,0
+OBS,ordinary-077,2,second,1,0/1,2010/77,0
+OBS,ordinary-077,3,second,0,-1/7,402/11,0
+OBS,ordinary-077,3,second,1,15/49,6030/77,0
+OBS,ordinary-077,3,full,0,288/125,0/1,1
+OBS,ordinary-077,3,full,1,8157/77,0/1,1
+OBS,ordinary-077,4,full,0,-1152/625,0/1,1
+OBS,ordinary-077,4,full,1,-24427/77,0/1,1
+DONE,ordinary-077
+OBS,ordinary-078,0,full,0,1/3,0/1,1
+OBS,ordinary-078,0,full,1,7/3,0/1,1
+OBS,ordinary-078,1,full,0,61/99,0/1,1
+OBS,ordinary-078,1,full,1,3/1,0/1,1
+OBS,ordinary-078,1,first,0,61/198,0/1,1
+OBS,ordinary-078,1,second,0,0/1,8/1,0
+OBS,ordinary-078,1,second,1,0/1,120/7,0
+OBS,ordinary-078,2,second,0,-21/4,36/1,0
+OBS,ordinary-078,2,second,1,45/4,540/7,0
+OBS,ordinary-078,3,second,0,909/40,162/1,0
+OBS,ordinary-078,3,second,1,-2727/56,2430/7,0
+OBS,ordinary-078,3,full,0,23543/4455,0/1,1
+OBS,ordinary-078,3,full,1,5157/40,0/1,1
+OBS,ordinary-078,4,full,0,1314763/93555,0/1,1
+OBS,ordinary-078,4,full,1,-323811/560,0/1,1
+DONE,ordinary-078
+OBS,ordinary-079,0,full,0,-6/11,0/1,1
+OBS,ordinary-079,0,full,1,-4/7,0/1,1
+OBS,ordinary-079,1,full,0,-987/242,0/1,1
+OBS,ordinary-079,1,full,1,-130/77,0/1,1
+OBS,ordinary-079,1,first,0,-987/484,0/1,1
+OBS,ordinary-079,1,second,0,0/1,130/231,0
+OBS,ordinary-079,1,second,1,0/1,650/539,0
+OBS,ordinary-079,2,second,0,-2/11,260/231,0
+OBS,ordinary-079,2,second,1,30/77,1300/539,0
+OBS,ordinary-079,3,second,0,-91/99,520/231,0
+OBS,ordinary-079,3,second,1,65/33,2600/539,0
+OBS,ordinary-079,3,full,0,-941997/58564,0/1,1
+OBS,ordinary-079,3,full,1,-2197/231,0/1,1
+OBS,ordinary-079,4,full,0,-5217447/322102,0/1,1
+OBS,ordinary-079,4,full,1,-1516/77,0/1,1
+DONE,ordinary-079
+OBS,ordinary-080,0,full,0,8/3,0/1,1
+OBS,ordinary-080,0,full,1,6/5,0/1,1
+OBS,ordinary-080,1,full,0,152/105,0/1,1
+OBS,ordinary-080,1,full,1,2/7,0/1,1
+OBS,ordinary-080,1,first,0,76/105,0/1,1
+OBS,ordinary-080,1,second,0,0/1,22/105,0
+OBS,ordinary-080,1,second,1,0/1,22/49,0
+OBS,ordinary-080,2,second,0,-4/105,22/735,0
+OBS,ordinary-080,2,second,1,4/49,22/343,0
+OBS,ordinary-080,3,second,0,-437/735,22/5145,0
+OBS,ordinary-080,3,second,1,437/343,22/2401,0
+OBS,ordinary-080,3,full,0,19759/5250,0/1,1
+OBS,ordinary-080,3,full,1,-3049/1715,0/1,1
+OBS,ordinary-080,4,full,0,71161/26250,0/1,1
+OBS,ordinary-080,4,full,1,1090/2401,0/1,1
+DONE,ordinary-080
+OBS,ordinary-081,0,full,0,-9/2,0/1,1
+OBS,ordinary-081,0,full,1,-4/5,0/1,1
+OBS,ordinary-081,1,full,0,12/5,0/1,1
+OBS,ordinary-081,1,full,1,148/35,0/1,1
+OBS,ordinary-081,1,first,0,6/5,0/1,1
+OBS,ordinary-081,1,second,0,0/1,148/105,0
+OBS,ordinary-081,1,second,1,0/1,148/49,0
+OBS,ordinary-081,2,second,0,-10/77,74/15,0
+OBS,ordinary-081,2,second,1,150/539,74/7,0
+OBS,ordinary-081,3,second,0,425/693,259/15,0
+OBS,ordinary-081,3,second,1,-2125/1617,37/1,0
+OBS,ordinary-081,3,full,0,4/5,0/1,1
+OBS,ordinary-081,3,full,1,61954/1155,0/1,1
+OBS,ordinary-081,4,full,0,36/55,0/1,1
+OBS,ordinary-081,4,full,1,-216389/1155,0/1,1
+DONE,ordinary-081
+OBS,ordinary-082,0,full,0,3/2,0/1,1
+OBS,ordinary-082,0,full,1,2/3,0/1,1
+OBS,ordinary-082,1,full,0,-133/220,0/1,1
+OBS,ordinary-082,1,full,1,706/693,0/1,1
+OBS,ordinary-082,1,first,0,-133/440,0/1,1
+OBS,ordinary-082,1,second,0,0/1,706/2079,0
+OBS,ordinary-082,1,second,1,0/1,3530/4851,0
+OBS,ordinary-082,2,second,0,8/21,2824/6237,0
+OBS,ordinary-082,2,second,1,-40/49,14120/14553,0
+OBS,ordinary-082,3,second,0,104/441,11296/18711,0
+OBS,ordinary-082,3,second,1,-520/1029,56480/43659,0
+OBS,ordinary-082,3,full,0,-52527/30800,0/1,1
+OBS,ordinary-082,3,full,1,109960/43659,0/1,1
+OBS,ordinary-082,4,full,0,88367/61600,0/1,1
+OBS,ordinary-082,4,full,1,507880/130977,0/1,1
+DONE,ordinary-082
+OBS,ordinary-083,0,full,0,3/11,0/1,1
+OBS,ordinary-083,0,full,1,-7/11,0/1,1
+OBS,ordinary-083,1,full,0,-45/121,0/1,1
+OBS,ordinary-083,1,full,1,5/11,0/1,1
+OBS,ordinary-083,1,first,0,-45/242,0/1,1
+OBS,ordinary-083,1,second,0,0/1,3/11,0
+OBS,ordinary-083,1,second,1,0/1,45/77,0
+OBS,ordinary-083,2,second,0,0/1,3/11,0
+OBS,ordinary-083,2,second,1,0/1,45/77,0
+OBS,ordinary-083,3,second,0,6/77,3/11,0
+OBS,ordinary-083,3,second,1,-90/539,45/77,0
+OBS,ordinary-083,3,full,0,56439/102487,0/1,1
+OBS,ordinary-083,3,full,1,53/77,0/1,1
+OBS,ordinary-083,4,full,0,-244881/805255,0/1,1
+OBS,ordinary-083,4,full,1,-349/385,0/1,1
+DONE,ordinary-083
+OBS,ordinary-084,0,full,0,2/1,0/1,1
+OBS,ordinary-084,0,full,1,-5/7,0/1,1
+OBS,ordinary-084,1,full,0,-23/7,0/1,1
+OBS,ordinary-084,1,full,1,-139/147,0/1,1
+OBS,ordinary-084,1,first,0,-23/14,0/1,1
+OBS,ordinary-084,1,second,0,0/1,139/441,0
+OBS,ordinary-084,1,second,1,0/1,695/1029,0
+OBS,ordinary-084,2,second,0,3/10,278/1029,0
+OBS,ordinary-084,2,second,1,-9/14,1390/2401,0
+OBS,ordinary-084,3,second,0,23/105,556/2401,0
+OBS,ordinary-084,3,second,1,-23/49,8340/16807,0
+OBS,ordinary-084,3,full,0,2553/343,0/1,1
+OBS,ordinary-084,3,full,1,-451/12005,0/1,1
+OBS,ordinary-084,4,full,0,20463/2401,0/1,1
+OBS,ordinary-084,4,full,1,9299/84035,0/1,1
+DONE,ordinary-084
+OBS,ordinary-085,0,full,0,1/5,0/1,1
+OBS,ordinary-085,0,full,1,-3/7,0/1,1
+OBS,ordinary-085,1,full,0,-16/25,0/1,1
+OBS,ordinary-085,1,full,1,313/98,0/1,1
+OBS,ordinary-085,1,first,0,-8/25,0/1,1
+OBS,ordinary-085,1,second,0,0/1,373/294,0
+OBS,ordinary-085,1,second,1,0/1,1865/686,0
+OBS,ordinary-085,2,second,0,-7/6,1865/2058,0
+OBS,ordinary-085,2,second,1,5/2,9325/4802,0
+OBS,ordinary-085,3,second,0,-5/4,9325/14406,0
+OBS,ordinary-085,3,second,1,75/28,46625/33614,0
+OBS,ordinary-085,3,full,0,2258/4375,0/1,1
+OBS,ordinary-085,3,full,1,-20365/9604,0/1,1
+OBS,ordinary-085,4,full,0,52096/65625,0/1,1
+OBS,ordinary-085,4,full,1,-641615/201684,0/1,1
+DONE,ordinary-085
+OBS,ordinary-086,0,full,0,-8/7,0/1,1
+OBS,ordinary-086,0,full,1,3/1,0/1,1
+OBS,ordinary-086,1,full,0,671/735,0/1,1
+OBS,ordinary-086,1,full,1,7/15,0/1,1
+OBS,ordinary-086,1,first,0,671/1470,0/1,1
+OBS,ordinary-086,1,second,0,0/1,11/45,0
+OBS,ordinary-086,1,second,1,0/1,11/21,0
+OBS,ordinary-086,2,second,0,4/27,11/225,0
+OBS,ordinary-086,2,second,1,-20/63,11/105,0
+OBS,ordinary-086,3,second,0,14/135,11/1125,0
+OBS,ordinary-086,3,second,1,-2/9,11/525,0
+OBS,ordinary-086,3,full,0,63893/108045,0/1,1
+OBS,ordinary-086,3,full,1,371/1125,0/1,1
+OBS,ordinary-086,4,full,0,-3379/84035,0/1,1
+OBS,ordinary-086,4,full,1,5621/5625,0/1,1
+DONE,ordinary-086
+OBS,ordinary-087,0,full,0,-3/1,0/1,1
+OBS,ordinary-087,0,full,1,-3/1,0/1,1
+OBS,ordinary-087,1,full,0,-3/5,0/1,1
+OBS,ordinary-087,1,full,1,-15/2,0/1,1
+OBS,ordinary-087,1,first,0,-3/10,0/1,1
+OBS,ordinary-087,1,second,0,0/1,5/2,0
+OBS,ordinary-087,1,second,1,0/1,75/14,0
+OBS,ordinary-087,2,second,0,24/55,25/4,0
+OBS,ordinary-087,2,second,1,-72/77,375/28,0
+OBS,ordinary-087,3,second,0,92/165,125/8,0
+OBS,ordinary-087,3,second,1,-92/77,1875/56,0
+OBS,ordinary-087,3,full,0,-1183/1375,0/1,1
+OBS,ordinary-087,3,full,1,-19889/440,0/1,1
+OBS,ordinary-087,4,full,0,-22991/13750,0/1,1
+OBS,ordinary-087,4,full,1,-101557/880,0/1,1
+DONE,ordinary-087
+OBS,ordinary-088,0,full,0,8/3,0/1,1
+OBS,ordinary-088,0,full,1,-8/3,0/1,1
+OBS,ordinary-088,1,full,0,3/1,0/1,1
+OBS,ordinary-088,1,full,1,-82/21,0/1,1
+OBS,ordinary-088,1,first,0,3/2,0/1,1
+OBS,ordinary-088,1,second,0,0/1,82/63,0
+OBS,ordinary-088,1,second,1,0/1,410/147,0
+OBS,ordinary-088,2,second,0,-2/77,41/63,0
+OBS,ordinary-088,2,second,1,30/539,205/147,0
+OBS,ordinary-088,3,second,0,103/539,41/126,0
+OBS,ordinary-088,3,second,1,-1545/3773,205/294,0
+OBS,ordinary-088,3,full,0,-5/7,0/1,1
+OBS,ordinary-088,3,full,1,-1303/3234,0/1,1
+OBS,ordinary-088,4,full,0,-2/3,0/1,1
+OBS,ordinary-088,4,full,1,2393/6468,0/1,1
+DONE,ordinary-088
+OBS,ordinary-089,0,full,0,1/3,0/1,1
+OBS,ordinary-089,0,full,1,-3/5,0/1,1
+OBS,ordinary-089,1,full,0,-1/1,0/1,1
+OBS,ordinary-089,1,full,1,-138/25,0/1,1
+OBS,ordinary-089,1,first,0,-1/2,0/1,1
+OBS,ordinary-089,1,second,0,0/1,54/25,0
+OBS,ordinary-089,1,second,1,0/1,162/35,0
+OBS,ordinary-089,2,second,0,-12/11,216/125,0
+OBS,ordinary-089,2,second,1,180/77,648/175,0
+OBS,ordinary-089,3,second,0,2108/1155,864/625,0
+OBS,ordinary-089,3,second,1,-2108/539,2592/875,0
+OBS,ordinary-089,3,full,0,-2615/231,0/1,1
+OBS,ordinary-089,3,full,1,93484/48125,0/1,1
+OBS,ordinary-089,4,full,0,-13383/385,0/1,1
+OBS,ordinary-089,4,full,1,-951436/240625,0/1,1
+DONE,ordinary-089
+OBS,ordinary-090,0,full,0,-2/7,0/1,1
+OBS,ordinary-090,0,full,1,1/1,0/1,1
+OBS,ordinary-090,1,full,0,-911/385,0/1,1
+OBS,ordinary-090,1,full,1,-312/55,0/1,1
+OBS,ordinary-090,1,first,0,-911/770,0/1,1
+OBS,ordinary-090,1,second,0,0/1,104/55,0
+OBS,ordinary-090,1,second,1,0/1,312/77,0
+OBS,ordinary-090,2,second,0,3/5,312/605,0
+OBS,ordinary-090,2,second,1,-9/7,936/847,0
+OBS,ordinary-090,3,second,0,-9/55,936/6655,0
+OBS,ordinary-090,3,second,1,27/77,2808/9317,0
+OBS,ordinary-090,3,full,0,578/9317,0/1,1
+OBS,ordinary-090,3,full,1,-1215/1331,0/1,1
+OBS,ordinary-090,4,full,0,403399/717409,0/1,1
+OBS,ordinary-090,4,full,1,157284/102487,0/1,1
+DONE,ordinary-090
+OBS,ordinary-091,0,full,0,3/2,0/1,1
+OBS,ordinary-091,0,full,1,-1/5,0/1,1
+OBS,ordinary-091,1,full,0,1/84,0/1,1
+OBS,ordinary-091,1,full,1,-292/105,0/1,1
+OBS,ordinary-091,1,first,0,1/168,0/1,1
+OBS,ordinary-091,1,second,0,0/1,292/315,0
+OBS,ordinary-091,1,second,1,0/1,292/147,0
+OBS,ordinary-091,2,second,0,-3/2,1168/2205,0
+OBS,ordinary-091,2,second,1,45/14,1168/1029,0
+OBS,ordinary-091,3,second,0,-25/21,4672/15435,0
+OBS,ordinary-091,3,second,1,125/49,4672/7203,0
+OBS,ordinary-091,3,full,0,-17/48,0/1,1
+OBS,ordinary-091,3,full,1,-23047/5145,0/1,1
+OBS,ordinary-091,4,full,0,-895/4704,0/1,1
+OBS,ordinary-091,4,full,1,-45883/36015,0/1,1
+DONE,ordinary-091
+OBS,ordinary-092,0,full,0,-9/11,0/1,1
+OBS,ordinary-092,0,full,1,8/5,0/1,1
+OBS,ordinary-092,1,full,0,37/363,0/1,1
+OBS,ordinary-092,1,full,1,-542/495,0/1,1
+OBS,ordinary-092,1,first,0,37/726,0/1,1
+OBS,ordinary-092,1,second,0,0/1,542/1485,0
+OBS,ordinary-092,1,second,1,0/1,542/693,0
+OBS,ordinary-092,2,second,0,-1/21,1084/5445,0
+OBS,ordinary-092,2,second,1,5/49,1084/2541,0
+OBS,ordinary-092,3,second,0,13/231,2168/19965,0
+OBS,ordinary-092,3,second,1,-65/539,2168/9317,0
+OBS,ordinary-092,3,full,0,8037/102487,0/1,1
+OBS,ordinary-092,3,full,1,-7311/46585,0/1,1
+OBS,ordinary-092,4,full,0,-53393/1127357,0/1,1
+OBS,ordinary-092,4,full,1,58393/1537305,0/1,1
+DONE,ordinary-092
+OBS,ordinary-093,0,full,0,3/1,0/1,1
+OBS,ordinary-093,0,full,1,-3/5,0/1,1
+OBS,ordinary-093,1,full,0,-984/385,0/1,1
+OBS,ordinary-093,1,full,1,-39/55,0/1,1
+OBS,ordinary-093,1,first,0,-492/385,0/1,1
+OBS,ordinary-093,1,second,0,0/1,13/55,0
+OBS,ordinary-093,1,second,1,0/1,39/77,0
+OBS,ordinary-093,2,second,0,-1/14,13/110,0
+OBS,ordinary-093,2,second,1,15/98,39/154,0
+OBS,ordinary-093,3,second,0,25/84,13/220,0
+OBS,ordinary-093,3,second,1,-125/196,39/308,0
+OBS,ordinary-093,3,full,0,-240424/202125,0/1,1
+OBS,ordinary-093,3,full,1,551/770,0/1,1
+OBS,ordinary-093,4,full,0,466696/1010625,0/1,1
+OBS,ordinary-093,4,full,1,-1429/1540,0/1,1
+DONE,ordinary-093
+OBS,ordinary-094,0,full,0,7/2,0/1,1
+OBS,ordinary-094,0,full,1,1/3,0/1,1
+OBS,ordinary-094,1,full,0,-25/22,0/1,1
+OBS,ordinary-094,1,full,1,47/11,0/1,1
+OBS,ordinary-094,1,first,0,-25/44,0/1,1
+OBS,ordinary-094,1,second,0,0/1,47/33,0
+OBS,ordinary-094,1,second,1,0/1,235/77,0
+OBS,ordinary-094,2,second,0,4/9,141/121,0
+OBS,ordinary-094,2,second,1,-20/21,2115/847,0
+OBS,ordinary-094,3,second,0,-116/165,1269/1331,0
+OBS,ordinary-094,3,second,1,116/77,19035/9317,0
+OBS,ordinary-094,3,full,0,17947/13310,0/1,1
+OBS,ordinary-094,3,full,1,4999/6655,0/1,1
+OBS,ordinary-094,4,full,0,-108249/29282,0/1,1
+OBS,ordinary-094,4,full,1,79275/14641,0/1,1
+DONE,ordinary-094
+OBS,ordinary-095,0,full,0,-5/7,0/1,1
+OBS,ordinary-095,0,full,1,-4/7,0/1,1
+OBS,ordinary-095,1,full,0,110/21,0/1,1
+OBS,ordinary-095,1,full,1,-2005/308,0/1,1
+OBS,ordinary-095,1,first,0,55/21,0/1,1
+OBS,ordinary-095,1,second,0,0/1,2005/924,0
+OBS,ordinary-095,1,second,1,0/1,10025/2156,0
+OBS,ordinary-095,2,second,0,-15/14,10025/10164,0
+OBS,ordinary-095,2,second,1,225/98,50125/23716,0
+OBS,ordinary-095,3,second,0,-533/462,50125/111804,0
+OBS,ordinary-095,3,second,1,2665/1078,250625/260876,0
+OBS,ordinary-095,3,full,0,1048/35,0/1,1
+OBS,ordinary-095,3,full,1,-179111/37268,0/1,1
+OBS,ordinary-095,4,full,0,23616/385,0/1,1
+OBS,ordinary-095,4,full,1,-1454575/409948,0/1,1
+DONE,ordinary-095
+OBS,ordinary-096,0,full,0,3/5,0/1,1
+OBS,ordinary-096,0,full,1,-1/5,0/1,1
+OBS,ordinary-096,1,full,0,-471/175,0/1,1
+OBS,ordinary-096,1,full,1,989/385,0/1,1
+OBS,ordinary-096,1,first,0,-471/350,0/1,1
+OBS,ordinary-096,1,second,0,0/1,989/1155,0
+OBS,ordinary-096,1,second,1,0/1,989/539,0
+OBS,ordinary-096,2,second,0,2/11,3956/8085,0
+OBS,ordinary-096,2,second,1,-30/77,3956/3773,0
+OBS,ordinary-096,3,second,0,-166/385,15824/56595,0
+OBS,ordinary-096,3,second,1,498/539,15824/26411,0
+OBS,ordinary-096,3,full,0,647/625,0/1,1
+OBS,ordinary-096,3,full,1,-8578/18865,0/1,1
+OBS,ordinary-096,4,full,0,-69203/153125,0/1,1
+OBS,ordinary-096,4,full,1,65182/132055,0/1,1
+DONE,ordinary-096
+OBS,ordinary-097,0,full,0,-3/7,0/1,1
+OBS,ordinary-097,0,full,1,-2/5,0/1,1
+OBS,ordinary-097,1,full,0,68/35,0/1,1
+OBS,ordinary-097,1,full,1,-14/11,0/1,1
+OBS,ordinary-097,1,first,0,34/35,0/1,1
+OBS,ordinary-097,1,second,0,0/1,106/165,0
+OBS,ordinary-097,1,second,1,0/1,106/77,0
+OBS,ordinary-097,2,second,0,4/15,318/605,0
+OBS,ordinary-097,2,second,1,-4/7,954/847,0
+OBS,ordinary-097,3,second,0,-67/55,2862/6655,0
+OBS,ordinary-097,3,second,1,201/77,8586/9317,0
+OBS,ordinary-097,3,full,0,4273/875,0/1,1
+OBS,ordinary-097,3,full,1,-29991/6655,0/1,1
+OBS,ordinary-097,4,full,0,-9217/4375,0/1,1
+OBS,ordinary-097,4,full,1,27630/14641,0/1,1
+DONE,ordinary-097
+OBS,ordinary-098,0,full,0,-6/5,0/1,1
+OBS,ordinary-098,0,full,1,2/11,0/1,1
+OBS,ordinary-098,1,full,0,232/165,0/1,1
+OBS,ordinary-098,1,full,1,-68/165,0/1,1
+OBS,ordinary-098,1,first,0,116/165,0/1,1
+OBS,ordinary-098,1,second,0,0/1,68/495,0
+OBS,ordinary-098,1,second,1,0/1,68/231,0
+OBS,ordinary-098,2,second,0,0/1,272/2475,0
+OBS,ordinary-098,2,second,1,0/1,272/1155,0
+OBS,ordinary-098,3,second,0,-5/9,1088/12375,0
+OBS,ordinary-098,3,second,1,25/21,1088/5775,0
+OBS,ordinary-098,3,full,0,81398/19965,0/1,1
+OBS,ordinary-098,3,full,1,-7963/4125,0/1,1
+OBS,ordinary-098,4,full,0,-475492/219615,0/1,1
+OBS,ordinary-098,4,full,1,23602/20625,0/1,1
+DONE,ordinary-098
+OBS,ordinary-099,0,full,0,-2/3,0/1,1
+OBS,ordinary-099,0,full,1,7/5,0/1,1
+OBS,ordinary-099,1,full,0,-200/847,0/1,1
+OBS,ordinary-099,1,full,1,6979/3025,0/1,1
+OBS,ordinary-099,1,first,0,-100/847,0/1,1
+OBS,ordinary-099,1,second,0,0/1,6979/9075,0
+OBS,ordinary-099,1,second,1,0/1,997/605,0
+OBS,ordinary-099,2,second,0,-35/66,48853/45375,0
+OBS,ordinary-099,2,second,1,25/22,6979/3025,0
+OBS,ordinary-099,3,second,0,-31/66,341971/226875,0
+OBS,ordinary-099,3,second,1,155/154,48853/15125,0
+OBS,ordinary-099,3,full,0,-1983/83006,0/1,1
+OBS,ordinary-099,3,full,1,470817/151250,0/1,1
+OBS,ordinary-099,4,full,0,115875/290521,0/1,1
+OBS,ordinary-099,4,full,1,2730672/378125,0/1,1
+DONE,ordinary-099
+OBS,ordinary-100,0,full,0,-2/3,0/1,1
+OBS,ordinary-100,0,full,1,-1/7,0/1,1
+OBS,ordinary-100,1,full,0,52/55,0/1,1
+OBS,ordinary-100,1,full,1,-2257/1155,0/1,1
+OBS,ordinary-100,1,first,0,26/55,0/1,1
+OBS,ordinary-100,1,second,0,0/1,2257/3465,0
+OBS,ordinary-100,1,second,1,0/1,2257/1617,0
+OBS,ordinary-100,2,second,0,-8/9,2257/1925,0
+OBS,ordinary-100,2,second,1,40/21,6771/2695,0
+OBS,ordinary-100,3,second,0,-121/45,20313/9625,0
+OBS,ordinary-100,3,second,1,121/21,60939/13475,0
+OBS,ordinary-100,3,full,0,210236/232925,0/1,1
+OBS,ordinary-100,3,full,1,-415742/28875,0/1,1
+OBS,ordinary-100,4,full,0,-1261416/2562175,0/1,1
+OBS,ordinary-100,4,full,1,-1247226/48125,0/1,1
+DONE,ordinary-100
+OBS,ordinary-101,0,full,0,-1/1,0/1,1
+OBS,ordinary-101,0,full,1,-4/11,0/1,1
+OBS,ordinary-101,1,full,0,-43/77,0/1,1
+OBS,ordinary-101,1,full,1,-239/154,0/1,1
+OBS,ordinary-101,1,first,0,-43/154,0/1,1
+OBS,ordinary-101,1,second,0,0/1,239/462,0
+OBS,ordinary-101,1,second,1,0/1,1195/1078,0
+OBS,ordinary-101,2,second,0,-18/35,1195/924,0
+OBS,ordinary-101,2,second,1,54/49,5975/2156,0
+OBS,ordinary-101,3,second,0,-15/7,5975/1848,0
+OBS,ordinary-101,3,second,1,225/49,29875/4312,0
+OBS,ordinary-101,3,full,0,-24968/18865,0/1,1
+OBS,ordinary-101,3,full,1,-9935/616,0/1,1
+OBS,ordinary-101,4,full,0,-405236/1452605,0/1,1
+OBS,ordinary-101,4,full,1,-49387/1232,0/1,1
+DONE,ordinary-101
+OBS,ordinary-102,0,full,0,0/1,0/1,1
+OBS,ordinary-102,0,full,1,-5/11,0/1,1
+OBS,ordinary-102,1,full,0,7/11,0/1,1
+OBS,ordinary-102,1,full,1,46/605,0/1,1
+OBS,ordinary-102,1,first,0,7/22,0/1,1
+OBS,ordinary-102,1,second,0,0/1,118/605,0
+OBS,ordinary-102,1,second,1,0/1,354/847,0
+OBS,ordinary-102,2,second,0,-8/99,944/6655,0
+OBS,ordinary-102,2,second,1,40/231,2832/9317,0
+OBS,ordinary-102,3,second,0,-142/5445,7552/73205,0
+OBS,ordinary-102,3,second,1,142/2541,22656/102487,0
+OBS,ordinary-102,3,full,0,38/77,0/1,1
+OBS,ordinary-102,3,full,1,-1670/43923,0/1,1
+OBS,ordinary-102,4,full,0,131/539,0/1,1
+OBS,ordinary-102,4,full,1,-74486/483153,0/1,1
+DONE,ordinary-102
+OBS,ordinary-103,0,full,0,-1/1,0/1,1
+OBS,ordinary-103,0,full,1,3/1,0/1,1
+OBS,ordinary-103,1,full,0,-116/55,0/1,1
+OBS,ordinary-103,1,full,1,-5/22,0/1,1
+OBS,ordinary-103,1,first,0,-58/55,0/1,1
+OBS,ordinary-103,1,second,0,0/1,19/66,0
+OBS,ordinary-103,1,second,1,0/1,95/154,0
+OBS,ordinary-103,2,second,0,14/9,19/363,0
+OBS,ordinary-103,2,second,1,-10/3,95/847,0
+OBS,ordinary-103,3,second,0,-973/990,38/3993,0
+OBS,ordinary-103,3,second,1,139/66,190/9317,0
+OBS,ordinary-103,3,full,0,-3002/275,0/1,1
+OBS,ordinary-103,3,full,1,-118033/39930,0/1,1
+OBS,ordinary-103,4,full,0,-6064/275,0/1,1
+OBS,ordinary-103,4,full,1,257788/219615,0/1,1
+DONE,ordinary-103
+OBS,ordinary-104,0,full,0,2/7,0/1,1
+OBS,ordinary-104,0,full,1,9/11,0/1,1
+OBS,ordinary-104,1,full,0,-461/847,0/1,1
+OBS,ordinary-104,1,full,1,32/77,0/1,1
+OBS,ordinary-104,1,first,0,-461/1694,0/1,1
+OBS,ordinary-104,1,second,0,0/1,40/231,0
+OBS,ordinary-104,1,second,1,0/1,200/539,0
+OBS,ordinary-104,2,second,0,-4/63,160/1617,0
+OBS,ordinary-104,2,second,1,20/147,800/3773,0
+OBS,ordinary-104,3,second,0,40/441,640/11319,0
+OBS,ordinary-104,3,second,1,-200/1029,3200/26411,0
+OBS,ordinary-104,3,full,0,2645/10164,0/1,1
+OBS,ordinary-104,3,full,1,4616/11319,0/1,1
+OBS,ordinary-104,4,full,0,-4605/6776,0/1,1
+OBS,ordinary-104,4,full,1,8174/79233,0/1,1
+DONE,ordinary-104
+OBS,ordinary-105,0,full,0,7/3,0/1,1
+OBS,ordinary-105,0,full,1,4/1,0/1,1
+OBS,ordinary-105,1,full,0,22/3,0/1,1
+OBS,ordinary-105,1,full,1,167/35,0/1,1
+OBS,ordinary-105,1,first,0,11/3,0/1,1
+OBS,ordinary-105,1,second,0,0/1,167/105,0
+OBS,ordinary-105,1,second,1,0/1,167/49,0
+OBS,ordinary-105,2,second,0,0/1,1336/735,0
+OBS,ordinary-105,2,second,1,0/1,1336/343,0
+OBS,ordinary-105,3,second,0,-2/75,10688/5145,0
+OBS,ordinary-105,3,second,1,2/35,10688/2401,0
+OBS,ordinary-105,3,full,0,1772/15,0/1,1
+OBS,ordinary-105,3,full,1,52754/8575,0/1,1
+OBS,ordinary-105,4,full,0,2396/5,0/1,1
+OBS,ordinary-105,4,full,1,1146046/180075,0/1,1
+DONE,ordinary-105
+OBS,ordinary-106,0,full,0,1/5,0/1,1
+OBS,ordinary-106,0,full,1,2/5,0/1,1
+OBS,ordinary-106,1,full,0,-773/350,0/1,1
+OBS,ordinary-106,1,full,1,-62/35,0/1,1
+OBS,ordinary-106,1,first,0,-773/700,0/1,1
+OBS,ordinary-106,1,second,0,0/1,62/105,0
+OBS,ordinary-106,1,second,1,0/1,62/49,0
+OBS,ordinary-106,2,second,0,-4/11,62/735,0
+OBS,ordinary-106,2,second,1,60/77,62/343,0
+OBS,ordinary-106,3,second,0,344/693,62/5145,0
+OBS,ordinary-106,3,second,1,-1720/1617,62/2401,0
+OBS,ordinary-106,3,full,0,-15271/13750,0/1,1
+OBS,ordinary-106,3,full,1,82234/56595,0/1,1
+OBS,ordinary-106,4,full,0,3223279/481250,0/1,1
+OBS,ordinary-106,4,full,1,1728806/396165,0/1,1
+DONE,ordinary-106
+OBS,ordinary-107,0,full,0,-4/3,0/1,1
+OBS,ordinary-107,0,full,1,-4/5,0/1,1
+OBS,ordinary-107,1,full,0,-38/15,0/1,1
+OBS,ordinary-107,1,full,1,-34/25,0/1,1
+OBS,ordinary-107,1,first,0,-19/15,0/1,1
+OBS,ordinary-107,1,second,0,0/1,106/75,0
+OBS,ordinary-107,1,second,1,0/1,106/35,0
+OBS,ordinary-107,2,second,0,-5/6,318/125,0
+OBS,ordinary-107,2,second,1,25/14,954/175,0
+OBS,ordinary-107,3,second,0,43/66,2862/625,0
+OBS,ordinary-107,3,second,1,-215/154,8586/875,0
+OBS,ordinary-107,3,full,0,-17711/8250,0/1,1
+OBS,ordinary-107,3,full,1,-33713/13750,0/1,1
+OBS,ordinary-107,4,full,0,39793/20625,0/1,1
+OBS,ordinary-107,4,full,1,203271/34375,0/1,1
+DONE,ordinary-107
+OBS,ordinary-108,0,full,0,-5/11,0/1,1
+OBS,ordinary-108,0,full,1,1/7,0/1,1
+OBS,ordinary-108,1,full,0,-509/44,0/1,1
+OBS,ordinary-108,1,full,1,-914/385,0/1,1
+OBS,ordinary-108,1,first,0,-509/88,0/1,1
+OBS,ordinary-108,1,second,0,0/1,1046/1155,0
+OBS,ordinary-108,1,second,1,0/1,1046/539,0
+OBS,ordinary-108,2,second,0,12/11,2092/1925,0
+OBS,ordinary-108,2,second,1,-180/77,6276/2695,0
+OBS,ordinary-108,3,second,0,584/385,12552/9625,0
+OBS,ordinary-108,3,second,1,-1752/539,37656/13475,0
+OBS,ordinary-108,3,full,0,-8211/176,0/1,1
+OBS,ordinary-108,3,full,1,10896/9625,0/1,1
+OBS,ordinary-108,4,full,0,25193/352,0/1,1
+OBS,ordinary-108,4,full,1,894136/529375,0/1,1
+DONE,ordinary-108
+OBS,ordinary-109,0,full,0,9/11,0/1,1
+OBS,ordinary-109,0,full,1,1/5,0/1,1
+OBS,ordinary-109,1,full,0,-9/5,0/1,1
+OBS,ordinary-109,1,full,1,-3/5,0/1,1
+OBS,ordinary-109,1,first,0,-9/10,0/1,1
+OBS,ordinary-109,1,second,0,0/1,3/5,0
+OBS,ordinary-109,1,second,1,0/1,9/7,0
+OBS,ordinary-109,2,second,0,4/21,9/5,0
+OBS,ordinary-109,2,second,1,-20/49,27/7,0
+OBS,ordinary-109,3,second,0,125/231,27/5,0
+OBS,ordinary-109,3,second,1,-625/539,81/7,0
+OBS,ordinary-109,3,full,0,-64437/4235,0/1,1
+OBS,ordinary-109,3,full,1,-1454/385,0/1,1
+OBS,ordinary-109,4,full,0,27993/605,0/1,1
+OBS,ordinary-109,4,full,1,-686/55,0/1,1
+DONE,ordinary-109
+OBS,ordinary-110,0,full,0,-4/3,0/1,1
+OBS,ordinary-110,0,full,1,-2/5,0/1,1
+OBS,ordinary-110,1,full,0,-484/75,0/1,1
+OBS,ordinary-110,1,full,1,16/35,0/1,1
+OBS,ordinary-110,1,first,0,-242/75,0/1,1
+OBS,ordinary-110,1,second,0,0/1,8/21,0
+OBS,ordinary-110,1,second,1,0/1,40/49,0
+OBS,ordinary-110,2,second,0,2/7,16/21,0
+OBS,ordinary-110,2,second,1,-30/49,80/49,0
+OBS,ordinary-110,3,second,0,-31/49,32/21,0
+OBS,ordinary-110,3,second,1,465/343,160/49,0
+OBS,ordinary-110,3,full,0,-6949/75,0/1,1
+OBS,ordinary-110,3,full,1,-17/245,0/1,1
+OBS,ordinary-110,4,full,0,-28076/75,0/1,1
+OBS,ordinary-110,4,full,1,-246/245,0/1,1
+DONE,ordinary-110
+OBS,ordinary-111,0,full,0,-4/3,0/1,1
+OBS,ordinary-111,0,full,1,2/11,0/1,1
+OBS,ordinary-111,1,full,0,82/231,0/1,1
+OBS,ordinary-111,1,full,1,-18/121,0/1,1
+OBS,ordinary-111,1,first,0,41/231,0/1,1
+OBS,ordinary-111,1,second,0,0/1,6/121,0
+OBS,ordinary-111,1,second,1,0/1,90/847,0
+OBS,ordinary-111,2,second,0,0/1,54/1331,0
+OBS,ordinary-111,2,second,1,0/1,810/9317,0
+OBS,ordinary-111,3,second,0,0/1,486/14641,0
+OBS,ordinary-111,3,second,1,0/1,7290/102487,0
+OBS,ordinary-111,3,full,0,-48982/56595,0/1,1
+OBS,ordinary-111,3,full,1,-1458/14641,0/1,1
+OBS,ordinary-111,4,full,0,74498/396165,0/1,1
+OBS,ordinary-111,4,full,1,13122/161051,0/1,1
+DONE,ordinary-111
+OBS,ordinary-112,0,full,0,-1/5,0/1,1
+OBS,ordinary-112,0,full,1,-1/1,0/1,1
+OBS,ordinary-112,1,full,0,8/15,0/1,1
+OBS,ordinary-112,1,full,1,85/77,0/1,1
+OBS,ordinary-112,1,first,0,4/15,0/1,1
+OBS,ordinary-112,1,second,0,0/1,85/231,0
+OBS,ordinary-112,1,second,1,0/1,425/539,0
+OBS,ordinary-112,2,second,0,-1/5,255/847,0
+OBS,ordinary-112,2,second,1,3/7,3825/5929,0
+OBS,ordinary-112,3,second,0,-47/385,2295/9317,0
+OBS,ordinary-112,3,second,1,141/539,34425/65219,0
+OBS,ordinary-112,3,full,0,512/135,0/1,1
+OBS,ordinary-112,3,full,1,17364/46585,0/1,1
+OBS,ordinary-112,4,full,0,-4096/405,0/1,1
+OBS,ordinary-112,4,full,1,-3031003/1537305,0/1,1
+DONE,ordinary-112
+OBS,ordinary-113,0,full,0,1/1,0/1,1
+OBS,ordinary-113,0,full,1,3/11,0/1,1
+OBS,ordinary-113,1,full,0,12/5,0/1,1
+OBS,ordinary-113,1,full,1,-18/55,0/1,1
+OBS,ordinary-113,1,first,0,6/5,0/1,1
+OBS,ordinary-113,1,second,0,0/1,6/55,0
+OBS,ordinary-113,1,second,1,0/1,18/77,0
+OBS,ordinary-113,2,second,0,0/1,36/275,0
+OBS,ordinary-113,2,second,1,0/1,108/385,0
+OBS,ordinary-113,3,second,0,0/1,216/1375,0
+OBS,ordinary-113,3,second,1,0/1,648/1925,0
+OBS,ordinary-113,3,full,0,642/77,0/1,1
+OBS,ordinary-113,3,full,1,-648/1375,0/1,1
+OBS,ordinary-113,4,full,0,1130/77,0/1,1
+OBS,ordinary-113,4,full,1,3888/6875,0/1,1
+DONE,ordinary-113
+OBS,ordinary-114,0,full,0,-7/11,0/1,1
+OBS,ordinary-114,0,full,1,-3/11,0/1,1
+OBS,ordinary-114,1,full,0,-519/154,0/1,1
+OBS,ordinary-114,1,full,1,64/33,0/1,1
+OBS,ordinary-114,1,first,0,-519/308,0/1,1
+OBS,ordinary-114,1,second,0,0/1,112/99,0
+OBS,ordinary-114,1,second,1,0/1,80/33,0
+OBS,ordinary-114,2,second,0,32/63,896/297,0
+OBS,ordinary-114,2,second,1,-160/147,640/99,0
+OBS,ordinary-114,3,second,0,340/189,7168/891,0
+OBS,ordinary-114,3,second,1,-1700/441,5120/297,0
+OBS,ordinary-114,3,full,0,-27191/616,0/1,1
+OBS,ordinary-114,3,full,1,39892/2079,0/1,1
+OBS,ordinary-114,4,full,0,-191041/1232,0/1,1
+OBS,ordinary-114,4,full,1,327452/6237,0/1,1
+DONE,ordinary-114
+OBS,ordinary-115,0,full,0,7/5,0/1,1
+OBS,ordinary-115,0,full,1,8/11,0/1,1
+OBS,ordinary-115,1,full,0,73/21,0/1,1
+OBS,ordinary-115,1,full,1,-376/539,0/1,1
+OBS,ordinary-115,1,first,0,73/42,0/1,1
+OBS,ordinary-115,1,second,0,0/1,376/1617,0
+OBS,ordinary-115,1,second,1,0/1,1880/3773,0
+OBS,ordinary-115,2,second,0,1/77,752/11319,0
+OBS,ordinary-115,2,second,1,-15/539,3760/26411,0
+OBS,ordinary-115,3,second,0,71/1617,1504/79233,0
+OBS,ordinary-115,3,second,1,-355/3773,7520/184877,0
+OBS,ordinary-115,3,full,0,19067/2079,0/1,1
+OBS,ordinary-115,3,full,1,1975/26411,0/1,1
+OBS,ordinary-115,4,full,0,171959/12474,0/1,1
+OBS,ordinary-115,4,full,1,229799/369754,0/1,1
+DONE,ordinary-115
+OBS,ordinary-116,0,full,0,0/1,0/1,1
+OBS,ordinary-116,0,full,1,0/1,0/1,1
+OBS,ordinary-116,1,full,0,-45/77,0/1,1
+OBS,ordinary-116,1,full,1,24/11,0/1,1
+OBS,ordinary-116,1,first,0,-45/154,0/1,1
+OBS,ordinary-116,1,second,0,0/1,8/11,0
+OBS,ordinary-116,1,second,1,0/1,120/77,0
+OBS,ordinary-116,2,second,0,-16/21,8/33,0
+OBS,ordinary-116,2,second,1,80/49,40/77,0
+OBS,ordinary-116,3,second,0,-236/63,8/99,0
+OBS,ordinary-116,3,second,1,1180/147,40/231,0
+OBS,ordinary-116,3,full,0,2265/1078,0/1,1
+OBS,ordinary-116,3,full,1,-2540/231,0/1,1
+OBS,ordinary-116,4,full,0,7225/1078,0/1,1
+OBS,ordinary-116,4,full,1,-3928/693,0/1,1
+DONE,ordinary-116
+OBS,ordinary-117,0,full,0,-3/7,0/1,1
+OBS,ordinary-117,0,full,1,-1/1,0/1,1
+OBS,ordinary-117,1,full,0,68/77,0/1,1
+OBS,ordinary-117,1,full,1,32/77,0/1,1
+OBS,ordinary-117,1,first,0,34/77,0/1,1
+OBS,ordinary-117,1,second,0,0/1,48/77,0
+OBS,ordinary-117,1,second,1,0/1,720/539,0
+OBS,ordinary-117,2,second,0,4/3,384/539,0
+OBS,ordinary-117,2,second,1,-20/7,5760/3773,0
+OBS,ordinary-117,3,second,0,-296/231,3072/3773,0
+OBS,ordinary-117,3,second,1,1480/539,46080/26411,0
+OBS,ordinary-117,3,full,0,41/14,0/1,1
+OBS,ordinary-117,3,full,1,-12456/3773,0/1,1
+OBS,ordinary-117,4,full,0,-47/14,0/1,1
+OBS,ordinary-117,4,full,1,588792/132055,0/1,1
+DONE,ordinary-117
+OBS,ordinary-118,0,full,0,3/7,0/1,1
+OBS,ordinary-118,0,full,1,2/11,0/1,1
+OBS,ordinary-118,1,full,0,953/147,0/1,1
+OBS,ordinary-118,1,full,1,-452/165,0/1,1
+OBS,ordinary-118,1,first,0,953/294,0/1,1
+OBS,ordinary-118,1,second,0,0/1,452/495,0
+OBS,ordinary-118,1,second,1,0/1,452/231,0
+OBS,ordinary-118,2,second,0,2/9,904/2475,0
+OBS,ordinary-118,2,second,1,-10/21,904/1155,0
+OBS,ordinary-118,3,second,0,-13/15,1808/12375,0
+OBS,ordinary-118,3,second,1,13/7,1808/5775,0
+OBS,ordinary-118,3,full,0,111479/14406,0/1,1
+OBS,ordinary-118,3,full,1,-12533/4125,0/1,1
+OBS,ordinary-118,4,full,0,-1394339/369754,0/1,1
+OBS,ordinary-118,4,full,1,28816/20625,0/1,1
+DONE,ordinary-118
+OBS,ordinary-119,0,full,0,3/11,0/1,1
+OBS,ordinary-119,0,full,1,4/11,0/1,1
+OBS,ordinary-119,1,full,0,-76/77,0/1,1
+OBS,ordinary-119,1,full,1,23/22,0/1,1
+OBS,ordinary-119,1,first,0,-38/77,0/1,1
+OBS,ordinary-119,1,second,0,0/1,29/22,0
+OBS,ordinary-119,1,second,1,0/1,435/154,0
+OBS,ordinary-119,2,second,0,-7/30,58/11,0
+OBS,ordinary-119,2,second,1,1/2,870/77,0
+OBS,ordinary-119,3,second,0,-7/10,232/11,0
+OBS,ordinary-119,3,second,1,3/2,3480/77,0
+OBS,ordinary-119,3,full,0,82/385,0/1,1
+OBS,ordinary-119,3,full,1,1609/110,0/1,1
+OBS,ordinary-119,4,full,0,-51/55,0/1,1
+OBS,ordinary-119,4,full,1,-6161/110,0/1,1
+DONE,ordinary-119
+OBS,ordinary-120,0,full,0,-1/1,0/1,1
+OBS,ordinary-120,0,full,1,1/5,0/1,1
+OBS,ordinary-120,1,full,0,-36/77,0/1,1
+OBS,ordinary-120,1,full,1,293/525,0/1,1
+OBS,ordinary-120,1,first,0,-18/77,0/1,1
+OBS,ordinary-120,1,second,0,0/1,293/1575,0
+OBS,ordinary-120,1,second,1,0/1,293/735,0
+OBS,ordinary-120,2,second,0,5/77,2344/7875,0
+OBS,ordinary-120,2,second,1,-75/539,2344/3675,0
+OBS,ordinary-120,3,second,0,347/693,18752/39375,0
+OBS,ordinary-120,3,second,1,-1735/1617,18752/18375,0
+OBS,ordinary-120,3,full,0,-13850/9317,0/1,1
+OBS,ordinary-120,3,full,1,141049/48125,0/1,1
+OBS,ordinary-120,4,full,0,333176/717409,0/1,1
+OBS,ordinary-120,4,full,1,6867494/1684375,0/1,1
+DONE,ordinary-120
+OBS,ordinary-121,0,full,0,1/2,0/1,1
+OBS,ordinary-121,0,full,1,-1/3,0/1,1
+OBS,ordinary-121,1,full,0,-3/5,0/1,1
+OBS,ordinary-121,1,full,1,22/9,0/1,1
+OBS,ordinary-121,1,first,0,-3/10,0/1,1
+OBS,ordinary-121,1,second,0,0/1,32/27,0
+OBS,ordinary-121,1,second,1,0/1,160/63,0
+OBS,ordinary-121,2,second,0,0/1,160/81,0
+OBS,ordinary-121,2,second,1,0/1,800/189,0
+OBS,ordinary-121,3,second,0,-7/2,800/243,0
+OBS,ordinary-121,3,second,1,15/2,4000/567,0
+OBS,ordinary-121,3,full,0,338/125,0/1,1
+OBS,ordinary-121,3,full,1,-601/162,0/1,1
+OBS,ordinary-121,4,full,0,-1574/625,0/1,1
+OBS,ordinary-121,4,full,1,1778/243,0/1,1
+DONE,ordinary-121
+OBS,ordinary-122,0,full,0,-1/1,0/1,1
+OBS,ordinary-122,0,full,1,1/3,0/1,1
+OBS,ordinary-122,1,full,0,-197/154,0/1,1
+OBS,ordinary-122,1,full,1,85/66,0/1,1
+OBS,ordinary-122,1,first,0,-197/308,0/1,1
+OBS,ordinary-122,1,second,0,0/1,85/198,0
+OBS,ordinary-122,1,second,1,0/1,425/462,0
+OBS,ordinary-122,2,second,0,-14/121,85/198,0
+OBS,ordinary-122,2,second,1,30/121,425/462,0
+OBS,ordinary-122,3,second,0,-7/121,85/198,0
+OBS,ordinary-122,3,second,1,15/121,425/462,0
+OBS,ordinary-122,3,full,0,-9059/18634,0/1,1
+OBS,ordinary-122,3,full,1,809/726,0/1,1
+OBS,ordinary-122,4,full,0,210011/1024870,0/1,1
+OBS,ordinary-122,4,full,1,1273/3630,0/1,1
+DONE,ordinary-122
+OBS,ordinary-123,0,full,0,-6/11,0/1,1
+OBS,ordinary-123,0,full,1,-4/5,0/1,1
+OBS,ordinary-123,1,full,0,9/7,0/1,1
+OBS,ordinary-123,1,full,1,328/385,0/1,1
+OBS,ordinary-123,1,first,0,9/14,0/1,1
+OBS,ordinary-123,1,second,0,0/1,184/385,0
+OBS,ordinary-123,1,second,1,0/1,552/539,0
+OBS,ordinary-123,2,second,0,-16/231,736/4235,0
+OBS,ordinary-123,2,second,1,80/539,2208/5929,0
+OBS,ordinary-123,3,second,0,-2384/17787,2944/46585,0
+OBS,ordinary-123,3,second,1,11920/41503,8832/65219,0
+OBS,ordinary-123,3,full,0,-18/49,0/1,1
+OBS,ordinary-123,3,full,1,-94384/326095,0/1,1
+OBS,ordinary-123,4,full,0,-9/35,0/1,1
+OBS,ordinary-123,4,full,1,-1197432/3587045,0/1,1
+DONE,ordinary-123
+OBS,ordinary-124,0,full,0,7/11,0/1,1
+OBS,ordinary-124,0,full,1,2/1,0/1,1
+OBS,ordinary-124,1,full,0,10/21,0/1,1
+OBS,ordinary-124,1,full,1,-218/35,0/1,1
+OBS,ordinary-124,1,first,0,5/21,0/1,1
+OBS,ordinary-124,1,second,0,0/1,218/105,0
+OBS,ordinary-124,1,second,1,0/1,218/49,0
+OBS,ordinary-124,2,second,0,0/1,218/75,0
+OBS,ordinary-124,2,second,1,0/1,218/35,0
+OBS,ordinary-124,3,second,0,8/9,1526/375,0
+OBS,ordinary-124,3,second,1,-40/21,218/25,0
+OBS,ordinary-124,3,full,0,3695/2079,0/1,1
+OBS,ordinary-124,3,full,1,-3578/375,0/1,1
+OBS,ordinary-124,4,full,0,39785/12474,0/1,1
+OBS,ordinary-124,4,full,1,9182/625,0/1,1
+DONE,ordinary-124
+OBS,ordinary-125,0,full,0,2/7,0/1,1
+OBS,ordinary-125,0,full,1,3/1,0/1,1
+OBS,ordinary-125,1,full,0,11/21,0/1,1
+OBS,ordinary-125,1,full,1,135/22,0/1,1
+OBS,ordinary-125,1,first,0,11/42,0/1,1
+OBS,ordinary-125,1,second,0,0/1,45/22,0
+OBS,ordinary-125,1,second,1,0/1,675/154,0
+OBS,ordinary-125,2,second,0,-4/3,135/121,0
+OBS,ordinary-125,2,second,1,20/7,2025/847,0
+OBS,ordinary-125,3,second,0,-13/33,810/1331,0
+OBS,ordinary-125,3,second,1,65/77,12150/9317,0
+OBS,ordinary-125,3,full,0,1334/189,0/1,1
+OBS,ordinary-125,3,full,1,857/1331,0/1,1
+OBS,ordinary-125,4,full,0,-118688/6237,0/1,1
+OBS,ordinary-125,4,full,1,-5506/14641,0/1,1
+DONE,ordinary-125
+OBS,ordinary-126,0,full,0,-3/1,0/1,1
+OBS,ordinary-126,0,full,1,8/5,0/1,1
+OBS,ordinary-126,1,full,0,48/7,0/1,1
+OBS,ordinary-126,1,full,1,64/25,0/1,1
+OBS,ordinary-126,1,first,0,24/7,0/1,1
+OBS,ordinary-126,1,second,0,0/1,64/75,0
+OBS,ordinary-126,1,second,1,0/1,64/35,0
+OBS,ordinary-126,2,second,0,0/1,512/375,0
+OBS,ordinary-126,2,second,1,0/1,512/175,0
+OBS,ordinary-126,3,second,0,0/1,4096/1875,0
+OBS,ordinary-126,3,second,1,0/1,4096/875,0
+OBS,ordinary-126,3,full,0,4813/126,0/1,1
+OBS,ordinary-126,3,full,1,4096/625,0/1,1
+OBS,ordinary-126,4,full,0,-33583/378,0/1,1
+OBS,ordinary-126,4,full,1,32768/3125,0/1,1
+DONE,ordinary-126
+OBS,ordinary-127,0,full,0,6/5,0/1,1
+OBS,ordinary-127,0,full,1,0/1,0/1,1
+OBS,ordinary-127,1,full,0,-19/5,0/1,1
+OBS,ordinary-127,1,full,1,-2/1,0/1,1
+OBS,ordinary-127,1,first,0,-19/10,0/1,1
+OBS,ordinary-127,1,second,0,0/1,2/3,0
+OBS,ordinary-127,1,second,1,0/1,10/7,0
+OBS,ordinary-127,2,second,0,1/5,2/9,0
+OBS,ordinary-127,2,second,1,-3/7,10/21,0
+OBS,ordinary-127,3,second,0,-4/15,2/27,0
+OBS,ordinary-127,3,second,1,4/7,10/63,0
+OBS,ordinary-127,3,full,0,-209/20,0/1,1
+OBS,ordinary-127,3,full,1,-46/45,0/1,1
+OBS,ordinary-127,4,full,0,787/40,0/1,1
+OBS,ordinary-127,4,full,1,494/135,0/1,1
+DONE,ordinary-127
+OBS,den-limit-hidden,0,full,0,2/3,0/1,1
+OBS,den-limit-hidden,0,full,1,1/4611686018427387904,0/1,1
+OBS,den-limit-hidden,0,first,0,2/3,0/1,1
+OBS,den-limit-hidden,1,first,0,2/3,0/1,1
+REF,den-limit-hidden,native-replay-1,Hybrid(Computation(DenominatorLimit))
+OBS,numerator-limit-hidden,0,full,0,-3/7,0/1,1
+OBS,numerator-limit-hidden,0,full,1,1298074214633706907132624082305024/1,0/1,1
+OBS,numerator-limit-hidden,0,first,0,-3/7,0/1,1
+OBS,numerator-limit-hidden,1,first,0,-3/7,0/1,1
+REF,numerator-limit-hidden,native-replay-1,Hybrid(Computation(NumeratorLimit))
+OBS,near-den-boundary-cancel,0,full,0,-1/4611686018427387904,0/1,1
+OBS,near-den-boundary-cancel,0,full,1,1/4611686018427387904,0/1,1
+OBS,near-den-boundary-cancel,1,full,0,0/1,0/1,1
+OBS,near-den-boundary-cancel,1,full,1,1/2305843009213693952,0/1,1
+OBS,near-den-boundary-cancel,1,first,0,0/1,0/1,1
+OBS,near-den-boundary-cancel,1,second,0,0/1,1/2305843009213693952,0
+OBS,near-den-boundary-cancel,1,second,1,0/1,1/2305843009213693952,0
+OBS,near-den-boundary-cancel,2,second,0,-1/4611686018427387904,1/2305843009213693952,0
+OBS,near-den-boundary-cancel,2,second,1,1/4611686018427387904,1/2305843009213693952,0
+OBS,near-den-boundary-cancel,3,second,0,0/1,1/2305843009213693952,0
+OBS,near-den-boundary-cancel,3,second,1,0/1,1/2305843009213693952,0
+OBS,near-den-boundary-cancel,3,full,0,0/1,0/1,1
+OBS,near-den-boundary-cancel,3,full,1,1/2305843009213693952,0/1,1
+OBS,near-den-boundary-cancel,4,full,0,-1/4611686018427387904,0/1,1
+OBS,near-den-boundary-cancel,4,full,1,1/4611686018427387904,0/1,1
+DONE,near-den-boundary-cancel
+OBS,near-den-boundary-coprime,0,full,0,1/4611686018427387904,0/1,1
+OBS,near-den-boundary-coprime,0,full,1,1/4611686018427387904,0/1,1
+REF,near-den-boundary-coprime,advance-0,Hybrid(Computation(DenominatorLimit))
+OBS,near-num-boundary-cancel,0,full,0,1298074214633706907132624082305023/1,0/1,1
+OBS,near-num-boundary-cancel,0,full,1,-1298074214633706907132624082305023/1,0/1,1
+OBS,near-num-boundary-cancel,1,full,0,1298074214633706907132624082305022/1,0/1,1
+OBS,near-num-boundary-cancel,1,full,1,-1298074214633706907132624082305022/1,0/1,1
+OBS,near-num-boundary-cancel,1,first,0,1298074214633706907132624082305022/1,0/1,1
+REF,near-num-boundary-cancel,replace-approx,Bounded(UncertifiedTolerance)
+OBS,intermediate-cross-product,0,full,0,1298074214633706907132624082305023/4611686018427387904,0/1,1
+OBS,intermediate-cross-product,0,full,1,-1298074214633706907132624082305023/4611686018427387904,0/1,1
+REF,intermediate-cross-product,advance-0,Hybrid(Computation(Overflow))
+OBS,hidden-overflow-after-entry,0,full,0,1/7,0/1,1
+OBS,hidden-overflow-after-entry,0,full,1,649037107316853453566312041152512/1,0/1,1
+OBS,hidden-overflow-after-entry,0,first,0,1/7,0/1,1
+OBS,hidden-overflow-after-entry,1,first,0,1/7,0/1,1
+REF,hidden-overflow-after-entry,advance-native-1,Hybrid(Computation(NumeratorLimit))
+OBS,hidden-den-after-entry,0,full,0,-2/5,0/1,1
+OBS,hidden-den-after-entry,0,full,1,1/2305843009213693952,0/1,1
+OBS,hidden-den-after-entry,0,first,0,-2/5,0/1,1
+OBS,hidden-den-after-entry,1,first,0,-2/5,0/1,1
+REF,hidden-den-after-entry,advance-native-1,Hybrid(Computation(DenominatorLimit))
+SUMMARY,129,7
+test arbitrary_precision_fixture_bridge ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running unittests src/lib.rs (<TEMP>)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/guarded.rs (<TEMP>)
+
+running 8 tests
+test arbitrary_epoch_and_candidate_reveal_refused ... ok
+test future_direct_reserve_not_just_rank ... ok
+test actual_replay_failure_does_not_erase_source ... ok
+test replay_work_cap_and_bad_input ... ok
+test malformed_inputs_and_bank ... ok
+test real_budget_refusal_preserves_reveal_then_recovers ... ok
+test slots_and_no_source_refusal_are_atomic ... ok
+test independent_online_trajectory_oracle ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (<TEMP>)
+
+running 4 tests
+test tests::refused_purchase_and_unaffordable_fallback_close_scope_without_charge ... ok
+test tests::admission_failure_keeps_direct_and_does_not_charge_failed_purchase ... ok
+test tests::actual_online_purchase_ledger_and_recovery ... ok
+test tests::budget_and_advance_refusal_are_separate_transactions ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/final_budget.rs (<TEMP>)
+
+running 1 test
+test fixed_and_ongoing_reservation_budget_boundary ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (<TEMP>)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/resource.rs (<TEMP>)
+
+running 7 tests
+test zero_dim_and_empty_horizon ... ok
+test invalid_input_epoch_foreign_contract_and_direct_reserve ... ok
+test numeric_recovery_failure_preserves_actual_source_and_state ... ok
+test rebind_vs_replay_projects_and_source_epoch ... ok
+test refuse_last_source_drop_and_no_rank_loss_on_advance ... ok
+test budget_boundary_and_atomic_synchronous_recovery ... ok
+180 independent variable-dimension exact recoveries
+test variable_dimensions_independent_replay_and_bounds ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (<TEMP>)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/rolling.rs (<TEMP>)
+
+running 7 tests
+test joint_family_max_not_separate_extrema ... ok
+test checked_rounding_zero_and_overflow ... ok
+test malformed_schedule_and_lead ... ok
+test per_epoch_tolerance_including_completion ... ok
+test postpone_only_if_recovery_window_remains ... ok
+test zero_lead_and_terminal ... ok
+test independently_enumerated_oracle ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running unittests src/main.rs (<TEMP>)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests pmws022_cost_gate
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests wsg_v07_integration_fixture
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests wsg_v07_peer
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests wsg_v08_peer
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests wsg_v09_peer
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests wsg_dynamic_observation
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests wsg_exact_bounded_bridge
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests wsg_guarded_rolling
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests wsg_predictive_exact
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests wsg_recovery_coordinator
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests wsg_rolling_safety
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

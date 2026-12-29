@@ -1,0 +1,78 @@
+--- /tmp/wsg-v08-bounded/src/bounded_rolling.rs	2026-12-29 13:28:10
++++ src/bounded_rolling.rs	2026-12-29 13:29:51
+@@ -141,3 +141,75 @@
+         Ok(())
+     }
+ }
++
++/// Limited guard policy: exact first, then only explicitly approved bounded
++/// reconstruction, with a caller-declared nonnegative reserve subtracted from
++/// the requested tolerance. Limits are per-attempt Runtime work proxies, not
++/// a total wall-time, peak-memory, or future replay-capacity guarantee.
++#[derive(Debug,Clone,Copy,PartialEq,Eq)]
++pub enum GuardedApproval {
++    ExactOnly{exact_max_work:u64},
++    Bounded{tolerance:Rat,reserve:Rat,exact_max_work:u64,approx_max_work:u64},
++}
++#[derive(Debug,Clone,Copy,PartialEq,Eq)]
++pub enum GuardedError {
++    InvalidReserve,
++    Arithmetic(Error),
++    Rejected(RollingError),
++    BothRejected{exact:RollingError,approximate:RollingError},
++}
++#[derive(Debug,Clone,Copy,PartialEq,Eq)]
++pub struct GuardedReport {
++    pub report:SwitchReport,
++    /// The stricter admitted cap, if explicit bounded permission was supplied.
++    /// An exact route still commits tolerance zero.
++    pub approved_cap:Option<Rat>,
++    /// Present only if an atomic exact attempt failed before bounded success.
++    pub exact_rejection:Option<RollingError>,
++}
++
++impl BoundedRolling {
++    /// Force authentic direct replay into the existing union plan without
++    /// changing the candidate family. No source, work limit, or checked
++    /// arithmetic failure can be bypassed. Delivery/reveal remains pending.
++    pub fn recover_exact_current(&mut self,epoch:usize,max_work:u64)->RResult<SwitchReport>{
++        if epoch!=self.time(){return Err(RollingError::InvalidEpoch)}
++        if self.revealed.is_some(){return Err(RollingError::AlreadyRevealed)}
++        Ok(self.runtime.switch(self.family.plan.clone(),SwitchOptions{
++            tolerance:Rat::ZERO,policy:Policy::DirectReplayOnly,max_work,
++        })?)
++    }
++    /// Safe exact-first replacement. No proof is inferred from forecast,
++    /// retained slots or declared reserve. If exact fails atomically and
++    /// approximation is authorized, Runtime must independently certify
++    /// every observation in the new suffix under the stricter cap.
++    pub fn guarded_replace(&mut self,new:Arc<BoundedFamily>,approval:GuardedApproval)
++        ->std::result::Result<GuardedReport,GuardedError>{
++        // Validate all approval data before any potential successful commit.
++        let (exact_max_work, fallback)=match approval{
++            GuardedApproval::ExactOnly{exact_max_work}=>(exact_max_work,None),
++            GuardedApproval::Bounded{tolerance,reserve,exact_max_work,approx_max_work}=>{
++                if tolerance.num<0 || reserve.num<0{return Err(GuardedError::InvalidReserve)}
++                let cap=tolerance.minus(reserve).map_err(GuardedError::Arithmetic)?;
++                if cap.num<0{return Err(GuardedError::InvalidReserve)}
++                (exact_max_work,Some((cap,approx_max_work)))
++            }
++        };
++        // Structural failures are final, not retried through another route.
++        if self.revealed.is_some(){return Err(GuardedError::Rejected(RollingError::AlreadyRevealed))}
++        if !Arc::ptr_eq(&self.family.plan.origin,&new.plan.origin){
++            return Err(GuardedError::Rejected(RollingError::WrongTimeline))
++        }
++        if new.at!=self.time(){return Err(GuardedError::Rejected(RollingError::InvalidEpoch))}
++        match self.replace_family(new.clone(),Replacement::Exact{max_work:exact_max_work}){
++            Ok(report)=>Ok(GuardedReport{report,approved_cap:fallback.map(|(cap,_)|cap),exact_rejection:None}),
++            Err(exact)=>{
++                let Some((cap,max_work))=fallback else{return Err(GuardedError::Rejected(exact))};
++                match self.replace_family(new,Replacement::ApproveApprox{tolerance:cap,max_work}){
++                    Ok(report)=>Ok(GuardedReport{report,approved_cap:Some(cap),exact_rejection:Some(exact)}),
++                    Err(approximate)=>Err(GuardedError::BothRejected{exact,approximate})
++                }
++            }
++        }
++    }
++}

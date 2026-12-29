@@ -1,0 +1,3 @@
+'ObservationQuotient.factor_sound' depends on axioms: [propext]
+'ObservationQuotient.kernel_iff_future' depends on axioms: [propext, Quot.sound]
+'ObservationQuotient.refine_safe' does not depend on any axioms

@@ -11,3 +11,9 @@ Concept and project direction: Sage (sejiseji). AI-assisted implementation and v
 The original code, notes, synthetic data and verification tools added in `morning-v1.2/` are published under the project MIT license. Public verification logs may omit local environment details; private evidence is retained separately. External sources remain subject to their own rights.
 
 `morning-v1.2/` に追加する独自コード・研究文書・人工データ・検証ツールはプロジェクトのMITライセンスで公開します。公開ログでは環境固有情報を省略する場合があります。原記録は別保存。引用先の権利は各提供元に帰属します。
+
+## WSG v2.0 finite-model research (2026-12-29)
+
+The project MIT license also applies to original software, documentation, synthetic cases and verification tools in `research-v2.0/`. External references and rights remain separate. Independent reviews are AI-assisted and the evidence is limited to the stated finite models.
+
+`research-v2.0/` の独自コード・文書・人工例・検証ツールもMITライセンスで公開します。外部原典の権利は別であり、実環境や実災害予測の保証ではありません。

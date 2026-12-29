@@ -1,0 +1,12 @@
+   Compiling wsg_dynamic_observation v0.6.0 (<STAGING>/auto-clone/wsg-v09-exact/runtime)
+   Compiling wsg_recovery_coordinator v0.1.0 (<STAGING>/auto-clone/wsg-v09-exact/coordinator)
+   Compiling wsg_guarded_rolling v0.1.0 (<STAGING>/auto-clone/wsg-v09-exact)
+    Finished `release` profile [optimized] target(s) in 1.16s
+     Running tests/peer_guarded_exact.rs (target/release/build/wsg_guarded_rolling/59f9f163b4c0130e/out/peer_guarded_exact-59f9f163b4c0130e)
+
+running 1 test
+120 independent guarded runs, 394 scalar exact values, 245 reduced admissions, 108 atomic resource refusals
+test independent_resource_limits_with_online_candidate_reveal ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

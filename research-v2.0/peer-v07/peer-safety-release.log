@@ -1,0 +1,11 @@
+   Compiling wsg_rolling_safety v0.1.0 (<STAGING>/safety-clone)
+    Finished `release` profile [optimized] target(s) in 0.36s
+     Running tests/peer_safety.rs (target/release/build/wsg_rolling_safety/f9945b7c78000b53/out/peer_safety-f9945b7c78000b53)
+
+running 2 tests
+test edge_overflow_and_horizon_and_pair_correlations ... ok
+26420 rational-family, variable-tolerance, suffix/lead cases: continue/start/fail=[4431, 5950, 16039]
+test paired_rational_envelope_matches_exhaustive_branch_oracle ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+

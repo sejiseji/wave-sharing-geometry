@@ -1,0 +1,27 @@
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.00s
+     Running unittests src/lib.rs (target/debug/build/wsg_guarded_rolling/248eb608593ecced/out/wsg_guarded_rolling-248eb608593ecced)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/guarded.rs (target/debug/build/wsg_guarded_rolling/67715b556857f91e/out/guarded-67715b556857f91e)
+
+running 8 tests
+test actual_replay_failure_does_not_erase_source ... ok
+test malformed_inputs_and_bank ... ok
+test arbitrary_epoch_and_candidate_reveal_refused ... ok
+test future_direct_reserve_not_just_rank ... ok
+test replay_work_cap_and_bad_input ... ok
+test real_budget_refusal_preserves_reveal_then_recovers ... ok
+test slots_and_no_source_refusal_are_atomic ... ok
+test independent_online_trajectory_oracle ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+   Doc-tests wsg_guarded_rolling
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
