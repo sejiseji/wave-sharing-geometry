@@ -2,6 +2,17 @@
 
 **波共有幾何**は、既存の波動や状態空間モデルを置き換える新しい物理法則ではない。必要な観測が同じになる条件を先に定義し、伝播計算の共有・保持・復号・誤差・費用を一つの観測契約として扱う研究枠組みである。ここでのv2.0は有限離散線形モデルの研究用再現パッケージであり、災害予報、実音響、実時間処理、普遍的な高速化を保証する製品版ではない。公開済みv1.0を置き換えず、追加の研究版として公開する。
 
+**[図解・全実験動画（GitHub Pages）](https://sejiseji.github.io/wave-sharing-geometry/)**。
+
+公開済み人工映像のみ（無音）：
+- [波紋（直接／共有）](https://sejiseji.github.io/wave-sharing-geometry/#video-ripple-direct-vs-shared) / [元公開MP4](https://github.com/sejiseji/wave-sharing-geometry/blob/d76c1a3d2d80ead1d705f8df81592ab9be6f580b/overnight-v1.1/shader-wave/results/ripple-direct-vs-shared.mp4)
+- [波紋のみ：64kbps](https://sejiseji.github.io/wave-sharing-geometry/#video-reference-h264-64000) / [元公開MP4](https://github.com/sejiseji/wave-sharing-geometry/blob/d76c1a3d2d80ead1d705f8df81592ab9be6f580b/overnight-v1.1/visual-encoding/results/reference-h264-64000.mp4)
+- [波紋のみ：256kbps](https://sejiseji.github.io/wave-sharing-geometry/#video-reference-h264-256000) / [元公開MP4](https://github.com/sejiseji/wave-sharing-geometry/blob/d76c1a3d2d80ead1d705f8df81592ab9be6f580b/overnight-v1.1/visual-encoding/results/reference-h264-256000.mp4)
+- [モデル外模様：64kbps](https://sejiseji.github.io/wave-sharing-geometry/#video-overlay-h264-64000) / [元公開MP4](https://github.com/sejiseji/wave-sharing-geometry/blob/d76c1a3d2d80ead1d705f8df81592ab9be6f580b/overnight-v1.1/visual-encoding/results/overlay-h264-64000.mp4)
+- [モデル外模様：256kbps](https://sejiseji.github.io/wave-sharing-geometry/#video-overlay-h264-256000) / [元公開MP4](https://github.com/sejiseji/wave-sharing-geometry/blob/d76c1a3d2d80ead1d705f8df81592ab9be6f580b/overnight-v1.1/visual-encoding/results/overlay-h264-256000.mp4)
+
+v1.1時点の独立試作映像であり、v2.0の実ゲーム検証ではありません。
+
 ## 図解資料
 
 ![波共有幾何の研究系統](../docs/media/01-roadmap-ja.png)

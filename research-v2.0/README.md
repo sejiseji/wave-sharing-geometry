@@ -4,6 +4,17 @@ WSG studies when computations for specified observations of a fixed discrete lin
 
 Read [Japanese specification](README.ja.md), [semantic contracts](docs/SEMANTIC-CONTRACTS.ja.md), individual crate READMEs, and independent review reports. Offline verification: run `./verify-v2.sh` with Rust/Cargo, Lean 4.19 and Python 3 in PATH. Published as an additive research edition on December 29, 2026; the v1 research candidate is preserved. Original code, documentation and synthetic examples are [MIT licensed](../LICENSE), subject to [the project notice](../NOTICE.md). Independent reviews are AI-assisted checks, not external expert peer review or institutional endorsement. This candidate does not establish real-time deadlines, peak memory caps, empirical physical fidelity, arbitrary future dynamics, or universal speedup.
 
+**[Illustrations and all experiment videos (GitHub Pages)](https://sejiseji.github.io/wave-sharing-geometry/index.en.html)**.
+
+Previously published synthetic clips (silent):
+- [Ripple (direct/shared)](https://sejiseji.github.io/wave-sharing-geometry/index.en.html#video-ripple-direct-vs-shared) / [Published MP4](https://github.com/sejiseji/wave-sharing-geometry/blob/d76c1a3d2d80ead1d705f8df81592ab9be6f580b/overnight-v1.1/shader-wave/results/ripple-direct-vs-shared.mp4)
+- [Ripple only: 64kbps](https://sejiseji.github.io/wave-sharing-geometry/index.en.html#video-reference-h264-64000) / [Published MP4](https://github.com/sejiseji/wave-sharing-geometry/blob/d76c1a3d2d80ead1d705f8df81592ab9be6f580b/overnight-v1.1/visual-encoding/results/reference-h264-64000.mp4)
+- [Ripple only: 256kbps](https://sejiseji.github.io/wave-sharing-geometry/index.en.html#video-reference-h264-256000) / [Published MP4](https://github.com/sejiseji/wave-sharing-geometry/blob/d76c1a3d2d80ead1d705f8df81592ab9be6f580b/overnight-v1.1/visual-encoding/results/reference-h264-256000.mp4)
+- [Out-of-model overlay: 64kbps](https://sejiseji.github.io/wave-sharing-geometry/index.en.html#video-overlay-h264-64000) / [Published MP4](https://github.com/sejiseji/wave-sharing-geometry/blob/d76c1a3d2d80ead1d705f8df81592ab9be6f580b/overnight-v1.1/visual-encoding/results/overlay-h264-64000.mp4)
+- [Out-of-model overlay: 256kbps](https://sejiseji.github.io/wave-sharing-geometry/index.en.html#video-overlay-h264-256000) / [Published MP4](https://github.com/sejiseji/wave-sharing-geometry/blob/d76c1a3d2d80ead1d705f8df81592ab9be6f580b/overnight-v1.1/visual-encoding/results/overlay-h264-256000.mp4)
+
+These are earlier independent research clips, not real-game validation of v2.0.
+
 ## Illustrated guide
 
 ![Wave-Sharing Geometry roadmap](../docs/media/01-roadmap-en.png)
