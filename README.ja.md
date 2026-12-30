@@ -1,8 +1,21 @@
 # 波共有幾何 (Wave-Sharing Geometry, WSG)
 
-**最新版：[WSG v1.0 研究公開候補](release-v1.0-candidate/README.ja.md)** — 統合Rust API、独立55テスト・15工程、Lean78定理・有限例3件、日英資料を収録。[追加研究・反例](https://github.com/sejiseji/wave-sharing-geometry/tree/research/overnight-v1.1/overnight-v1.1) は別の研究枝に保存し、v1.0基盤には未統合です。
+**基礎版：[WSG v1.0 研究公開候補](release-v1.0-candidate/README.ja.md)** — 統合Rust API、独立55テスト・15工程、Lean78定理・有限例3件、日英資料を収録。[追加研究・反例](https://github.com/sejiseji/wave-sharing-geometry/tree/research/overnight-v1.1/overnight-v1.1) は別の研究枝に保存し、v1.0基盤には未統合です。
 **MITライセンスの研究試作です。** [ライセンス](LICENSE)・[権利の範囲](NOTICE.md)。以下のv0.5検証記録と非公開時代のタグ・記述は当時の研究証跡として保持します。
 [English](README.md)
+
+## 図解資料
+
+![波共有幾何の研究系統](docs/media/01-roadmap-ja.png)
+
+- [研究系統](docs/media/01-roadmap-ja.png)
+- [有限波と応答共有](docs/media/02-finite-ja.png)
+- [観測契約・近似・復元](docs/media/03-contract-ja.png)
+- [実測結果と限界](docs/media/04-evidence-ja.png)
+- [活用例と再現できた範囲](docs/media/05-applications-ja.png)
+- [出典・再現手順](docs/media/README.md)
+
+**後続研究版：** [v1.1 追加研究](https://github.com/sejiseji/wave-sharing-geometry/tree/research/overnight-v1.1/overnight-v1.1) · [v1.2 午前研究](https://github.com/sejiseji/wave-sharing-geometry/tree/research/morning-v1.2/morning-v1.2) · [v2.0 有限モデル研究版](https://github.com/sejiseji/wave-sharing-geometry/blob/research/v2.0/research-v2.0/README.ja.md)（[固定タグ](https://github.com/sejiseji/wave-sharing-geometry/tree/v2.0-research/research-v2.0)）。別の公開研究枝であり、v1.0コアを置き換えません。
 
 ## 1. 目的
 波共有幾何は、有限・固定・線形の離散波動モデルを反復観測するための研究枠組みです。CQWSは、検査済みの対称性・相反性によるインパルス応答の同値化と、因果支持により厳密にゼロと分かる時間係数の除去を合成します。同じ離散模型の結果を維持しつつ、前方計算回数と保存係数数を減らせる条件を検証します。新しい物理法則、数学的新規性、普遍的な高速化、特許性、実災害の予測を主張しません。

@@ -4,6 +4,19 @@
 **MIT-licensed research prototype.** [License](LICENSE) · [Scope of rights](NOTICE.md). The following v0.5 review and historical private tags are retained as research evidence; descriptions of earlier private status refer to their original dates.
 [日本語](README.ja.md)
 
+## Illustrated guide
+
+![Wave-Sharing Geometry roadmap](docs/media/01-roadmap-en.png)
+
+- [Research roadmap](docs/media/01-roadmap-en.png)
+- [Finite wave and response reuse](docs/media/02-finite-en.png)
+- [Observation contracts, approximation, recovery](docs/media/03-contract-en.png)
+- [Evidence and limits](docs/media/04-evidence-en.png)
+- [Applications and reproducible scope](docs/media/05-applications-en.png)
+- [Sources and reproduction](docs/media/README.md)
+
+**Later research:** [v1.1 extensions](https://github.com/sejiseji/wave-sharing-geometry/tree/research/overnight-v1.1/overnight-v1.1) · [v1.2 morning research](https://github.com/sejiseji/wave-sharing-geometry/tree/research/morning-v1.2/morning-v1.2) · [v2.0 finite-model research edition](https://github.com/sejiseji/wave-sharing-geometry/blob/research/v2.0/research-v2.0/README.md) ([fixed tag](https://github.com/sejiseji/wave-sharing-geometry/tree/v2.0-research/research-v2.0)). Separate research branches; the v1 core is unchanged.
+
 ## 1. Purpose
 WSG is a research framework for repeated observations of finite, fixed, linear discrete wave models. CQWS combines known principles: impulse-response equivalence under verified symmetries and reciprocity, and removal of provably zero time samples based on causal support. We investigate whether fewer forward solves and fewer stored coefficients can retain the same discrete-model output. This is not a new physical law, a claim of mathematical novelty, universal acceleration, patentability, or operational disaster forecasting.
 
