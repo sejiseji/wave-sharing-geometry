@@ -4,6 +4,12 @@ A research framework for reusing and reconstructing specified observations of fi
 
 **[View illustrations and videos (GitHub Pages)](https://sejiseji.github.io/wave-sharing-geometry/index.en.html)** · [日本語](README.ja.md)
 
+<a href="https://sejiseji.github.io/wave-sharing-geometry/index.en.html#video-ripple-direct-vs-shared"><img src="docs/videos/ripple-loop.gif" alt="Four-second actual GPU loop preview: direct calculation left, shared calculation right" width="640"></a>
+
+**[▶ Watch the ripple comparison (GitHub Pages)](https://sejiseji.github.io/wave-sharing-geometry/index.en.html#video-ripple-direct-vs-shared)**
+
+Four-second looping GIF sampled at 8fps from the published Metal ripple video. Left: direct; right: shared. 128×128 periodic grid; silent. Click for the original MP4 player.
+
 ## Experiment videos
 
 Five previously published synthetic experiment clips, four seconds each and silent. Each link opens the inline player directly. The H.264 clips are comparison material, not a general-purpose codec or a demonstrated game integration.
@@ -19,6 +25,10 @@ Five previously published synthetic experiment clips, four seconds each and sile
 [Video provenance, hashes and format](docs/videos/PROVENANCE.md)
 
 ## Illustrated guide and published editions
+
+<img src="docs/media/05-applications-en.png" alt="Research examples: finite-grid diffraction, actual GPU ripples, and synthetic hearing classification. Not empirical physics or real-game validation." width="720">
+
+Research examples: finite-grid diffraction, actual GPU ripples, and synthetic hearing classification. Not empirical physics or real-game validation.
 
 ![WSG research roadmap](docs/media/01-roadmap-en.png)
 

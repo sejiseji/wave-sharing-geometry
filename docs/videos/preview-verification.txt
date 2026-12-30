@@ -1,0 +1,1 @@
+Verified GIF: 32 frames, 640x320, 4.0s, 8fps sampled, repeat forever, 652703 bytes; actual H.264 timestamps matched.
