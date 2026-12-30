@@ -4,6 +4,12 @@
 
 **[図解・全実験動画（GitHub Pages）](https://sejiseji.github.io/wave-sharing-geometry/)**。
 
+<a href="https://sejiseji.github.io/wave-sharing-geometry/#video-ripple-direct-vs-shared"><img src="https://raw.githubusercontent.com/sejiseji/wave-sharing-geometry/main/docs/videos/ripple-loop.gif" alt="実GPU描画の4秒ループGIF：左が直接計算、右が共有計算" width="640"></a>
+
+**[▶ 波紋の比較動画を再生（GitHub Pages）](https://sejiseji.github.io/wave-sharing-geometry/#video-ripple-direct-vs-shared)**
+
+公開済みMetal波紋映像の4秒ループGIF（8fpsの短縮プレビュー）。左は直接、右は共有。128×128周期格子・無音。画像クリックで元MP4のプレイヤーへ。
+
 公開済み人工映像のみ（無音）：
 - [波紋（直接／共有）](https://sejiseji.github.io/wave-sharing-geometry/#video-ripple-direct-vs-shared) / [元公開MP4](https://github.com/sejiseji/wave-sharing-geometry/blob/d76c1a3d2d80ead1d705f8df81592ab9be6f580b/overnight-v1.1/shader-wave/results/ripple-direct-vs-shared.mp4)
 - [波紋のみ：64kbps](https://sejiseji.github.io/wave-sharing-geometry/#video-reference-h264-64000) / [元公開MP4](https://github.com/sejiseji/wave-sharing-geometry/blob/d76c1a3d2d80ead1d705f8df81592ab9be6f580b/overnight-v1.1/visual-encoding/results/reference-h264-64000.mp4)
@@ -14,6 +20,10 @@
 v1.1時点の独立試作映像であり、v2.0の実ゲーム検証ではありません。
 
 ## 図解資料
+
+<img src="../docs/media/05-applications-ja.png" alt="活用例：有限格子の回折・実GPU波紋・人工聴覚判定。実物理や実ゲームの検証ではありません。" width="720">
+
+活用例：有限格子の回折・実GPU波紋・人工聴覚判定。実物理や実ゲームの検証ではありません。
 
 ![波共有幾何の研究系統](../docs/media/01-roadmap-ja.png)
 
