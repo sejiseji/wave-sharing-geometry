@@ -3,3 +3,14 @@
 WSG studies when computations for specified observations of a fixed discrete linear model can be shared, retained, reconstructed, or approximated with certified error. It is not a new physical wave law. This research package includes Rust prototypes, Lean 4.19 abstract proofs, independent oracles, counterexamples, and reproducible limited synthetic benchmarks.
 
 Read [Japanese specification](README.ja.md), [semantic contracts](docs/SEMANTIC-CONTRACTS.ja.md), individual crate READMEs, and independent review reports. Offline verification: run `./verify-v2.sh` with Rust/Cargo, Lean 4.19 and Python 3 in PATH. Published as an additive research edition on December 29, 2026; the v1 research candidate is preserved. Original code, documentation and synthetic examples are [MIT licensed](../LICENSE), subject to [the project notice](../NOTICE.md). Independent reviews are AI-assisted checks, not external expert peer review or institutional endorsement. This candidate does not establish real-time deadlines, peak memory caps, empirical physical fidelity, arbitrary future dynamics, or universal speedup.
+
+## Illustrated guide
+
+![Wave-Sharing Geometry roadmap](../docs/media/01-roadmap-en.png)
+
+- [Research roadmap](../docs/media/01-roadmap-en.png)
+- [Finite wave and response reuse](../docs/media/02-finite-en.png)
+- [Observation contracts, approximation, recovery](../docs/media/03-contract-en.png)
+- [Evidence and limits](../docs/media/04-evidence-en.png)
+- [Applications and reproducible scope](../docs/media/05-applications-en.png)
+- [Sources and reproduction](../docs/media/README.md)
