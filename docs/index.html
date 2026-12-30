@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="波共有幾何の公開研究、実験動画、図解・再現資料。"><title>波共有幾何（WSG）</title><link rel="stylesheet" href="site.css"><style>.hero-video video{width:min(100%,740px);margin-inline:auto}</style><script defer src="site.js"></script></head>
+<body>
+<header><div class="top"><a href="https://github.com/sejiseji/wave-sharing-geometry">GitHub</a> <a href="index.en.html">English</a></div>
+<h1>波共有幾何（WSG）</h1><p class="subtitle">同じ有限離散線形モデルの観測を、共有・保持・復元・近似誤差・計算費の観測契約で扱う研究枠組みです。v1.0 RC1と後続v2.0研究版を別々に公開しています。</p>
+<nav aria-label="ページ内目次"><a href="#videos">実験動画</a><a href="#guide">図解</a><a href="#versions">版・定義</a><a href="#evidence">検証と限界</a><a href="#reproduce">再現</a></nav></header>
+<main>
+<section id="videos"><h2>実験動画</h2>
+<div class="grid hero-video"><article class="card" id="video-ripple-direct-vs-shared">
+    <h3>波紋描画：直接計算と共有</h3>
+    <video width="256" height="128" controls playsinline preload="metadata" poster="videos/ripple-direct-vs-shared.png" aria-label="波紋描画：直接計算と共有" style="aspect-ratio:256/128;image-rendering:pixelated">
+      <source src="videos/ripple-direct-vs-shared.mp4" type="video/mp4">
+      <a href="videos/ripple-direct-vs-shared.mp4">動画ファイルを開く</a>
+    </video>
+    <p class="video-error" hidden>プレイヤーで再生できない場合は、下のMP4を開いてください。</p>
+    <p>左は直接、右は共有。128×128周期格子、96フレーム、Metal実描画、4秒・無音。順次再生は直接法が有利。</p>
+    <div class="links"><a href="videos/ripple-direct-vs-shared.mp4">MP4を開く</a> <a href="https://github.com/sejiseji/wave-sharing-geometry/blob/d76c1a3d2d80ead1d705f8df81592ab9be6f580b/overnight-v1.1/shader-wave/results/ripple-direct-vs-shared.mp4">元公開ファイル</a> <a href="https://github.com/sejiseji/wave-sharing-geometry/blob/c29d1784e57461d1fa54f350f7a83c3f31bd1129/overnight-v1.1/shader-wave/README.ja.md">実験詳細</a></div>
+    </article></div>
+<h3 style="margin-top:20px">固定生成映像の符号化比較</h3>
+<p>4秒・96フレーム・64×48、無音。64/256 kbpsはH.264エンコーダーの設定値。WSGの95Bイベントpacketは既知モデル・復号器が別に必要で、MP4のサイズや一般動画圧縮とは比較できません。</p>
+<div class="grid"><article class="card" id="video-reference-h264-64000">
+    <h3>波紋のみ / H.264 64 kbps</h3>
+    <video width="64" height="48" controls playsinline preload="metadata" poster="videos/reference-h264-64000.png" aria-label="波紋のみ / H.264 64 kbps" style="aspect-ratio:64/48;image-rendering:pixelated">
+      <source src="videos/reference-h264-64000.mp4" type="video/mp4">
+      <a href="videos/reference-h264-64000.mp4">動画ファイルを開く</a>
+    </video>
+    <p class="video-error" hidden>プレイヤーで再生できない場合は、下のMP4を開いてください。</p>
+    <p>既知の固定生成場のH.264比較用動画。</p>
+    <div class="links"><a href="videos/reference-h264-64000.mp4">MP4を開く</a> <a href="https://github.com/sejiseji/wave-sharing-geometry/blob/d76c1a3d2d80ead1d705f8df81592ab9be6f580b/overnight-v1.1/visual-encoding/results/reference-h264-64000.mp4">元公開ファイル</a> <a href="https://github.com/sejiseji/wave-sharing-geometry/blob/c29d1784e57461d1fa54f350f7a83c3f31bd1129/overnight-v1.1/visual-encoding/REVIEW.ja.md">実験詳細</a></div>
+    </article><article class="card" id="video-reference-h264-256000">
+    <h3>波紋のみ / H.264 256 kbps</h3>
+    <video width="64" height="48" controls playsinline preload="metadata" poster="videos/reference-h264-256000.png" aria-label="波紋のみ / H.264 256 kbps" style="aspect-ratio:64/48;image-rendering:pixelated">
+      <source src="videos/reference-h264-256000.mp4" type="video/mp4">
+      <a href="videos/reference-h264-256000.mp4">動画ファイルを開く</a>
+    </video>
+    <p class="video-error" hidden>プレイヤーで再生できない場合は、下のMP4を開いてください。</p>
+    <p>既知の固定生成場のH.264比較用動画。</p>
+    <div class="links"><a href="videos/reference-h264-256000.mp4">MP4を開く</a> <a href="https://github.com/sejiseji/wave-sharing-geometry/blob/d76c1a3d2d80ead1d705f8df81592ab9be6f580b/overnight-v1.1/visual-encoding/results/reference-h264-256000.mp4">元公開ファイル</a> <a href="https://github.com/sejiseji/wave-sharing-geometry/blob/c29d1784e57461d1fa54f350f7a83c3f31bd1129/overnight-v1.1/visual-encoding/REVIEW.ja.md">実験詳細</a></div>
+    </article><article class="card" id="video-overlay-h264-64000">
+    <h3>モデル外の模様付き / H.264 64 kbps</h3>
+    <video width="64" height="48" controls playsinline preload="metadata" poster="videos/overlay-h264-64000.png" aria-label="モデル外の模様付き / H.264 64 kbps" style="aspect-ratio:64/48;image-rendering:pixelated">
+      <source src="videos/overlay-h264-64000.mp4" type="video/mp4">
+      <a href="videos/overlay-h264-64000.mp4">動画ファイルを開く</a>
+    </video>
+    <p class="video-error" hidden>プレイヤーで再生できない場合は、下のMP4を開いてください。</p>
+    <p>共有イベントだけではチェック模様を復元できず、残差が必要。</p>
+    <div class="links"><a href="videos/overlay-h264-64000.mp4">MP4を開く</a> <a href="https://github.com/sejiseji/wave-sharing-geometry/blob/d76c1a3d2d80ead1d705f8df81592ab9be6f580b/overnight-v1.1/visual-encoding/results/overlay-h264-64000.mp4">元公開ファイル</a> <a href="https://github.com/sejiseji/wave-sharing-geometry/blob/c29d1784e57461d1fa54f350f7a83c3f31bd1129/overnight-v1.1/visual-encoding/REVIEW.ja.md">実験詳細</a></div>
+    </article><article class="card" id="video-overlay-h264-256000">
+    <h3>モデル外の模様付き / H.264 256 kbps</h3>
+    <video width="64" height="48" controls playsinline preload="metadata" poster="videos/overlay-h264-256000.png" aria-label="モデル外の模様付き / H.264 256 kbps" style="aspect-ratio:64/48;image-rendering:pixelated">
+      <source src="videos/overlay-h264-256000.mp4" type="video/mp4">
+      <a href="videos/overlay-h264-256000.mp4">動画ファイルを開く</a>
+    </video>
+    <p class="video-error" hidden>プレイヤーで再生できない場合は、下のMP4を開いてください。</p>
+    <p>共有イベントだけではチェック模様を復元できず、残差が必要。</p>
+    <div class="links"><a href="videos/overlay-h264-256000.mp4">MP4を開く</a> <a href="https://github.com/sejiseji/wave-sharing-geometry/blob/d76c1a3d2d80ead1d705f8df81592ab9be6f580b/overnight-v1.1/visual-encoding/results/overlay-h264-256000.mp4">元公開ファイル</a> <a href="https://github.com/sejiseji/wave-sharing-geometry/blob/c29d1784e57461d1fa54f350f7a83c3f31bd1129/overnight-v1.1/visual-encoding/REVIEW.ja.md">実験詳細</a></div>
+    </article></div><p class="note">実際の公開済み人工計算映像であり、海面の実写真・物理計測・実ゲーム実装ではありません。音声はありません。</p></section>
+<section id="guide"><h2>図解：定義と適用範囲</h2><div class="grid"><figure class="card"><a href="media/01-roadmap-ja.png"><img src="media/01-roadmap-ja.png" alt="v1.0 RC1の固定コアと、追加公開されたv1.1/1.2/v2.0研究枝。" loading="lazy" width="1440" height="1730"></a><figcaption><strong>公開研究版の関係</strong><br>v1.0 RC1の固定コアと、追加公開されたv1.1/1.2/v2.0研究枝。</figcaption></figure><figure class="card"><a href="media/02-finite-ja.png"><img src="media/02-finite-ja.png" alt="検査済み同値性と、離散因果支持で厳密に零となる係数。" loading="lazy" width="1440" height="1600"></a><figcaption><strong>有限波の応答共有</strong><br>検査済み同値性と、離散因果支持で厳密に零となる係数。</figcaption></figure><figure class="card"><a href="media/03-contract-ja.png"><img src="media/03-contract-ja.png" alt="必要な観測を保って状態を縮約する条件、近似上限、真正な再生。" loading="lazy" width="1440" height="1730"></a><figcaption><strong>観測契約・誤差・復元</strong><br>必要な観測を保って状態を縮約する条件、近似上限、真正な再生。</figcaption></figure><figure class="card"><a href="media/04-evidence-ja.png"><img src="media/04-evidence-ja.png" alt="有利な反復局所観測と直接法が勝つ条件を区分。" loading="lazy" width="1440" height="1680"></a><figcaption><strong>実測と成立条件</strong><br>有利な反復局所観測と直接法が勝つ条件を区分。</figcaption></figure><figure class="card"><a href="media/05-applications-ja.png"><img src="media/05-applications-ja.png" alt="回折・波紋・ゲーム内聴覚の公開実計算例。" loading="lazy" width="1440" height="1600"></a><figcaption><strong>活用例と再現の範囲</strong><br>回折・波紋・ゲーム内聴覚の公開実計算例。</figcaption></figure></div><p class="links"><a href="media/README.md">図の出典・再現手順</a></p></section>
+<section id="versions"><h2>公開版と定義</h2><div class="grid"><article class="card"><h3><a href="https://github.com/sejiseji/wave-sharing-geometry/blob/v1.0-rc1/release-v1.0-candidate/README.ja.md">v1.0 RC1 — 固定・線形・因果商共有</a></h3><p>基礎公開候補・固定タグ。CQWS-001。</p></article><article class="card"><h3><a href="https://github.com/sejiseji/wave-sharing-geometry/blob/c29d1784e57461d1fa54f350f7a83c3f31bd1129/overnight-v1.1/README.ja.md">v1.1 — 追加演算と応用</a></h3><p>固定コア未統合の追加公開研究。</p></article><article class="card"><h3><a href="https://github.com/sejiseji/wave-sharing-geometry/blob/192017d7bef0f7805d0757f126df8b67405f7a03/morning-v1.2/README.ja.md">v1.2 — 差分、時変、誤差保証</a></h3><p>公開された午前研究枝。</p></article><article class="card"><h3><a href="https://github.com/sejiseji/wave-sharing-geometry/blob/v2.0-research/research-v2.0/README.ja.md">v2.0 research — 動的観測契約</a></h3><p>状態縮約・保持・復元・計算方式選択。固定タグ。</p></article></div><h3 style="margin-top:18px">詳細な定義へ直接</h3><ul class="direct"><li><a href="https://github.com/sejiseji/wave-sharing-geometry/blob/v1.0-rc1/release-v1.0-candidate/docs/FORMAL-DEFINITION.ja.md">v1.0 形式定義</a></li><li><a href="https://github.com/sejiseji/wave-sharing-geometry/blob/v1.0-rc1/release-v1.0-candidate/docs/METHOD-CATALOG.ja.md">v1.0 個別手法カタログ</a></li><li><a href="https://github.com/sejiseji/wave-sharing-geometry/blob/c29d1784e57461d1fa54f350f7a83c3f31bd1129/overnight-v1.1/METHOD-CANDIDATES.ja.md">v1.1 演算候補</a></li><li><a href="https://github.com/sejiseji/wave-sharing-geometry/blob/c29d1784e57461d1fa54f350f7a83c3f31bd1129/overnight-v1.1/VALIDATION-LEVELS.ja.md">物理検証の段階</a></li><li><a href="https://github.com/sejiseji/wave-sharing-geometry/blob/192017d7bef0f7805d0757f126df8b67405f7a03/morning-v1.2/README.ja.md">v1.2 追加演算の一覧</a></li><li><a href="https://github.com/sejiseji/wave-sharing-geometry/blob/v2.0-research/research-v2.0/docs/SEMANTIC-CONTRACTS.ja.md">v2 観測契約の詳細</a></li><li><a href="https://github.com/sejiseji/wave-sharing-geometry/blob/v2.0-research/research-v2.0/docs/REFERENCES.md">先行研究</a></li><li><a href="https://github.com/sejiseji/wave-sharing-geometry/blob/v2.0-research/research-v2.0/demo/README.ja.md">ゲーム内聴覚判定デモ</a></li></ul></section>
+<section id="evidence"><h2>検証と限界</h2><div class="grid">
+<article class="card"><h3>v1.0</h3><p>固定コア：Lean 78命題宣言＋有限例3、Rust 55テスト・15工程。人工固定対称格子で計算回数32→4の例。全場・単発では逆転する場合があります。</p></article>
+<article class="card"><h3>v2.0</h3><p>最終クリーン検証：Lean 322命題宣言、Rust debug/release各201テスト、独立有理数照合1,960値（非厳密756、全て保証内）、極限例7件安全拒否。</p></article>
+</div><p class="note">新しい物理法則・一般的な高速化・災害予測・実音響・実時間性能を保証するものではありません。Leanは限定された抽象命題、独立査読はAI支援検査であり、専門家査読・機関保証ではありません。</p>
+<ul class="direct"><li><a href="https://github.com/sejiseji/wave-sharing-geometry/tree/v1.0-rc1/release-v1.0-candidate/results">v1 検証ログ</a></li><li><a href="https://github.com/sejiseji/wave-sharing-geometry/blob/v1.0-rc1/release-v1.0-candidate/verify.py">v1 検証スクリプト</a></li><li><a href="https://github.com/sejiseji/wave-sharing-geometry/tree/v2.0-research/research-v2.0/final-verification">v2 最終クリーン検証</a></li><li><a href="https://github.com/sejiseji/wave-sharing-geometry/tree/v2.0-research/research-v2.0/comparison-v08">v2 性能比較と逆転例</a></li><li><a href="https://github.com/sejiseji/wave-sharing-geometry/blob/v2.0-research/research-v2.0/verify-v2.sh">v2 再現スクリプト</a></li><li><a href="https://github.com/sejiseji/wave-sharing-geometry/blob/v2.0-research/research-v2.0/docs/RELEASE-GATES.ja.md">公開判定</a></li></ul></section>
+<section id="reproduce"><h2>再現手順と出典</h2><p>各公開版の手順に従い、Rust・Lean 4.19・Pythonで有限モデルを再現できます。Metal映像の再現はMac上の公開実験コードを参照。図解・動画は既存の成果物を使用し、性能を新規測定したものではありません。</p>
+<div class="links"><a href="https://github.com/sejiseji/wave-sharing-geometry/blob/v1.0-rc1/release-v1.0-candidate/README.ja.md">v1 再現</a> <a href="https://github.com/sejiseji/wave-sharing-geometry/blob/v2.0-research/research-v2.0/README.ja.md">v2 再現</a> <a href="videos/PROVENANCE.md">動画の出典・ハッシュ・形式</a> <a href="videos/metadata.json">動画メタデータ</a> <a href="https://github.com/sejiseji/wave-sharing-geometry/blob/main/NOTICE.md">権利の範囲</a></div></section>
+</main><footer>発案・方向付け：Sage (sejiseji) ／ AI支援の定式化・実装・検証。原著コード・文書・人工例はMIT、第三者資料は別途権利者の条件に従います。 <a href="https://github.com/sejiseji/wave-sharing-geometry/blob/main/LICENSE">MIT</a></footer>
+</body></html>

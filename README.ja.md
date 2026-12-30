@@ -1,21 +1,53 @@
 # 波共有幾何 (Wave-Sharing Geometry, WSG)
 
-**基礎版：[WSG v1.0 研究公開候補](release-v1.0-candidate/README.ja.md)** — 統合Rust API、独立55テスト・15工程、Lean78定理・有限例3件、日英資料を収録。[追加研究・反例](https://github.com/sejiseji/wave-sharing-geometry/tree/research/overnight-v1.1/overnight-v1.1) は別の研究枝に保存し、v1.0基盤には未統合です。
-**MITライセンスの研究試作です。** [ライセンス](LICENSE)・[権利の範囲](NOTICE.md)。以下のv0.5検証記録と非公開時代のタグ・記述は当時の研究証跡として保持します。
-[English](README.md)
+固定された有限・線形の波動モデルで、必要な観測だけを同じ結果または保証された誤差の範囲で共有・復元する研究枠組みです。従来の物理法則を置き換えるものではありません。
 
-## 図解資料
+**[図解・動画を見る（GitHub Pages）](https://sejiseji.github.io/wave-sharing-geometry/)** · [English](README.md)
+
+## 実験動画
+
+5本すべて公開済みの人工計算映像（無音、各4秒）。各リンク先で直接再生できます。H.264映像は比較素材であり、一般動画codecや実ゲーム実証ではありません。
+
+| 動画 | 再生 | MP4 |
+| --- | --- | --- |
+| 波紋（直接／共有） | [Pages](https://sejiseji.github.io/wave-sharing-geometry/#video-ripple-direct-vs-shared) | [MP4](docs/videos/ripple-direct-vs-shared.mp4) |
+| 波紋のみ：64kbps | [Pages](https://sejiseji.github.io/wave-sharing-geometry/#video-reference-h264-64000) | [MP4](docs/videos/reference-h264-64000.mp4) |
+| 波紋のみ：256kbps | [Pages](https://sejiseji.github.io/wave-sharing-geometry/#video-reference-h264-256000) | [MP4](docs/videos/reference-h264-256000.mp4) |
+| モデル外模様：64kbps | [Pages](https://sejiseji.github.io/wave-sharing-geometry/#video-overlay-h264-64000) | [MP4](docs/videos/overlay-h264-64000.mp4) |
+| モデル外模様：256kbps | [Pages](https://sejiseji.github.io/wave-sharing-geometry/#video-overlay-h264-256000) | [MP4](docs/videos/overlay-h264-256000.mp4) |
+
+[動画の出典・ハッシュ・形式](docs/videos/PROVENANCE.md)
+
+## 図解と公開版
 
 ![波共有幾何の研究系統](docs/media/01-roadmap-ja.png)
 
-- [研究系統](docs/media/01-roadmap-ja.png)
-- [有限波と応答共有](docs/media/02-finite-ja.png)
-- [観測契約・近似・復元](docs/media/03-contract-ja.png)
-- [実測結果と限界](docs/media/04-evidence-ja.png)
-- [活用例と再現できた範囲](docs/media/05-applications-ja.png)
-- [出典・再現手順](docs/media/README.md)
+[研究系統](docs/media/01-roadmap-ja.png) · [有限波と応答共有](docs/media/02-finite-ja.png) · [観測契約・近似・復元](docs/media/03-contract-ja.png) · [実測結果と限界](docs/media/04-evidence-ja.png) · [活用例と再現できた範囲](docs/media/05-applications-ja.png) · [出典](docs/media/README.md)
 
-**後続研究版：** [v1.1 追加研究](https://github.com/sejiseji/wave-sharing-geometry/tree/research/overnight-v1.1/overnight-v1.1) · [v1.2 午前研究](https://github.com/sejiseji/wave-sharing-geometry/tree/research/morning-v1.2/morning-v1.2) · [v2.0 有限モデル研究版](https://github.com/sejiseji/wave-sharing-geometry/blob/research/v2.0/research-v2.0/README.ja.md)（[固定タグ](https://github.com/sejiseji/wave-sharing-geometry/tree/v2.0-research/research-v2.0)）。別の公開研究枝であり、v1.0コアを置き換えません。
+| 版 | 内容・詳細 |
+|---|---|
+| v1.0 RC1 | [固定・線形・因果商共有](release-v1.0-candidate/README.ja.md) |
+| v1.1 | [応答共有の追加研究（別枝）](https://github.com/sejiseji/wave-sharing-geometry/blob/research/overnight-v1.1/overnight-v1.1/README.ja.md) |
+| v1.2 | [差分・時変支持・誤差保証（別枝）](https://github.com/sejiseji/wave-sharing-geometry/blob/research/morning-v1.2/morning-v1.2/README.ja.md) |
+| v2.0 research | [観測契約・保持・復元・方式選択（別枝）](https://github.com/sejiseji/wave-sharing-geometry/blob/research/v2.0/research-v2.0/README.ja.md) |
+
+v1.0コアを置き換えない追加研究です。固定タグ [v1.0-rc1](https://github.com/sejiseji/wave-sharing-geometry/tree/v1.0-rc1) / [v2.0-research](https://github.com/sejiseji/wave-sharing-geometry/tree/v2.0-research)。
+
+## 定義・検証・再現
+
+- [v1.0 形式定義](release-v1.0-candidate/docs/FORMAL-DEFINITION.ja.md)
+- [v1.0 個別手法](release-v1.0-candidate/docs/METHOD-CATALOG.ja.md)
+- [v1.1 演算候補](https://github.com/sejiseji/wave-sharing-geometry/blob/research/overnight-v1.1/overnight-v1.1/METHOD-CANDIDATES.ja.md)
+- [v2 意味論的契約](https://github.com/sejiseji/wave-sharing-geometry/blob/research/v2.0/research-v2.0/docs/SEMANTIC-CONTRACTS.ja.md)
+- [v2 最終検証](https://github.com/sejiseji/wave-sharing-geometry/tree/v2.0-research/research-v2.0/final-verification)
+- [v2 再現実行](https://github.com/sejiseji/wave-sharing-geometry/blob/v2.0-research/research-v2.0/verify-v2.sh)
+
+v1.0 RC1はRust55テスト・Lean78命題宣言＋有限例3。v2.0研究版の最終検証はRust debug/release各201テスト、Lean322命題宣言、独立照合1,960値。結果は有限モデルの研究条件に限定し、実災害予測・実音響・実時間・一般の高速化を保証しません。AIによる独立検査であり、専門家査読・機関保証ではありません。
+
+[MIT](LICENSE) · [権利の範囲](NOTICE.md) · [発案・AI支援・由来](ORIGIN.ja.md)
+
+<details>
+<summary>基礎版の従来詳細・検証記録（展開）</summary>
 
 ## 1. 目的
 波共有幾何は、有限・固定・線形の離散波動モデルを反復観測するための研究枠組みです。CQWSは、検査済みの対称性・相反性によるインパルス応答の同値化と、因果支持により厳密にゼロと分かる時間係数の除去を合成します。同じ離散模型の結果を維持しつつ、前方計算回数と保存係数数を減らせる条件を検証します。新しい物理法則、数学的新規性、普遍的な高速化、特許性、実災害の予測を主張しません。
@@ -95,3 +127,5 @@ Rust 1.101.0、Lean 4.19.0、Python 3、標準ライブラリのみ。対象デ�
 
 ## 9. 公開状態
 公開研究記録。独自のソフトウェアと関連文書をMITライセンスで公開します。防災機関による承認・実災害データによる検証・特許性は認められたものではありません。言語選定は国際的な研究協力を意識したもので、WSGとの提携や推薦を意味しません。
+
+</details>

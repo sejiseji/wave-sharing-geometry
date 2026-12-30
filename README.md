@@ -1,21 +1,53 @@
 # Wave-Sharing Geometry (WSG)
 
-**Start here: [WSG v1.0 research release candidate](release-v1.0-candidate/README.md)** — Rust core, independent 55-test/15-step verification, 78 Lean theorem declarations and 3 finite examples, and bilingual documentation. [Exploratory extensions and counterexamples](https://github.com/sejiseji/wave-sharing-geometry/tree/research/overnight-v1.1/overnight-v1.1) are maintained separately; they are not integrated into the core.
-**MIT-licensed research prototype.** [License](LICENSE) · [Scope of rights](NOTICE.md). The following v0.5 review and historical private tags are retained as research evidence; descriptions of earlier private status refer to their original dates.
-[日本語](README.ja.md)
+A research framework for reusing and reconstructing specified observations of finite linear wave models, exactly or within certified error. It does not replace physical laws.
 
-## Illustrated guide
+**[View illustrations and videos (GitHub Pages)](https://sejiseji.github.io/wave-sharing-geometry/index.en.html)** · [日本語](README.ja.md)
 
-![Wave-Sharing Geometry roadmap](docs/media/01-roadmap-en.png)
+## Experiment videos
 
-- [Research roadmap](docs/media/01-roadmap-en.png)
-- [Finite wave and response reuse](docs/media/02-finite-en.png)
-- [Observation contracts, approximation, recovery](docs/media/03-contract-en.png)
-- [Evidence and limits](docs/media/04-evidence-en.png)
-- [Applications and reproducible scope](docs/media/05-applications-en.png)
-- [Sources and reproduction](docs/media/README.md)
+Five previously published synthetic experiment clips, four seconds each and silent. Each link opens the inline player directly. The H.264 clips are comparison material, not a general-purpose codec or a demonstrated game integration.
 
-**Later research:** [v1.1 extensions](https://github.com/sejiseji/wave-sharing-geometry/tree/research/overnight-v1.1/overnight-v1.1) · [v1.2 morning research](https://github.com/sejiseji/wave-sharing-geometry/tree/research/morning-v1.2/morning-v1.2) · [v2.0 finite-model research edition](https://github.com/sejiseji/wave-sharing-geometry/blob/research/v2.0/research-v2.0/README.md) ([fixed tag](https://github.com/sejiseji/wave-sharing-geometry/tree/v2.0-research/research-v2.0)). Separate research branches; the v1 core is unchanged.
+| Video | Watch | MP4 |
+| --- | --- | --- |
+| Ripple (direct/shared) | [Pages](https://sejiseji.github.io/wave-sharing-geometry/index.en.html#video-ripple-direct-vs-shared) | [MP4](docs/videos/ripple-direct-vs-shared.mp4) |
+| Ripple only: 64kbps | [Pages](https://sejiseji.github.io/wave-sharing-geometry/index.en.html#video-reference-h264-64000) | [MP4](docs/videos/reference-h264-64000.mp4) |
+| Ripple only: 256kbps | [Pages](https://sejiseji.github.io/wave-sharing-geometry/index.en.html#video-reference-h264-256000) | [MP4](docs/videos/reference-h264-256000.mp4) |
+| Out-of-model overlay: 64kbps | [Pages](https://sejiseji.github.io/wave-sharing-geometry/index.en.html#video-overlay-h264-64000) | [MP4](docs/videos/overlay-h264-64000.mp4) |
+| Out-of-model overlay: 256kbps | [Pages](https://sejiseji.github.io/wave-sharing-geometry/index.en.html#video-overlay-h264-256000) | [MP4](docs/videos/overlay-h264-256000.mp4) |
+
+[Video provenance, hashes and format](docs/videos/PROVENANCE.md)
+
+## Illustrated guide and published editions
+
+![WSG research roadmap](docs/media/01-roadmap-en.png)
+
+[Research roadmap](docs/media/01-roadmap-en.png) · [Finite wave and response reuse](docs/media/02-finite-en.png) · [Observation contracts, approximation, recovery](docs/media/03-contract-en.png) · [Evidence and limits](docs/media/04-evidence-en.png) · [Applications and reproducible scope](docs/media/05-applications-en.png) · [Sources](docs/media/README.md)
+
+| Edition | Scope and details |
+|---|---|
+| v1.0 RC1 | [Fixed linear causal quotient](release-v1.0-candidate/README.md) |
+| v1.1 | [Separate response-sharing research](https://github.com/sejiseji/wave-sharing-geometry/blob/research/overnight-v1.1/overnight-v1.1/README.en.md) |
+| v1.2 | [Separate difference, dynamic support and error research](https://github.com/sejiseji/wave-sharing-geometry/blob/research/morning-v1.2/morning-v1.2/README.md) |
+| v2.0 research | [Separate observation contract, retention, recovery and selection](https://github.com/sejiseji/wave-sharing-geometry/blob/research/v2.0/research-v2.0/README.md) |
+
+Additive research; v1 core unchanged. Fixed tags [v1.0-rc1](https://github.com/sejiseji/wave-sharing-geometry/tree/v1.0-rc1) / [v2.0-research](https://github.com/sejiseji/wave-sharing-geometry/tree/v2.0-research).
+
+## Definitions, verification and reproduction
+
+- [v1.0 formal definition (JA)](release-v1.0-candidate/docs/FORMAL-DEFINITION.ja.md)
+- [v1.0 method catalog](release-v1.0-candidate/docs/METHOD-CATALOG.md)
+- [v1.1 method candidates (JA)](https://github.com/sejiseji/wave-sharing-geometry/blob/research/overnight-v1.1/overnight-v1.1/METHOD-CANDIDATES.ja.md)
+- [v2 semantic contracts (JA)](https://github.com/sejiseji/wave-sharing-geometry/blob/research/v2.0/research-v2.0/docs/SEMANTIC-CONTRACTS.ja.md)
+- [v2 final verification](https://github.com/sejiseji/wave-sharing-geometry/tree/v2.0-research/research-v2.0/final-verification)
+- [v2 reproduction](https://github.com/sejiseji/wave-sharing-geometry/blob/v2.0-research/research-v2.0/verify-v2.sh)
+
+v1.0 RC1: 55 Rust tests, 78 Lean theorem declarations and 3 finite examples. v2.0 final verification: 201 Rust tests each debug/release, 322 Lean theorem declarations, and 1,960 independent scalar checks. These finite-model results do not guarantee disaster forecasting, real acoustics, real-time operation, or universal speedups. Independent checks are AI-assisted, not external expert reviews or institutional endorsement.
+
+[MIT](LICENSE) · [Scope of rights](NOTICE.md) · [Provenance and AI contribution](ORIGIN.ja.md)
+
+<details>
+<summary>Original base-edition technical detail and verification records (expand)</summary>
 
 ## 1. Purpose
 WSG is a research framework for repeated observations of finite, fixed, linear discrete wave models. CQWS combines known principles: impulse-response equivalence under verified symmetries and reciprocity, and removal of provably zero time samples based on causal support. We investigate whether fewer forward solves and fewer stored coefficients can retain the same discrete-model output. This is not a new physical law, a claim of mathematical novelty, universal acceleration, patentability, or operational disaster forecasting.
@@ -95,3 +127,5 @@ See [full definition](review-v0.5-definition/DEFINITION.ja.md), [physics review]
 
 ## 9. Release status
 Public research record; original software and associated documentation are available under the MIT License. No disaster-management authorization, endorsement, validation on real hazard data, or patentability claim. Language selection is informed by international research cooperation, not by any partnership or endorsement of WSG by the cited institutions.
+
+</details>

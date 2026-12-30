@@ -1,0 +1,57 @@
+[
+  {
+    "audio_tracks" : 0,
+    "bytes" : 46358,
+    "codec" : "avc1",
+    "duration" : 4,
+    "file" : "overlay-h264-256000.mp4",
+    "fps" : 24,
+    "height" : 48,
+    "poster_seconds" : 2.5,
+    "width" : 64
+  },
+  {
+    "audio_tracks" : 0,
+    "bytes" : 22813,
+    "codec" : "avc1",
+    "duration" : 4,
+    "file" : "overlay-h264-64000.mp4",
+    "fps" : 24,
+    "height" : 48,
+    "poster_seconds" : 2.5,
+    "width" : 64
+  },
+  {
+    "audio_tracks" : 0,
+    "bytes" : 32689,
+    "codec" : "avc1",
+    "duration" : 4,
+    "file" : "reference-h264-256000.mp4",
+    "fps" : 24,
+    "height" : 48,
+    "poster_seconds" : 2.5,
+    "width" : 64
+  },
+  {
+    "audio_tracks" : 0,
+    "bytes" : 17243,
+    "codec" : "avc1",
+    "duration" : 4,
+    "file" : "reference-h264-64000.mp4",
+    "fps" : 24,
+    "height" : 48,
+    "poster_seconds" : 2.5,
+    "width" : 64
+  },
+  {
+    "audio_tracks" : 0,
+    "bytes" : 667381,
+    "codec" : "avc1",
+    "duration" : 4,
+    "file" : "ripple-direct-vs-shared.mp4",
+    "fps" : 24,
+    "height" : 128,
+    "poster_seconds" : 2.5,
+    "width" : 256
+  }
+]
