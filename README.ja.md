@@ -10,6 +10,27 @@
 
 公開済みMetal波紋映像の4秒ループGIF（8fpsの短縮プレビュー）。左は直接、右は共有。128×128周期格子・無音。画像クリックで元MP4のプレイヤーへ。
 
+<!-- research-presentation-summary -->
+
+## 研究の要点
+
+**固定された有限線形モデルで、必要な観測を共有して復元する。**
+
+| 確認したこと・限界 | 内容 |
+|---|---|
+| 証左・条件 | 人工の固定対称格子で計算回数32→4の例。v2.0は独立有理数照合1,960値（非厳密756、全て保証内）。 [固定版の証左](https://github.com/sejiseji/wave-sharing-geometry/tree/v2.0-research/research-v2.0/final-verification) |
+| 適用限界 | 全場・単発では直接法が有利な場合もある。新物理法則、災害予測、実時間性能の保証ではない。 |
+
+[![共有計算の概念図](docs/presentation/overview-ja.svg)](https://sejiseji.github.io/wave-sharing-geometry/index.html#research-model)
+
+*概念図：共有の成立条件と近似誤差の保証を明示し、必要な観測だけを復元する。*
+
+[図と動画を読む](https://sejiseji.github.io/wave-sharing-geometry/index.html#videos) · [検証と限界](https://sejiseji.github.io/wave-sharing-geometry/index.html#evidence) · [定義と構成](https://sejiseji.github.io/wave-sharing-geometry/index.html#guide)
+
+[資料設計の方針・参考資料](docs/PRESENTATION-DESIGN.md)
+
+<!-- /research-presentation-summary -->
+
 ## 実験動画
 
 5本すべて公開済みの人工計算映像（無音、各4秒）。各リンク先で直接再生できます。H.264映像は比較素材であり、一般動画codecや実ゲーム実証ではありません。

@@ -105,3 +105,7 @@ def page(ja):
 </body></html>'''
 for ja,name in [(True,'index.html'),(False,'index.en.html')]:
     (D/name).write_text(page(ja))
+
+# Presentation layer: preserve original figures, data and anchors.
+from presentation import restyle_site
+restyle_site(Path(__file__).resolve().parent)

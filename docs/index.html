@@ -1,12 +1,12 @@
 <!doctype html>
-<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="波共有幾何の公開研究、実験動画、図解・再現資料。"><title>波共有幾何（WSG）</title><link rel="stylesheet" href="site.css"><style>.hero-video video{width:min(100%,740px);margin-inline:auto}</style><script defer src="site.js"></script></head>
-<body>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="波共有幾何の公開研究、実験動画、図解・再現資料。"><title>波共有幾何（WSG）</title><link rel="stylesheet" href="site.css"><style>.hero-video video{width:min(100%,740px);margin-inline:auto}</style><script defer src="site.js"></script><link rel="stylesheet" href="presentation.css"></head>
+<body data-research="wave">
 <header><div class="top"><a href="https://github.com/sejiseji/wave-sharing-geometry">GitHub</a> <a href="index.en.html">English</a></div>
-<h1>波共有幾何（WSG）</h1><p class="subtitle">同じ有限離散線形モデルの観測を、共有・保持・復元・近似誤差・計算費の観測契約で扱う研究枠組みです。v1.0 RC1と後続v2.0研究版を別々に公開しています。</p>
-<nav aria-label="ページ内目次"><a href="#videos">実験動画</a><a href="#guide">図解</a><a href="#versions">版・定義</a><a href="#evidence">検証と限界</a><a href="#reproduce">再現</a></nav></header>
+<h1>波共有幾何（WSG）</h1><p class="subtitle">固定された有限線形モデルで、必要な観測を共有して復元する。</p>
+<details class="research-toc" open><summary>目次</summary><nav aria-label="ページ内目次"><a href="#videos">実験動画</a><a href="#guide">図解</a><a href="#versions">版・定義</a><a href="#evidence">検証と限界</a><a href="#reproduce">再現</a></nav></details></header>
 <main>
 <section id="videos"><h2>実験動画</h2>
-<div class="grid hero-video"><article class="card" id="video-ripple-direct-vs-shared">
+<div class="research-lead"><article class="card" id="video-ripple-direct-vs-shared">
     <h3>波紋描画：直接計算と共有</h3>
     <video width="256" height="128" controls playsinline preload="metadata" poster="videos/ripple-direct-vs-shared.png" aria-label="波紋描画：直接計算と共有" style="aspect-ratio:256/128;image-rendering:pixelated">
       <source src="videos/ripple-direct-vs-shared.mp4" type="video/mp4">
@@ -15,7 +15,12 @@
     <p class="video-error" hidden>プレイヤーで再生できない場合は、下のMP4を開いてください。</p>
     <p>左は直接、右は共有。128×128周期格子、96フレーム、Metal実描画、4秒・無音。順次再生は直接法が有利。</p>
     <div class="links"><a href="videos/ripple-direct-vs-shared.mp4">MP4を開く</a> <a href="https://github.com/sejiseji/wave-sharing-geometry/blob/d76c1a3d2d80ead1d705f8df81592ab9be6f580b/overnight-v1.1/shader-wave/results/ripple-direct-vs-shared.mp4">元公開ファイル</a> <a href="https://github.com/sejiseji/wave-sharing-geometry/blob/c29d1784e57461d1fa54f350f7a83c3f31bd1129/overnight-v1.1/shader-wave/README.ja.md">実験詳細</a></div>
-    </article></div>
+    <p class="comparison-source">映像は人工格子の直接・共有比較。併記した数値は別の有限モデル検査も含む。 <a href="https://github.com/sejiseji/wave-sharing-geometry/blob/e199262bd15cbe5545a173de794e835f4e95a9e3/docs/videos/PROVENANCE.md">固定版の出典</a></p></article>
+<aside class="research-summary" aria-label="研究の要点">
+<p class="lead-claim">固定された有限線形モデルで、必要な観測を共有して復元する。</p><dl><dt>主な証左・確認条件</dt><dd>人工の固定対称格子で計算回数32→4の例。v2.0は独立有理数照合1,960値（非厳密756、全て保証内）。 <a href="#evidence">検証を見る</a> · <a href="https://github.com/sejiseji/wave-sharing-geometry/tree/v2.0-research/research-v2.0/final-verification">固定版</a></dd></dl>
+<p class="lead-limit"><strong>適用限界：</strong>全場・単発では直接法が有利な場合もある。新物理法則、災害予測、実時間性能の保証ではない。</p>
+<div class="links"><a href="#guide">定義・全体構成</a></div></aside></div><div class="research-flow" id="research-model"><h3>計算の見取り図</h3><ol class="process"><li><strong>入力</strong><span>有限離散線形モデルと観測条件</span></li><li><strong>共有</strong><span>同値な因果応答・観測契約</span></li><li><strong>復元</strong><span>必要な観測、誤差・費用を確認</span></li></ol><p>概念図：共有の成立条件と近似誤差の保証を明示し、必要な観測だけを復元する。 <a href="presentation/overview-ja.svg">図版</a></p></div><p class="research-context">同じ有限離散線形モデルの観測を、共有・保持・復元・近似誤差・計算費の観測契約で扱う研究枠組みです。v1.0 RC1と後続v2.0研究版を別々に公開しています。</p>
+
 <h3 style="margin-top:20px">固定生成映像の符号化比較</h3>
 <p>4秒・96フレーム・64×48、無音。64/256 kbpsはH.264エンコーダーの設定値。WSGの95Bイベントpacketは既知モデル・復号器が別に必要で、MP4のサイズや一般動画圧縮とは比較できません。</p>
 <div class="grid"><article class="card" id="video-reference-h264-64000">
@@ -64,5 +69,5 @@
 <ul class="direct"><li><a href="https://github.com/sejiseji/wave-sharing-geometry/tree/v1.0-rc1/release-v1.0-candidate/results">v1 検証ログ</a></li><li><a href="https://github.com/sejiseji/wave-sharing-geometry/blob/v1.0-rc1/release-v1.0-candidate/verify.py">v1 検証スクリプト</a></li><li><a href="https://github.com/sejiseji/wave-sharing-geometry/tree/v2.0-research/research-v2.0/final-verification">v2 最終クリーン検証</a></li><li><a href="https://github.com/sejiseji/wave-sharing-geometry/tree/v2.0-research/research-v2.0/comparison-v08">v2 性能比較と逆転例</a></li><li><a href="https://github.com/sejiseji/wave-sharing-geometry/blob/v2.0-research/research-v2.0/verify-v2.sh">v2 再現スクリプト</a></li><li><a href="https://github.com/sejiseji/wave-sharing-geometry/blob/v2.0-research/research-v2.0/docs/RELEASE-GATES.ja.md">公開判定</a></li></ul></section>
 <section id="reproduce"><h2>再現手順と出典</h2><p>各公開版の手順に従い、Rust・Lean 4.19・Pythonで有限モデルを再現できます。Metal映像の再現はMac上の公開実験コードを参照。図解・動画は既存の成果物を使用し、性能を新規測定したものではありません。</p>
 <div class="links"><a href="https://github.com/sejiseji/wave-sharing-geometry/blob/v1.0-rc1/release-v1.0-candidate/README.ja.md">v1 再現</a> <a href="https://github.com/sejiseji/wave-sharing-geometry/blob/v2.0-research/research-v2.0/README.ja.md">v2 再現</a> <a href="videos/PROVENANCE.md">動画の出典・ハッシュ・形式</a> <a href="videos/metadata.json">動画メタデータ</a> <a href="https://github.com/sejiseji/wave-sharing-geometry/blob/main/NOTICE.md">権利の範囲</a></div></section>
-</main><footer>発案・方向付け：Sage (sejiseji) ／ AI支援の定式化・実装・検証。原著コード・文書・人工例はMIT、第三者資料は別途権利者の条件に従います。 <a href="https://github.com/sejiseji/wave-sharing-geometry/blob/main/LICENSE">MIT</a></footer>
-</body></html>
+</main><footer>発案・方向付け：Sage (sejiseji) ／ AI支援の定式化・実装・検証。原著コード・文書・人工例はMIT、第三者資料は別途権利者の条件に従います。 <a href="https://github.com/sejiseji/wave-sharing-geometry/blob/main/LICENSE">MIT</a><p class="research-design-credit">資料構成・視覚設計の参考：<a href="https://web.cshe.nagoya-u.ac.jp/publication/handbook/img/design_fundation.pdf">名古屋大学高等教育研究センター『研究を視覚に伝える 学術情報デザインの基礎［増補改訂版］』</a>。研究の定義・数値の根拠とは区別しています。</p></footer>
+<script>if(matchMedia("(max-width:700px)").matches){document.querySelector(".research-toc").open=false;}</script></body></html>

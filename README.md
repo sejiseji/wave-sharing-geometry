@@ -10,6 +10,27 @@ A research framework for reusing and reconstructing specified observations of fi
 
 Four-second looping GIF sampled at 8fps from the published Metal ripple video. Left: direct; right: shared. 128×128 periodic grid; silent. Click for the original MP4 player.
 
+<!-- research-presentation-summary -->
+
+## Research at a glance
+
+**Share and reconstruct required observations of a fixed finite linear model.**
+
+| Evidence and scope | Details |
+|---|---|
+| Evidence and conditions | A synthetic fixed symmetric grid reduced calculation counts from 32 to 4. V2.0 independently checked 1,960 rational values (756 inexact, all within bounds). [Fixed evidence](https://github.com/sejiseji/wave-sharing-geometry/tree/v2.0-research/research-v2.0/final-verification) |
+| Scope | Direct calculation can win for whole-field or one-off tasks. No new physical law, disaster forecast or real-time guarantee. |
+
+[![Shared computation concept diagram](docs/presentation/overview-en.svg)](https://sejiseji.github.io/wave-sharing-geometry/index.en.html#research-model)
+
+*Concept diagram: specify sharing conditions and approximation guarantees; reconstruct only required observations.*
+
+[Explore the figures and results](https://sejiseji.github.io/wave-sharing-geometry/index.en.html#videos) · [Evidence and limitations](https://sejiseji.github.io/wave-sharing-geometry/index.en.html#evidence) · [Definitions and structure](https://sejiseji.github.io/wave-sharing-geometry/index.en.html#guide)
+
+[Presentation design reference](docs/PRESENTATION-DESIGN.md)
+
+<!-- /research-presentation-summary -->
+
 ## Experiment videos
 
 Five previously published synthetic experiment clips, four seconds each and silent. Each link opens the inline player directly. The H.264 clips are comparison material, not a general-purpose codec or a demonstrated game integration.

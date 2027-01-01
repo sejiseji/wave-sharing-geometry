@@ -1,0 +1,57 @@
+{
+  "key": "wave",
+  "accent": "#225e81",
+  "tint": "#edf4f8",
+  "section": "videos",
+  "media": "ripple-direct-vs-shared.mp4",
+  "ja": {
+    "claim": "固定された有限線形モデルで、必要な観測を共有して復元する。",
+    "proof": "人工の固定対称格子で計算回数32→4の例。v2.0は独立有理数照合1,960値（非厳密756、全て保証内）。",
+    "limit": "全場・単発では直接法が有利な場合もある。新物理法則、災害予測、実時間性能の保証ではない。",
+    "evidence": "#evidence",
+    "details": "#guide",
+    "steps": [
+      [
+        "入力",
+        "有限離散線形モデルと観測条件"
+      ],
+      [
+        "共有",
+        "同値な因果応答・観測契約"
+      ],
+      [
+        "復元",
+        "必要な観測、誤差・費用を確認"
+      ]
+    ],
+    "flow_caption": "概念図：共有の成立条件と近似誤差の保証を明示し、必要な観測だけを復元する。",
+    "fixed_evidence": "https://github.com/sejiseji/wave-sharing-geometry/tree/v2.0-research/research-v2.0/final-verification",
+    "visual_source": "https://github.com/sejiseji/wave-sharing-geometry/blob/e199262bd15cbe5545a173de794e835f4e95a9e3/docs/videos/PROVENANCE.md",
+    "comparison_scope": "映像は人工格子の直接・共有比較。併記した数値は別の有限モデル検査も含む。"
+  },
+  "en": {
+    "claim": "Share and reconstruct required observations of a fixed finite linear model.",
+    "proof": "A synthetic fixed symmetric grid reduced calculation counts from 32 to 4. V2.0 independently checked 1,960 rational values (756 inexact, all within bounds).",
+    "limit": "Direct calculation can win for whole-field or one-off tasks. No new physical law, disaster forecast or real-time guarantee.",
+    "evidence": "#evidence",
+    "details": "#guide",
+    "steps": [
+      [
+        "Input",
+        "Finite discrete linear model and observation"
+      ],
+      [
+        "Share",
+        "Equivalent causal responses and contracts"
+      ],
+      [
+        "Reconstruct",
+        "Required observations, error and cost"
+      ]
+    ],
+    "flow_caption": "Concept diagram: specify sharing conditions and approximation guarantees; reconstruct only required observations.",
+    "fixed_evidence": "https://github.com/sejiseji/wave-sharing-geometry/tree/v2.0-research/research-v2.0/final-verification",
+    "visual_source": "https://github.com/sejiseji/wave-sharing-geometry/blob/e199262bd15cbe5545a173de794e835f4e95a9e3/docs/videos/PROVENANCE.md",
+    "comparison_scope": "The clip compares direct and shared synthetic-grid responses; the accompanying figures also include separate finite checks."
+  }
+}
