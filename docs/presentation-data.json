@@ -53,5 +53,13 @@
     "fixed_evidence": "https://github.com/sejiseji/wave-sharing-geometry/tree/v2.0-research/research-v2.0/final-verification",
     "visual_source": "https://github.com/sejiseji/wave-sharing-geometry/blob/e199262bd15cbe5545a173de794e835f4e95a9e3/docs/videos/PROVENANCE.md",
     "comparison_scope": "The clip compares direct and shared synthetic-grid responses; the accompanying figures also include separate finite checks."
+  },
+  "lead_preview": {
+    "gif": "videos/ripple-loop.gif",
+    "poster": "videos/ripple-direct-vs-shared.png",
+    "width": 640,
+    "height": 320,
+    "duration_ja": "4秒",
+    "duration_en": "4 seconds"
   }
 }
