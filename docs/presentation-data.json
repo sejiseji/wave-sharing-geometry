@@ -61,5 +61,13 @@
     "height": 320,
     "duration_ja": "4秒",
     "duration_en": "4 seconds"
-  }
+  },
+  "supplements": [
+    {
+      "target": "summary",
+      "href": "https://github.com/sejiseji/wave-sharing-geometry/tree/0a2acbc8c496064626d331a827d2abfa64117f3d/formal/correlated-observation-20270103",
+      "ja": "符号付き観測・相関残差の形式検証（2027-01-03）",
+      "en": "Signed observation and correlated residual proofs (2027-01-03)"
+    }
+  ]
 }
