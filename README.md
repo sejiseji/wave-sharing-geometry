@@ -29,6 +29,8 @@ Four-second looping GIF sampled at 8fps from the published Metal ripple video. L
 
 [Presentation design reference](docs/PRESENTATION-DESIGN.md)
 
+**Formal reinforcement (2027-01-03):** [signed pullback of identified error sources, 20 Lean theorems and counterexamples](formal/correlated-observation-20270103/README.md). Conditional finite known time-varying linear observation bound; performance unverified.
+
 <!-- /research-presentation-summary -->
 
 ## Implementation feedback: conditional finite-pattern sharing

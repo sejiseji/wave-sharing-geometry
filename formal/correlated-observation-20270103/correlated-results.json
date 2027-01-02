@@ -1,0 +1,27 @@
+{
+  "cases": 640,
+  "independent_source_cases": 320,
+  "correlated_source_cases": 320,
+  "small_full_corner_cases": 504,
+  "independent_basis_coefficients_checked": 3445,
+  "additional_error_vectors": 13552,
+  "backward_occurrence_envelope_strictly_tighter_than_forward": 190,
+  "same_source_aggregation_strictly_tighter_than_occurrence_envelope": 150,
+  "strictly_tighter_than_forward_total": 263,
+  "false_certifications": 0,
+  "each_case_exact_box_extremizer_verified": 640,
+  "certification_gain_example": {
+    "description": "A^2=2I, observation x0, only x1 initial uncertainty",
+    "forward_abs": "20",
+    "signed": "0"
+  },
+  "same_vs_independent_ID_example": {
+    "same_bound": "0",
+    "independent_bound": "126"
+  },
+  "switched_nonnormal_example": {
+    "both_individual_spectral_radii_zero": true,
+    "ordered_product_output": "4"
+  },
+  "arithmetic": "Fraction exact; no floating point/time/physical claims"
+}

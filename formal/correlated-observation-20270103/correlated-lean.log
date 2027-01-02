@@ -1,0 +1,9 @@
+'WSGCorrelatedObservation.dot_compose' depends on axioms: [propext]
+'WSGCorrelatedObservation.normalize_exact' depends on axioms: [propext, Quot.sound]
+'WSGCorrelatedObservation.normalize_cap_not_larger' depends on axioms: [propext, Quot.sound]
+'WSGCorrelatedObservation.traceRows_sound' depends on axioms: [propext, Quot.sound]
+'WSGCorrelatedObservation.observationRow_exact' depends on axioms: [propext, Quot.sound]
+'WSGCorrelatedObservation.observationRow_cap' depends on axioms: [propext, Quot.sound]
+'WSGCorrelatedObservation.repeated_id_cancel' does not depend on any axioms
+'WSGCorrelatedObservation.independent_ids_no_cancel' does not depend on any axioms
+'WSGCorrelatedObservation.false_merge_can_erase_real_error' does not depend on any axioms

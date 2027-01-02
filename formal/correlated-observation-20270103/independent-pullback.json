@@ -1,0 +1,7 @@
+{
+  "seed": 2027010344,
+  "cases": 400,
+  "endpoint_combinations": 2892,
+  "attained_bounds": 400,
+  "max_source_dimension": 4
+}

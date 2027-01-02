@@ -1,0 +1,5 @@
+'WSGCorrelatedObservation.pullback_sound' depends on axioms: [propext, Quot.sound]
+'WSGCorrelatedObservation.backward_exact' depends on axioms: [propext, Quot.sound]
+'WSGCorrelatedObservation.backward_matches_forward' depends on axioms: [propext, Quot.sound]
+'WSGCorrelatedObservation.backward_cap' depends on axioms: [propext, Quot.sound]
+"BACKWARD_OBSERVATION_OK"

@@ -29,6 +29,8 @@
 
 [資料設計の方針・参考資料](docs/PRESENTATION-DESIGN.md)
 
+**形式検証の補強（2027-01-03）：** [同一誤差源の符号付き逆伝播、Lean20定理・反例](formal/correlated-observation-20270103/README.ja.md)。既知の有限・時変線形遷移の観測誤差上界を条件付きで検査。速度優位は未検証。
+
 <!-- /research-presentation-summary -->
 
 ## 実装からのフィードバック：条件付き有限パターン共有
