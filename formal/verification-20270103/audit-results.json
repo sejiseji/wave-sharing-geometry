@@ -1,0 +1,137 @@
+{
+  "version": "Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)",
+  "proof_files": 3,
+  "theorems": 32,
+  "proofs": [
+    {
+      "path": "formal/correlated-observation-20270103/CorrelatedObservation.lean",
+      "sha256": "1bafff65a4f0da3bd17f729cd0263288678548c221b29bba94c3e05a771b460b",
+      "theorems": 15,
+      "axioms_by_theorem": {
+        "WSGCorrelatedObservation.dot_append": [
+          "propext"
+        ],
+        "WSGCorrelatedObservation.dot_bound": [
+          "propext"
+        ],
+        "WSGCorrelatedObservation.dot_scale": [
+          "propext"
+        ],
+        "WSGCorrelatedObservation.dot_compose": [
+          "propext"
+        ],
+        "WSGCorrelatedObservation.dot_insert": [
+          "propext",
+          "Quot.sound"
+        ],
+        "WSGCorrelatedObservation.cap_insert": [
+          "propext",
+          "Quot.sound"
+        ],
+        "WSGCorrelatedObservation.normalize_exact": [
+          "propext",
+          "Quot.sound"
+        ],
+        "WSGCorrelatedObservation.normalize_cap_not_larger": [
+          "propext",
+          "Quot.sound"
+        ],
+        "WSGCorrelatedObservation.advanceRows_sound": [
+          "propext",
+          "Quot.sound"
+        ],
+        "WSGCorrelatedObservation.traceRows_sound": [
+          "propext",
+          "Quot.sound"
+        ],
+        "WSGCorrelatedObservation.observationRow_exact": [
+          "propext",
+          "Quot.sound"
+        ],
+        "WSGCorrelatedObservation.observationRow_cap": [
+          "propext",
+          "Quot.sound"
+        ],
+        "WSGCorrelatedObservation.repeated_id_cancel": [],
+        "WSGCorrelatedObservation.independent_ids_no_cancel": [],
+        "WSGCorrelatedObservation.false_merge_can_erase_real_error": []
+      }
+    },
+    {
+      "path": "formal/quotient-closure-20270103/QuotientClosure.lean",
+      "sha256": "bfa3ae5fa9eee94817ad7156b90c1c700065b08761d1db1bbeacbbeae33db030",
+      "theorems": 12,
+      "axioms_by_theorem": {
+        "QuotientClosure.block_factor": [
+          "propext"
+        ],
+        "QuotientClosure.row_factor": [
+          "propext"
+        ],
+        "QuotientClosure.row_certificate": [
+          "propext"
+        ],
+        "QuotientClosure.dot_zero": [],
+        "QuotientClosure.equal_all_states_iff": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "QuotientClosure.universal_certificate_iff": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "QuotientClosure.dot_replicate_zero": [
+          "propext"
+        ],
+        "QuotientClosure.full_states_iff": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "QuotientClosure.finite_full_certificate_iff": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "QuotientClosure.exact_trace": [
+          "propext"
+        ],
+        "QuotientClosure.invariant_one_step": [
+          "propext"
+        ],
+        "QuotientClosure.same_class_next": [
+          "propext"
+        ]
+      }
+    },
+    {
+      "path": "formal/correlated-observation-20270103/BackwardObservation.lean",
+      "sha256": "7a207dd5bd2b23442c61eb3b2d9e1ca0883bfefa6e4fb23691df67de00f3a598",
+      "theorems": 5,
+      "axioms_by_theorem": {
+        "WSGCorrelatedObservation.dot_add_vec": [
+          "propext",
+          "Quot.sound"
+        ],
+        "WSGCorrelatedObservation.pullback_sound": [
+          "propext",
+          "Quot.sound"
+        ],
+        "WSGCorrelatedObservation.backward_exact": [
+          "propext",
+          "Quot.sound"
+        ],
+        "WSGCorrelatedObservation.backward_matches_forward": [
+          "propext",
+          "Quot.sound"
+        ],
+        "WSGCorrelatedObservation.backward_cap": [
+          "propext",
+          "Quot.sound"
+        ]
+      }
+    }
+  ]
+}

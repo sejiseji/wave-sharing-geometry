@@ -1,7 +1,5 @@
 # Wave-Sharing Geometry (WSG)
 
-**Exact quotient closure supplement:** [12 Lean theorem declarations for signed class-sum signatures and explicit failure conditions](formal/quotient-closure-20270103/README.md).
-
 A research framework for reusing and reconstructing specified observations of finite linear wave models, exactly or within certified error. It does not replace physical laws.
 
 **[View illustrations and videos (GitHub Pages)](https://sejiseji.github.io/wave-sharing-geometry/index.en.html)** · [日本語](README.ja.md)
@@ -31,9 +29,16 @@ Four-second looping GIF sampled at 8fps from the published Metal ripple video. L
 
 [Presentation design reference](docs/PRESENTATION-DESIGN.md)
 
-**Formal reinforcement (2027-01-03):** [signed pullback of identified error sources, 20 Lean theorems and counterexamples](formal/correlated-observation-20270103/README.md). Conditional finite known time-varying linear observation bound; performance unverified.
 
 <!-- /research-presentation-summary -->
+
+## January 3, 2027 formal and finite research supplements
+
+[Reproduce the entire selected Lean proof set, hashes and axiom checks](formal/verification-20270103/README.md).
+
+**Exact quotient closure supplement:** [12 Lean theorem declarations for signed class-sum signatures and explicit failure conditions](formal/quotient-closure-20270103/README.md).
+
+**Formal reinforcement (2027-01-03):** [signed pullback of identified error sources, 20 Lean theorems and counterexamples](formal/correlated-observation-20270103/README.md). Conditional finite known time-varying linear observation bound; performance unverified.
 
 ## Implementation feedback: conditional finite-pattern sharing
 

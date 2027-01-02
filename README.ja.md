@@ -1,7 +1,5 @@
 # 波共有幾何 (Wave-Sharing Geometry, WSG)
 
-**商閉包の形式補足：** [Lean 12定理宣言・符号付きクラス和署名の必要十分条件と反例](formal/quotient-closure-20270103/README.ja.md)。
-
 固定された有限・線形の波動モデルで、必要な観測だけを同じ結果または保証された誤差の範囲で共有・復元する研究枠組みです。従来の物理法則を置き換えるものではありません。
 
 **[図解・動画を見る（GitHub Pages）](https://sejiseji.github.io/wave-sharing-geometry/)** · [English](README.md)
@@ -31,9 +29,16 @@
 
 [資料設計の方針・参考資料](docs/PRESENTATION-DESIGN.md)
 
-**形式検証の補強（2027-01-03）：** [同一誤差源の符号付き逆伝播、Lean20定理・反例](formal/correlated-observation-20270103/README.ja.md)。既知の有限・時変線形遷移の観測誤差上界を条件付きで検査。速度優位は未検証。
 
 <!-- /research-presentation-summary -->
+
+## 2027-01-03 形式・有限検証の研究補足
+
+[選択済みLean資料の一括再現・ソースハッシュ・公理監査](formal/verification-20270103/README.ja.md)。
+
+**商閉包の形式補足：** [Lean 12定理宣言・符号付きクラス和署名の必要十分条件と反例](formal/quotient-closure-20270103/README.ja.md)。
+
+**形式検証の補強（2027-01-03）：** [同一誤差源の符号付き逆伝播、Lean20定理・反例](formal/correlated-observation-20270103/README.ja.md)。既知の有限・時変線形遷移の観測誤差上界を条件付きで検査。速度優位は未検証。
 
 ## 実装からのフィードバック：条件付き有限パターン共有
 
