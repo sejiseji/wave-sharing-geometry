@@ -31,6 +31,18 @@
 
 <!-- /research-presentation-summary -->
 
+## 実装からのフィードバック：条件付き有限パターン共有
+
+著者環境の非公開海岸ゲームで、有限位相bank、位置と時刻の基底分離、休止状態の安全な省略、有界参照、雨滴の共通波場と個別視覚・音という別の応用契約を検討しました。CQWSの改訂や新しい物理波動方程式ではありません。
+
+| 結果 | 限界 |
+|---|---|
+| 残泡：7,200フレームの状態一致、局所CPU p50約11–18%減 | 有限位相bank・残泡は8比較時刻の実描画PNGも一致。GPU高速化は未確証 |
+| C波頭：40.69→2.60µs/時刻、有界アトラス0.667mm | 局所計測でありゲームFPSではない。無保護の接触判定と実画素に差が出る |
+| 雨の有限波場：Float64高さ441,276値を照合 | 場の同値は個別イベント・音・移動窓の同値ではない |
+
+[応用定義と証左](applications/finite-pattern-sharing/README.ja.md) · [移動窓の境界反例](reproduction/moving-window-contract/README.ja.md) · [人工独立再現コード](applications/finite-pattern-sharing/reproduce.py)
+
 ## 実験動画
 
 5本すべて公開済みの人工計算映像（無音、各4秒）。各リンク先で直接再生できます。H.264映像は比較素材であり、一般動画codecや実ゲーム実証ではありません。
@@ -66,6 +78,7 @@ v1.0コアを置き換えない追加研究です。固定タグ [v1.0-rc1](http
 
 ## 定義・検証・再現
 
+- [有限パターンの応用契約（CQWSとは別）](applications/finite-pattern-sharing/README.ja.md)
 - [v1.0 形式定義](release-v1.0-candidate/docs/FORMAL-DEFINITION.ja.md)
 - [v1.0 個別手法](release-v1.0-candidate/docs/METHOD-CATALOG.ja.md)
 - [v1.1 演算候補](https://github.com/sejiseji/wave-sharing-geometry/blob/research/overnight-v1.1/overnight-v1.1/METHOD-CANDIDATES.ja.md)
@@ -126,6 +139,8 @@ Apple M4 Proでの測定。普遍的な高速化・実RAM上限は保証しま�
 
 ## 6. 応用研究と限界
 [発案者視点の研究候補](APPLICATIONS.ja.md)も参照。
+
+別の有限ゲーム応用候補と実測限界は[WSG-APP-FP-001](applications/finite-pattern-sharing/README.ja.md)に記録しています。実物理や安全上重要な用途の実証ではありません。
 公益、特に防災・減災に関心を置く研究仮説です。安全上重要な用途への承認ではありません。
 - **地震波**：固定観測点での震源シナリオ反復・逆問題。既存のグリーン関数DBと比較し、弾性ベクトル波・非均質媒質・境界・実観測を検証する。
 - **津波・水波**：沖合線形伝播と固定潮位/観測点の反復検討。既存伝播DBとの比較。非線形浸水・砕波・底摩擦・湿潤乾燥境界・実地形は別検証。**地震予知、津波警報、避難、緊急判断には使用不可。**

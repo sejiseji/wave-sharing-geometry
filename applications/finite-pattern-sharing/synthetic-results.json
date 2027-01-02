@@ -1,0 +1,37 @@
+{
+  "basis_and_approximation": {
+    "approx_tests": 5000,
+    "factor_tests": 12928,
+    "guarded_fallback": 10744,
+    "max_approx_error": 0.0024566764854547785,
+    "max_factor_error": 6.661338147750939e-16,
+    "outside_domain_direct": true,
+    "outside_guard_mismatches": 0,
+    "phase_wrap_negative_error": 0.03729921048041318,
+    "real_interpolation_quantization_bound": 0.0031244286267089845,
+    "threshold_tests": 15000,
+    "unguarded_mismatches": 7735
+  },
+  "phase_bank": {
+    "banks_per_clock": 7,
+    "choices_per_bank": 4,
+    "exact_float_values": 71981
+  },
+  "rain_ledger": {
+    "boundary_and_nonlinearity_negative": true,
+    "different_channel_observations": true,
+    "exact_field_values": 600,
+    "exact_observer_values": 20,
+    "same_deposit_different_visible_count": [
+      2,
+      1
+    ]
+  },
+  "rest_and_restart": {
+    "front_reads_skipped": 4664,
+    "guarded_state_and_observation_mismatches": 0,
+    "patch_ticks": 19440,
+    "unsafe_before_restart_mismatches": 19440
+  },
+  "scope": "synthetic game-independent finite arithmetic checks; no timings, assets, physical validation, GPU certification or production benchmark"
+}

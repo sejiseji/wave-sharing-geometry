@@ -31,6 +31,18 @@ Four-second looping GIF sampled at 8fps from the published Metal ripple video. L
 
 <!-- /research-presentation-summary -->
 
+## Implementation feedback: conditional finite-pattern sharing
+
+The author's private coastal-game experiment suggests separate application contracts: finite phase banks, spatial/temporal basis factorization, safe dormant-state skipping, bounded lookup, and shared rain fields with independent visual/audio events. These are not a revision of CQWS or a new physical wave equation.
+
+| Result | Limit |
+|---|---|
+| Residual foam: 7,200 state-check frames matched; local CPU p50 about 11–18% lower | Exact phase-bank and foam candidates retained corresponding native PNGs at eight measured times, but GPU acceleration is unconfirmed |
+| C front kernel: 40.69→2.60 µs/tick; bounded atlas 0.667 mm | Kernel timing is not game FPS; unguarded contact decisions and actual pixels can differ |
+| Finite rain field: 441,276 float64 height checks | Field equivalence does not imply individual event, sound, or moving-window equivalence |
+
+[Application definition and evidence](applications/finite-pattern-sharing/README.md) · [Moving-window boundary counterexample](reproduction/moving-window-contract/README.md) · [Standalone synthetic reproducer](applications/finite-pattern-sharing/reproduce.py)
+
 ## Experiment videos
 
 Five previously published synthetic experiment clips, four seconds each and silent. Each link opens the inline player directly. The H.264 clips are comparison material, not a general-purpose codec or a demonstrated game integration.
@@ -66,6 +78,7 @@ Additive research; v1 core unchanged. Fixed tags [v1.0-rc1](https://github.com/s
 
 ## Definitions, verification and reproduction
 
+- [Finite-pattern application contract (separate from CQWS)](applications/finite-pattern-sharing/README.md)
 - [v1.0 formal definition (JA)](release-v1.0-candidate/docs/FORMAL-DEFINITION.ja.md)
 - [v1.0 method catalog](release-v1.0-candidate/docs/METHOD-CATALOG.md)
 - [v1.1 method candidates (JA)](https://github.com/sejiseji/wave-sharing-geometry/blob/research/overnight-v1.1/overnight-v1.1/METHOD-CANDIDATES.ja.md)
@@ -126,6 +139,8 @@ Measurements on Apple M4 Pro; no universal speedup or hardware RAM bound.
 
 ## 6. Research applications and limits
 See [research directions](APPLICATIONS.ja.md) (Japanese).
+
+A separate finite game application candidate and measured limits are documented in [WSG-APP-FP-001](applications/finite-pattern-sharing/README.md); this does not validate any safety-critical or physical model.
 Public-benefit research, especially disaster risk reduction, is a priority. These are research questions, not authorizations for safety-critical use.
 - **Seismic waves:** repeated source scenarios or inversion at fixed stations. Compare with established Green-function databases; validate vector/elastic models, heterogeneous media, boundaries and real observations.
 - **Tsunamis and water waves:** repeated far-field linear scenarios at fixed offshore/tide-gauge points. Compare with existing tsunami response databases. Nonlinear inundation, breaking waves, bottom friction, moving shorelines and real bathymetry need separate validation. **Not for earthquake prediction, tsunami warning, evacuation or emergency decisions.**
