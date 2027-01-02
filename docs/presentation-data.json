@@ -74,6 +74,12 @@
       "href": "https://github.com/sejiseji/wave-sharing-geometry/tree/19cb4402034e3ac030bdfd7f2c883ba78306d5aa/formal/quotient-closure-20270103",
       "ja": "共有クラスの閉包条件",
       "en": "Exact class-closure certificate"
+    },
+    {
+      "target": "summary",
+      "href": "https://github.com/sejiseji/wave-sharing-geometry/tree/7c362bf2fb3c688f473a80891e07b15a698bd83f/formal/verification-20270103",
+      "ja": "Lean一括再検証（対象・全公理一覧）",
+      "en": "Reproduce selected Lean proof audit"
     }
   ]
 }
