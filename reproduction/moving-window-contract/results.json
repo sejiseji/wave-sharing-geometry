@@ -1,0 +1,188 @@
+{
+  "coefficients": [
+    1.94,
+    -0.94,
+    0.2
+  ],
+  "world_window": [
+    64,
+    30
+  ],
+  "steps_per_trial": 72,
+  "runs": 12,
+  "protected_values": 298368,
+  "outside_values": 1201536,
+  "outside_different": 915284,
+  "overlap_values": 1489824,
+  "overlap_different": 907033,
+  "shifts": 176,
+  "max_protected_error": 0.0,
+  "max_outside_error": 0.4281489754389411,
+  "counterexample": {
+    "position": [
+      5,
+      2
+    ],
+    "old_window": [
+      0,
+      7
+    ],
+    "new_window": [
+      -1,
+      6
+    ],
+    "source": [
+      6,
+      2
+    ],
+    "direct": 0.2,
+    "local": 0.0,
+    "in_both_interiors": true
+  },
+  "detail": [
+    {
+      "seed": 0,
+      "shifts": 14,
+      "protected_values": 25200,
+      "protected_max_err": 0.0,
+      "outside_values": 99792,
+      "outside_different": 80100,
+      "outside_max_err": 0.4281489754389411,
+      "overlap_values": 124208,
+      "overlap_different": 79398,
+      "steps_with_protected_interior": 30
+    },
+    {
+      "seed": 1,
+      "shifts": 15,
+      "protected_values": 25200,
+      "protected_max_err": 0.0,
+      "outside_values": 99792,
+      "outside_different": 80637,
+      "outside_max_err": 0.37618845046554106,
+      "overlap_values": 123956,
+      "overlap_different": 79712,
+      "steps_with_protected_interior": 30
+    },
+    {
+      "seed": 2,
+      "shifts": 15,
+      "protected_values": 23548,
+      "protected_max_err": 0.0,
+      "outside_values": 101444,
+      "outside_different": 78101,
+      "outside_max_err": 0.2740307763868145,
+      "overlap_values": 124012,
+      "overlap_different": 77374,
+      "steps_with_protected_interior": 29
+    },
+    {
+      "seed": 3,
+      "shifts": 14,
+      "protected_values": 25200,
+      "protected_max_err": 0.0,
+      "outside_values": 99792,
+      "outside_different": 75041,
+      "outside_max_err": 0.2609111347187287,
+      "overlap_values": 124152,
+      "overlap_different": 74354,
+      "steps_with_protected_interior": 30
+    },
+    {
+      "seed": 4,
+      "shifts": 15,
+      "protected_values": 25200,
+      "protected_max_err": 0.0,
+      "outside_values": 99792,
+      "outside_different": 75341,
+      "outside_max_err": 0.2884610336410122,
+      "overlap_values": 124180,
+      "overlap_different": 74601,
+      "steps_with_protected_interior": 30
+    },
+    {
+      "seed": 5,
+      "shifts": 15,
+      "protected_values": 23548,
+      "protected_max_err": 0.0,
+      "outside_values": 101444,
+      "outside_different": 77039,
+      "outside_max_err": 0.2727683454467881,
+      "overlap_values": 124292,
+      "overlap_different": 76480,
+      "steps_with_protected_interior": 29
+    },
+    {
+      "seed": 6,
+      "shifts": 14,
+      "protected_values": 23548,
+      "protected_max_err": 0.0,
+      "outside_values": 101444,
+      "outside_different": 67377,
+      "outside_max_err": 0.23446412885877457,
+      "overlap_values": 124152,
+      "overlap_different": 66786,
+      "steps_with_protected_interior": 29
+    },
+    {
+      "seed": 7,
+      "shifts": 16,
+      "protected_values": 27776,
+      "protected_max_err": 0.0,
+      "outside_values": 97216,
+      "outside_different": 72912,
+      "outside_max_err": 0.3436722099993061,
+      "overlap_values": 124152,
+      "overlap_different": 72208,
+      "steps_with_protected_interior": 31
+    },
+    {
+      "seed": 8,
+      "shifts": 14,
+      "protected_values": 25200,
+      "protected_max_err": 0.0,
+      "outside_values": 99792,
+      "outside_different": 78554,
+      "outside_max_err": 0.4164887862493148,
+      "overlap_values": 124208,
+      "overlap_different": 77920,
+      "steps_with_protected_interior": 30
+    },
+    {
+      "seed": 9,
+      "shifts": 18,
+      "protected_values": 25200,
+      "protected_max_err": 0.0,
+      "outside_values": 99792,
+      "outside_different": 76938,
+      "outside_max_err": 0.3526987626372187,
+      "overlap_values": 124040,
+      "overlap_different": 76132,
+      "steps_with_protected_interior": 30
+    },
+    {
+      "seed": 10,
+      "shifts": 11,
+      "protected_values": 23548,
+      "protected_max_err": 0.0,
+      "outside_values": 101444,
+      "outside_different": 72399,
+      "outside_max_err": 0.3427004301986516,
+      "overlap_values": 124180,
+      "overlap_different": 71845,
+      "steps_with_protected_interior": 29
+    },
+    {
+      "seed": 11,
+      "shifts": 15,
+      "protected_values": 25200,
+      "protected_max_err": 0.0,
+      "outside_values": 99792,
+      "outside_different": 80845,
+      "outside_max_err": 0.261572686539501,
+      "overlap_values": 124292,
+      "overlap_different": 80223,
+      "steps_with_protected_interior": 30
+    }
+  ]
+}
