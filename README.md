@@ -1,5 +1,7 @@
 # Wave-Sharing Geometry (WSG)
 
+**Exact quotient closure supplement:** [12 Lean theorem declarations for signed class-sum signatures and explicit failure conditions](formal/quotient-closure-20270103/README.md).
+
 A research framework for reusing and reconstructing specified observations of finite linear wave models, exactly or within certified error. It does not replace physical laws.
 
 **[View illustrations and videos (GitHub Pages)](https://sejiseji.github.io/wave-sharing-geometry/index.en.html)** · [日本語](README.ja.md)

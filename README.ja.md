@@ -1,5 +1,7 @@
 # 波共有幾何 (Wave-Sharing Geometry, WSG)
 
+**商閉包の形式補足：** [Lean 12定理宣言・符号付きクラス和署名の必要十分条件と反例](formal/quotient-closure-20270103/README.ja.md)。
+
 固定された有限・線形の波動モデルで、必要な観測だけを同じ結果または保証された誤差の範囲で共有・復元する研究枠組みです。従来の物理法則を置き換えるものではありません。
 
 **[図解・動画を見る（GitHub Pages）](https://sejiseji.github.io/wave-sharing-geometry/)** · [English](README.md)

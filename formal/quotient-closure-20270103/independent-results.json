@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "counts": {
+    "arbitrary": 280,
+    "stable_initial": 21,
+    "constructed": 180,
+    "nontrivial_final": 0,
+    "brute_partitions": 17898,
+    "brute_small_graphs": 4470,
+    "coordinate_updates": 19514,
+    "dynamic_steps": 1620,
+    "basis_witnesses": 1940,
+    "unequal_checks": 1055
+  },
+  "negatives": {
+    "snapshot_equality": true,
+    "individual_forcing": true,
+    "changed_law": true,
+    "wrong_grouping": true,
+    "unequal_lengths": true,
+    "nonconstant_initial": true,
+    "nontransitive_equitable_graph": true
+  }
+}

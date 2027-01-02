@@ -1,0 +1,10 @@
+{
+  "cases": 1200,
+  "exact_vertex_step_comparisons": 232376,
+  "nonstable_initial_partitions": 595,
+  "refinement_iterations": 616,
+  "unstructured_singleton_after_refinement": 600,
+  "constructed_shared_cases": 591,
+  "basis_witnesses": 1990,
+  "scope": "fixed exact integer linear coefficients, matched per-class forcing; no performance or physics claims"
+}
